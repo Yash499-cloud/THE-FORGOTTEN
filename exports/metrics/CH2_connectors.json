@@ -1,0 +1,18 @@
+{
+ "chapter": 2,
+ "connectors": [
+  "C07",
+  "C08",
+  "C09",
+  "C10",
+  "C11",
+  "S02"
+ ],
+ "tris": 2160,
+ "collision_tris": 756,
+ "collision_boxes": 63,
+ "objects": 106,
+ "fbx_bytes": 410732,
+ "collision_fbx_bytes": 16924,
+ "blend_bytes": 1439720
+}

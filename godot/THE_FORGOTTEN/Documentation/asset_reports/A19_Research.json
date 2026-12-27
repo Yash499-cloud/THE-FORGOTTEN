@@ -1,0 +1,1718 @@
+{
+ "source": "/content/tf_src/exports/upgraded/fbx/areas/A19_Research_upgraded.fbx",
+ "output": "/content/tf_out/glb/A19_Research.glb",
+ "objects": 144,
+ "mesh_objects": 144,
+ "triangles": 6686,
+ "vertices": 4350,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive",
+  "U_cold_white",
+  "U_steel_dark",
+  "U_steel_blue",
+  "U_color_trim",
+  "U_stain",
+  "U_atlas_ui",
+  "U_steel_white",
+  "U_screen_blue",
+  "U_plastic_dark",
+  "U_steel",
+  "U_glass",
+  "U_toy_green",
+  "U_toy_blue",
+  "U_toy_red",
+  "U_dark_grey",
+  "U_paper",
+  "U_em_green",
+  "U_em_blue",
+  "U_em_red",
+  "U_glass_dirty",
+  "U_rust",
+  "U_rust_orange",
+  "U_em_amber",
+  "U_wood",
+  "U_cream",
+  "U_emergency_red",
+  "U_toy_yellow",
+  "U_rubber",
+  "U_company_blue",
+  "U_em_cold"
+ ],
+ "objects_without_uv": [
+  "UPG_A19_WindowFrame_0_V",
+  "UPG_A19_WindowFrame_0_H",
+  "UPG_A19_WindowFrame_1_V",
+  "UPG_A19_WindowFrame_1_H",
+  "UPG_A19_AccentFixture"
+ ],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -507.125,
+  105.83,
+  -21.3
+ ],
+ "bounds_max": [
+  -456.83,
+  140.17,
+  -14.76
+ ],
+ "nodes": [
+  {
+   "name": "A19_Floor",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Ceil",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_W_0",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_E_1",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_E_lintel_2",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P37_L",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P37_R",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P37_T",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_E_3",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_S_4",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_S_lintel_5",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P51_L",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P51_R",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P51_T",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_S_6",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_N_7",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_N_lintel_8",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P38_L",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P38_R",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_DF_P38_T",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_W_N_9",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Beam_0",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Beam_1",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Beam_2",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Beam_3",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Beam_4",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Beam_5",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Base_S",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Cove_S",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Base_N",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Cove_N",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Base_W",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Cove_W",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Base_E",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Cove_E",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Duct_0",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Duct_1",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Duct_2",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Duct_3",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Duct_4",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Duct_5",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Vent_0",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Vent_1",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Cable_106.6",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Cable_139.4",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "SM_lab_table",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_lab_table.001",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_lab_table.002",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_lab_table.003",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_lab_table.004",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_lab_table.005",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_lab_table.006",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_lab_table.007",
+   "tris": 96,
+   "materials": [
+    "U_cold_white"
+   ]
+  },
+  {
+   "name": "SM_server_rack",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_server_rack.001",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_server_rack.002",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_server_rack.003",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_server_rack.004",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_server_rack.005",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cabinet",
+   "tris": 36,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cabinet.001",
+   "tris": 36,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cabinet.002",
+   "tris": 36,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cabinet.003",
+   "tris": 36,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cabinet.004",
+   "tris": 36,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cabinet.005",
+   "tris": 36,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_console",
+   "tris": 60,
+   "materials": [
+    "U_steel_blue"
+   ]
+  },
+  {
+   "name": "SM_console.001",
+   "tris": 60,
+   "materials": [
+    "U_steel_blue"
+   ]
+  },
+  {
+   "name": "SM_console.002",
+   "tris": 60,
+   "materials": [
+    "U_steel_blue"
+   ]
+  },
+  {
+   "name": "SM_monitor_wall",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_monitor_wall.001",
+   "tris": 84,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cable_tray",
+   "tris": 72,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cable_tray.001",
+   "tris": 72,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cable_tray.002",
+   "tris": 72,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cable_tray.003",
+   "tris": 72,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cable_tray.004",
+   "tris": 72,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "SM_cable_tray.005",
+   "tris": 72,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "A19_Fixture_0",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Fixture_1",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Fixture_2",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Fixture_3",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Fixture_4",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Fixture_5",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Fixture_6",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "A19_Fixture_7",
+   "tris": 12,
+   "materials": [
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "UPG_A19_Upper_N_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Band_N_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stripe_N_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Upper_N_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Band_N_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stripe_N_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Upper_E_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Band_E_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stripe_E_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Upper_E_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Band_E_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stripe_E_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Upper_S_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Band_S_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stripe_S_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Upper_S_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Band_S_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stripe_S_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Upper_W_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Band_W_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stripe_W_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_CeilCoat",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_FloorZone",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stain_0",
+   "tris": 2,
+   "materials": [
+    "U_stain"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stain_1",
+   "tris": 2,
+   "materials": [
+    "U_stain"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stain_2",
+   "tris": 2,
+   "materials": [
+    "U_stain"
+   ]
+  },
+  {
+   "name": "UPG_A19_Stain_3",
+   "tris": 2,
+   "materials": [
+    "U_stain"
+   ]
+  },
+  {
+   "name": "UPG_A19_Sign_0_13",
+   "tris": 2,
+   "materials": [
+    "U_atlas_ui"
+   ]
+  },
+  {
+   "name": "UPG_A19_Sign_1_3",
+   "tris": 2,
+   "materials": [
+    "U_atlas_ui"
+   ]
+  },
+  {
+   "name": "UPG_A19_Sign_2_14",
+   "tris": 2,
+   "materials": [
+    "U_atlas_ui"
+   ]
+  },
+  {
+   "name": "UPG_A19_Sign_3_1",
+   "tris": 2,
+   "materials": [
+    "U_atlas_ui"
+   ]
+  },
+  {
+   "name": "UPG_A19_lab_console_0",
+   "tris": 252,
+   "materials": [
+    "U_steel_dark",
+    "U_steel_white",
+    "U_screen_blue",
+    "U_plastic_dark",
+    "U_steel",
+    "U_glass",
+    "U_toy_green",
+    "U_toy_blue",
+    "U_toy_red"
+   ]
+  },
+  {
+   "name": "UPG_A19_clue_board_experiment_1",
+   "tris": 336,
+   "materials": [
+    "U_steel_dark",
+    "U_glass",
+    "U_dark_grey",
+    "U_paper",
+    "U_em_green",
+    "U_em_blue",
+    "U_em_red"
+   ]
+  },
+  {
+   "name": "UPG_A19_experiment_container_2",
+   "tris": 304,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_paper",
+    "U_em_green",
+    "U_glass_dirty",
+    "U_rust",
+    "U_rust_orange",
+    "U_em_amber"
+   ]
+  },
+  {
+   "name": "UPG_A19_experiment_container_blue_3",
+   "tris": 304,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_paper",
+    "U_em_blue",
+    "U_glass_dirty",
+    "U_rust",
+    "U_rust_orange",
+    "U_em_amber"
+   ]
+  },
+  {
+   "name": "UPG_A19_experiment_container_red_4",
+   "tris": 304,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_paper",
+    "U_em_red",
+    "U_glass_dirty",
+    "U_rust",
+    "U_rust_orange",
+    "U_em_amber"
+   ]
+  },
+  {
+   "name": "UPG_A19_glass_partition_5",
+   "tris": 84,
+   "materials": [
+    "U_steel_white",
+    "U_steel",
+    "U_glass_dirty"
+   ]
+  },
+  {
+   "name": "UPG_A19_glass_partition_6",
+   "tris": 84,
+   "materials": [
+    "U_steel_white",
+    "U_steel",
+    "U_glass_dirty"
+   ]
+  },
+  {
+   "name": "UPG_A19_computer_workstation_7",
+   "tris": 172,
+   "materials": [
+    "U_steel_dark",
+    "U_screen_blue",
+    "U_plastic_dark",
+    "U_steel",
+    "U_paper",
+    "U_em_blue",
+    "U_wood",
+    "U_cream"
+   ]
+  },
+  {
+   "name": "UPG_A19_filing_cabinet_8",
+   "tris": 156,
+   "materials": [
+    "U_steel_dark",
+    "U_steel_blue",
+    "U_steel_white",
+    "U_dark_grey",
+    "U_paper"
+   ]
+  },
+  {
+   "name": "UPG_A19_employee_board_9",
+   "tris": 192,
+   "materials": [
+    "U_steel_dark",
+    "U_toy_red",
+    "U_paper",
+    "U_wood",
+    "U_cream",
+    "U_emergency_red",
+    "U_toy_yellow"
+   ]
+  },
+  {
+   "name": "UPG_A19_lab_glassware_10",
+   "tris": 180,
+   "materials": [
+    "U_steel",
+    "U_glass",
+    "U_toy_green",
+    "U_toy_blue",
+    "U_toy_red"
+   ]
+  },
+  {
+   "name": "UPG_A19_lab_glassware_11",
+   "tris": 180,
+   "materials": [
+    "U_steel",
+    "U_glass",
+    "U_toy_green",
+    "U_toy_blue",
+    "U_toy_red"
+   ]
+  },
+  {
+   "name": "UPG_A19_paper_scatter_12",
+   "tris": 84,
+   "materials": [
+    "U_paper",
+    "U_cream"
+   ]
+  },
+  {
+   "name": "UPG_A19_paper_scatter_13",
+   "tris": 84,
+   "materials": [
+    "U_paper",
+    "U_cream"
+   ]
+  },
+  {
+   "name": "UPG_A19_emergency_light_14",
+   "tris": 108,
+   "materials": [
+    "U_steel_dark",
+    "U_em_red"
+   ]
+  },
+  {
+   "name": "UPG_A19_junction_box_15",
+   "tris": 144,
+   "materials": [
+    "U_steel_dark",
+    "U_steel_blue",
+    "U_em_green",
+    "U_em_red",
+    "U_rust",
+    "U_rubber"
+   ]
+  },
+  {
+   "name": "UPG_A19_security_camera_16",
+   "tris": 80,
+   "materials": [
+    "U_steel_dark",
+    "U_steel_white",
+    "U_plastic_dark",
+    "U_steel",
+    "U_em_red"
+   ]
+  },
+  {
+   "name": "UPG_A19_keycard_reader_17",
+   "tris": 48,
+   "materials": [
+    "U_plastic_dark",
+    "U_em_green",
+    "U_em_red",
+    "U_rubber"
+   ]
+  },
+  {
+   "name": "UPG_A19_ceiling_fan_18",
+   "tris": 200,
+   "materials": [
+    "U_steel_dark",
+    "U_steel_blue",
+    "U_steel",
+    "U_rubber"
+   ]
+  },
+  {
+   "name": "UPG_A19_hanging_cables_19",
+   "tris": 192,
+   "materials": [
+    "U_steel_dark",
+    "U_rust_orange",
+    "U_rubber"
+   ]
+  },
+  {
+   "name": "UPG_A19_broken_chair_20",
+   "tris": 60,
+   "materials": [
+    "U_steel_dark",
+    "U_company_blue"
+   ]
+  },
+  {
+   "name": "UPG_A19_fire_extinguisher_21",
+   "tris": 108,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_paper",
+    "U_emergency_red",
+    "U_rubber"
+   ]
+  },
+  {
+   "name": "UPG_A19_WindowGlow_0",
+   "tris": 2,
+   "materials": [
+    "U_em_cold"
+   ]
+  },
+  {
+   "name": "UPG_A19_WindowFrame_0_V",
+   "tris": 12,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "UPG_A19_WindowFrame_0_H",
+   "tris": 12,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "UPG_A19_WindowGlow_1",
+   "tris": 2,
+   "materials": [
+    "U_em_cold"
+   ]
+  },
+  {
+   "name": "UPG_A19_WindowFrame_1_V",
+   "tris": 12,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "UPG_A19_WindowFrame_1_H",
+   "tris": 12,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "UPG_A19_AccentFixture",
+   "tris": 12,
+   "materials": [
+    "U_em_blue"
+   ]
+  }
+ ],
+ "material_count": 43,
+ "size": [
+  50.295,
+  34.34,
+  6.54
+ ],
+ "glb_bytes": 429284
+}

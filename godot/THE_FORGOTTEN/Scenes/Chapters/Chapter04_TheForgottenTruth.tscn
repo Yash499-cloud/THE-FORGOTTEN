@@ -1,0 +1,59 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A19_Research_Wing.tscn" id="1_i7xgs"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A20_Experiment_Chambers.tscn" id="2_i6dkv"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A21_Medical_Section.tscn" id="3_yfuq2"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A22_Memory_Archive.tscn" id="4_r4x7h"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A23_Security_Control_Center.tscn" id="5_b72c2"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A24_The_Core.tscn" id="6_pqyru"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C19_Research_Hallway.tscn" id="7_kmcfu"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C20_Chamber_Access.tscn" id="8_0c6at"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C21_Medical_Corridor.tscn" id="9_kvac7"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C22_Archive_Corridor.tscn" id="10_dlny1"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C23_Core_Antechamber.tscn" id="11_yi3om"]
+[ext_resource type="PackedScene" path="res://Scenes/SecretRooms/Secret_S04_Research_File_Room.tscn" id="12_qnqig"]
+[ext_resource type="PackedScene" path="res://Scenes/SecretRooms/Secret_S05_Archive_Vault.tscn" id="13_n8ke4"]
+[ext_resource type="PackedScene" path="res://Scenes/SecretRooms/Secret_S06_Core_Alcove.tscn" id="14_xlsf6"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_q6t4u"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 16.0
+dof_blur_far_transition = 8.0
+dof_blur_amount = 0.028
+
+[node name="Chapter04_TheForgottenTruth" type="Node3D"]
+
+[node name="Area_A19_Research_Wing" type="Node3D" parent="." instance=ExtResource("1_i7xgs")]
+
+[node name="Area_A20_Experiment_Chambers" type="Node3D" parent="." instance=ExtResource("2_i6dkv")]
+
+[node name="Area_A21_Medical_Section" type="Node3D" parent="." instance=ExtResource("3_yfuq2")]
+
+[node name="Area_A22_Memory_Archive" type="Node3D" parent="." instance=ExtResource("4_r4x7h")]
+
+[node name="Area_A23_Security_Control_Center" type="Node3D" parent="." instance=ExtResource("5_b72c2")]
+
+[node name="Area_A24_The_Core" type="Node3D" parent="." instance=ExtResource("6_pqyru")]
+
+[node name="Corridor_C19_Research_Hallway" type="Node3D" parent="." instance=ExtResource("7_kmcfu")]
+
+[node name="Corridor_C20_Chamber_Access" type="Node3D" parent="." instance=ExtResource("8_0c6at")]
+
+[node name="Corridor_C21_Medical_Corridor" type="Node3D" parent="." instance=ExtResource("9_kvac7")]
+
+[node name="Corridor_C22_Archive_Corridor" type="Node3D" parent="." instance=ExtResource("10_dlny1")]
+
+[node name="Corridor_C23_Core_Antechamber" type="Node3D" parent="." instance=ExtResource("11_yi3om")]
+
+[node name="Secret_S04_Research_File_Room" type="Node3D" parent="." instance=ExtResource("12_qnqig")]
+
+[node name="Secret_S05_Archive_Vault" type="Node3D" parent="." instance=ExtResource("13_n8ke4")]
+
+[node name="Secret_S06_Core_Alcove" type="Node3D" parent="." instance=ExtResource("14_xlsf6")]
+
+[node name="ChapterCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.561637, -0.0280773, 0.826907, 0, 0.999424, 0.033935, -0.827384, -0.0190592, 0.561313, -458.3, -18.75, -107.5)
+attributes = SubResource("CameraAttributesPractical_q6t4u")
+current = true
+fov = 64.65
+far = 120.0

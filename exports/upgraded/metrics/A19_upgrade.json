@@ -1,0 +1,92 @@
+{
+ "id": "A19",
+ "name": "Research Wing",
+ "chapter": 4,
+ "style": "research",
+ "theme": "Research Wing - experiment identification station",
+ "story": "Three experiment containers stand under cold lab light. A console, comparison board and restricted notices show which subject must be identified.",
+ "palette": {
+  "band": "hospital_green",
+  "stripe": "cold_white",
+  "floor": "cold_white"
+ },
+ "upgrade_objects": 60,
+ "upgrade_tris": 3782,
+ "base_tris": 2904,
+ "total_tris": 6686,
+ "base_objects": 84,
+ "colliders_added": 11,
+ "collision_tris_added": 132,
+ "materials": [
+  "U_atlas_ui",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_blue",
+  "U_em_cold",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_glass",
+  "U_glass_dirty",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_wood"
+ ],
+ "material_count": 29,
+ "signs": 4,
+ "placed_count": 22,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 22,
+ "stains": 4,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A19_0",
+  "flicker": false,
+  "mood": "Research Wing - experiment identification station",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -458.3,
+   107.5,
+   -18.75
+  ],
+  "target": [
+   -482.18,
+   123.71,
+   -19.73
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {
+  "PZ08": [
+   -482.47,
+   124.86,
+   -20.6
+  ]
+ },
+ "flicker": false,
+ "fbx": "fbx/areas/A19_Research_upgraded.fbx",
+ "blend": "blend/areas/A19_Research.blend",
+ "preview": "previews/areas/A19_Research_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A19_upgrade.fbx",
+ "build_s": 0.3
+}

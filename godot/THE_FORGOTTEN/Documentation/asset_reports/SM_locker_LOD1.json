@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx_lod/LOD1/SM_locker_LOD1.fbx",
+ "output": "/content/tf_out/glb/SM_locker_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 42,
+ "vertices": 45,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  29.55,
+  9.685,
+  -0.0
+ ],
+ "bounds_max": [
+  30.45,
+  10.275,
+  2.0
+ ],
+ "nodes": [
+  {
+   "name": "SM_locker",
+   "tris": 42,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.9,
+  0.59,
+  2.0
+ ],
+ "glb_bytes": 4140
+}

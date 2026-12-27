@@ -1,0 +1,59 @@
+{
+ "project": "THE FORGOTTEN",
+ "engine": "Godot 4.8.stable",
+ "measured_on": "Colab CPU runtime tf_godot_cpu (2 vCPU, no GPU; Godot Mobile/Vulkan via llvmpipe for renders)",
+ "static": {
+  "areas": 24,
+  "area_triangles": 178242,
+  "area_max_tris": 13586,
+  "collision_glb_triangles": 2316,
+  "corridors": 24,
+  "corridor_triangles": 20738,
+  "secret_rooms": 6,
+  "secret_triangles": 10190,
+  "prop_kit_and_lod_glbs": 280,
+  "prop_kit_triangles": 21982,
+  "glb_total": 358,
+  "glb_total_triangles": 233468,
+  "glb_total_bytes": 12925524,
+  "unique_material_names_all_glbs": 51,
+  "materials_on_disk": 53,
+  "textures_png": 47,
+  "textures_bytes": 9463999,
+  "scene_triangles_loaded": 209170,
+  "scene_mesh_instances": 4445,
+  "scene_surfaces": 6142,
+  "lights_in_scenes": 364,
+  "shadowed_lights": 126,
+  "collision_shapes": 1244,
+  "draw_calls": "A07 slice only: 159 draw calls/frame at 1280x720 on software Vulkan; full-world draw calls not measured",
+  "fps": "not measured, no device"
+ },
+ "apk": {
+  "slice_apk": {
+   "file": "builds/android/THE_FORGOTTEN.apk",
+   "bytes": 36085224,
+   "sha256": "65d693299cdf3ecf1bdc9bdb238a4859f52738c82451d6956e24866cffa78039",
+   "abi": "arm64-v8a",
+   "package": "com.theforgotten.game",
+   "target_sdk": 36
+  },
+  "world_apk": {
+   "file": "builds/android/THE_FORGOTTEN_world_debug.apk",
+   "bytes": 52043895,
+   "sha256": "be645014d089102a6e9ae54965803648a7cdde968def5918e88f7feec8b62ae1",
+   "abi": "arm64-v8a",
+   "package": "com.theforgotten.game",
+   "target_sdk": 36,
+   "scenes_in_apk": 59,
+   "note": "debug build, non-gradle template; not installed on a device"
+  }
+ },
+ "limitations": [
+  "no phone/emulator run",
+  "no LightmapGI bake",
+  "no Compatibility renderer test",
+  "no runtime FPS measurement for the full world",
+  "prop kit GLBs converted and shipped in Assets/Props but not placed as extra dressing yet"
+ ]
+}

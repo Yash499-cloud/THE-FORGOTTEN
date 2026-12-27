@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "U_em_green"
+albedo_color = Color(0.096, 0.4, 0.184, 1)
+roughness = 0.3
+emission_enabled = true
+emission = Color(0.24, 1, 0.46, 1)
+emission_energy_multiplier = 1.8
+texture_filter = 5

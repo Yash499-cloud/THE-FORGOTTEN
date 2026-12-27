@@ -1,0 +1,1597 @@
+{
+ "glb": 358,
+ "tris": 233468,
+ "verts": 154885,
+ "objects": 4749,
+ "no_uv": [
+  "A03_Checkpoint/UPG_A03_AccentFixture",
+  "A04_Dock/UPG_A04_AccentFixture",
+  "A05_Reception/UPG_A05_AccentFixture",
+  "A06_Office/UPG_A06_WindowFrame_0_V",
+  "A06_Office/UPG_A06_WindowFrame_0_H",
+  "A06_Office/UPG_A06_WindowFrame_1_V",
+  "A06_Office/UPG_A06_WindowFrame_1_H",
+  "A06_Office/UPG_A06_AccentFixture",
+  "A07_Showroom/UPG_A07_AccentFixture",
+  "A08_Assembly/UPG_A08_AccentFixture",
+  "A09_Packaging/UPG_A09_AccentFixture",
+  "A10_Warehouse/UPG_A10_AccentFixture",
+  "A11_Arena/UPG_A11_AccentFixture",
+  "A12_Workshop/UPG_A12_AccentFixture",
+  "A13_Power/UPG_A13_AccentFixture",
+  "A14_Pipes/UPG_A14_AccentFixture",
+  "A15_Water/UPG_A15_AccentFixture",
+  "A16_Flooded/UPG_A16_AccentFixture",
+  "A17_Elevator/UPG_A17_AccentFixture",
+  "A18_Storage/UPG_A18_AccentFixture",
+  "A19_Research/UPG_A19_WindowFrame_0_V",
+  "A19_Research/UPG_A19_WindowFrame_0_H",
+  "A19_Research/UPG_A19_WindowFrame_1_V",
+  "A19_Research/UPG_A19_WindowFrame_1_H",
+  "A19_Research/UPG_A19_AccentFixture",
+  "A20_Chambers/UPG_A20_WindowFrame_0_V",
+  "A20_Chambers/UPG_A20_WindowFrame_0_H",
+  "A20_Chambers/UPG_A20_WindowFrame_1_V",
+  "A20_Chambers/UPG_A20_WindowFrame_1_H",
+  "A20_Chambers/UPG_A20_AccentFixture",
+  "A21_Medical/UPG_A21_WindowFrame_0_V",
+  "A21_Medical/UPG_A21_WindowFrame_0_H",
+  "A21_Medical/UPG_A21_WindowFrame_1_V",
+  "A21_Medical/UPG_A21_WindowFrame_1_H",
+  "A21_Medical/UPG_A21_AccentFixture",
+  "A22_Archive/UPG_A22_WindowFrame_0_V",
+  "A22_Archive/UPG_A22_WindowFrame_0_H",
+  "A22_Archive/UPG_A22_WindowFrame_1_V",
+  "A22_Archive/UPG_A22_WindowFrame_1_H",
+  "A22_Archive/UPG_A22_AccentFixture",
+  "A23_Control/UPG_A23_WindowFrame_0_V",
+  "A23_Control/UPG_A23_WindowFrame_0_H",
+  "A23_Control/UPG_A23_WindowFrame_1_V",
+  "A23_Control/UPG_A23_WindowFrame_1_H",
+  "A23_Control/UPG_A23_AccentFixture",
+  "A24_Core/UPG_A24_AccentFixture",
+  "C02_Lot_Service_Passage/UPG_C02_AccentHousing",
+  "C03_Checkpoint_Ramp_Hall/UPG_C03_AccentHousing",
+  "C04_Dock_Access_Tunnel/UPG_C04_AccentHousing",
+  "C05_Reception_Back_Hall/UPG_C05_AccentHousing",
+  "C06_Office_Link_Bridge/UPG_C06_AccentHousing",
+  "C07_Showroom_Corridor/UPG_C07_AccentHousing",
+  "C08_Assembly_Service_Corridor/UPG_C08_AccentHousing",
+  "C09_Packaging_Ramp/UPG_C09_AccentHousing",
+  "C10_Warehouse_Transfer_Hall/UPG_C10_AccentHousing",
+  "C11_Testing_Wing_Corridor/UPG_C11_AccentHousing",
+  "C13_Power_Station_Corridor/UPG_C13_AccentHousing",
+  "C14_Pipe_Junction/UPG_C14_AccentHousing",
+  "C15_Treatment_Access/UPG_C15_AccentHousing",
+  "C16_Flooded_Passage/UPG_C16_AccentHousing",
+  "C18_Storage_Exit_Passage/UPG_C18_AccentHousing",
+  "C19_Research_Hallway/UPG_C19_AccentHousing",
+  "C20_Chamber_Access/UPG_C20_AccentHousing",
+  "C21_Medical_Corridor/UPG_C21_AccentHousing",
+  "C22_Archive_Corridor/UPG_C22_AccentHousing",
+  "C23_Core_Antechamber/UPG_C23_AccentHousing",
+  "COL_A01/COL_A01_upgrade",
+  "COL_A02/COL_A02_upgrade",
+  "COL_A03/COL_A03_upgrade",
+  "COL_A04/COL_A04_upgrade",
+  "COL_A05/COL_A05_upgrade",
+  "COL_A06/COL_A06_upgrade",
+  "COL_A07/COL_A07_upgrade",
+  "COL_A08/COL_A08_upgrade",
+  "COL_A09/COL_A09_upgrade",
+  "COL_A10/COL_A10_upgrade",
+  "COL_A11/COL_A11_upgrade",
+  "COL_A12/COL_A12_upgrade",
+  "COL_A13/COL_A13_upgrade",
+  "COL_A14/COL_A14_upgrade",
+  "COL_A15/COL_A15_upgrade",
+  "COL_A16/COL_A16_upgrade",
+  "COL_A17/COL_A17_upgrade",
+  "COL_A18/COL_A18_upgrade",
+  "COL_A19/COL_A19_upgrade",
+  "COL_A20/COL_A20_upgrade",
+  "COL_A21/COL_A21_upgrade",
+  "COL_A22/COL_A22_upgrade",
+  "COL_A23/COL_A23_upgrade",
+  "COL_A24/COL_A24_upgrade",
+  "COL_CH1/COL_CH1_upgrade",
+  "COL_CH2/COL_CH2_upgrade",
+  "COL_CH3/COL_CH3_upgrade",
+  "COL_CH4/COL_CH4_upgrade",
+  "PELEV_Elevator_Bottom_Passage/UPG_PELEV_AccentHousing",
+  "S01_Office_Storage_Room/UPG_S01_KeyFixture",
+  "S02_Warehouse_Vault/UPG_S02_KeyFixture",
+  "S03_Tunnel_Shrine/UPG_S03_KeyFixture",
+  "S04_Research_File_Room/UPG_S04_KeyFixture",
+  "S05_Archive_Vault/UPG_S05_KeyFixture",
+  "S06_Core_Alcove/UPG_S06_KeyFixture"
+ ],
+ "materials": {
+  "M_concrete": 180,
+  "M_metal": 180,
+  "M_rust": 180,
+  "M_tile": 180,
+  "M_carpet": 180,
+  "M_rubber": 180,
+  "M_wet": 180,
+  "M_nature": 180,
+  "M_hazard": 180,
+  "M_wood": 180,
+  "M_water": 180,
+  "M_glass": 180,
+  "M_emissive": 180,
+  "U_nature": 1,
+  "U_rust": 54,
+  "U_steel_dark": 143,
+  "U_company_blue": 46,
+  "U_wood": 32,
+  "U_rust_orange": 71,
+  "U_color_trim": 54,
+  "U_stain": 53,
+  "U_plastic_dark": 77,
+  "U_toy_yellow": 63,
+  "U_cardboard": 62,
+  "U_paper": 137,
+  "U_dark_grey": 40,
+  "U_steel_blue": 47,
+  "U_steel_white": 40,
+  "U_toy_red": 71,
+  "U_toy_blue": 69,
+  "U_toy_green": 69,
+  "U_cream": 83,
+  "U_water": 28,
+  "U_atlas_ui": 48,
+  "U_emergency_red": 60,
+  "U_steel": 100,
+  "U_rubber": 56,
+  "U_screen_blue": 33,
+  "U_em_green": 53,
+  "U_em_red": 65,
+  "U_em_blue": 22,
+  "U_concrete": 13,
+  "U_em_amber": 45,
+  "U_carpet": 1,
+  "U_em_cold": 19,
+  "U_teal": 29,
+  "U_hazard": 3,
+  "U_cold_white": 3,
+  "U_glass": 23,
+  "U_glass_dirty": 23,
+  "U_screen_green": 8
+ },
+ "glb_bytes": 12925524,
+ "assets": {
+  "A01_Forest": {
+   "tris": 10868,
+   "glb_bytes": 152764
+  },
+  "A02_Parking": {
+   "tris": 13586,
+   "glb_bytes": 159164
+  },
+  "A03_Checkpoint": {
+   "tris": 2376,
+   "glb_bytes": 211808
+  },
+  "A04_Dock": {
+   "tris": 5914,
+   "glb_bytes": 297192
+  },
+  "A05_Reception": {
+   "tris": 3934,
+   "glb_bytes": 270268
+  },
+  "A06_Office": {
+   "tris": 5458,
+   "glb_bytes": 270048
+  },
+  "A07_Showroom": {
+   "tris": 6804,
+   "glb_bytes": 295100
+  },
+  "A08_Assembly": {
+   "tris": 5882,
+   "glb_bytes": 319724
+  },
+  "A09_Packaging": {
+   "tris": 7242,
+   "glb_bytes": 330272
+  },
+  "A10_Warehouse": {
+   "tris": 11980,
+   "glb_bytes": 334376
+  },
+  "A11_Arena": {
+   "tris": 5658,
+   "glb_bytes": 286800
+  },
+  "A12_Workshop": {
+   "tris": 8788,
+   "glb_bytes": 414876
+  },
+  "A13_Power": {
+   "tris": 7296,
+   "glb_bytes": 357756
+  },
+  "A14_Pipes": {
+   "tris": 8818,
+   "glb_bytes": 306828
+  },
+  "A15_Water": {
+   "tris": 9048,
+   "glb_bytes": 356828
+  },
+  "A16_Flooded": {
+   "tris": 6564,
+   "glb_bytes": 317588
+  },
+  "A17_Elevator": {
+   "tris": 2426,
+   "glb_bytes": 205368
+  },
+  "A18_Storage": {
+   "tris": 8908,
+   "glb_bytes": 289996
+  },
+  "A19_Research": {
+   "tris": 6686,
+   "glb_bytes": 429284
+  },
+  "A20_Chambers": {
+   "tris": 6948,
+   "glb_bytes": 370296
+  },
+  "A21_Medical": {
+   "tris": 6080,
+   "glb_bytes": 295060
+  },
+  "A22_Archive": {
+   "tris": 13066,
+   "glb_bytes": 370680
+  },
+  "A23_Control": {
+   "tris": 4924,
+   "glb_bytes": 296924
+  },
+  "A24_Core": {
+   "tris": 8988,
+   "glb_bytes": 404144
+  },
+  "C01_Forest_Gate_Path": {
+   "tris": 640,
+   "glb_bytes": 70928
+  },
+  "C02_Lot_Service_Passage": {
+   "tris": 598,
+   "glb_bytes": 68388
+  },
+  "C03_Checkpoint_Ramp_Hall": {
+   "tris": 586,
+   "glb_bytes": 68000
+  },
+  "C04_Dock_Access_Tunnel": {
+   "tris": 958,
+   "glb_bytes": 96048
+  },
+  "C05_Reception_Back_Hall": {
+   "tris": 694,
+   "glb_bytes": 77456
+  },
+  "C06_Office_Link_Bridge": {
+   "tris": 670,
+   "glb_bytes": 72284
+  },
+  "C07_Showroom_Corridor": {
+   "tris": 838,
+   "glb_bytes": 86420
+  },
+  "C08_Assembly_Service_Corridor": {
+   "tris": 950,
+   "glb_bytes": 98252
+  },
+  "C09_Packaging_Ramp": {
+   "tris": 818,
+   "glb_bytes": 83172
+  },
+  "C10_Warehouse_Transfer_Hall": {
+   "tris": 754,
+   "glb_bytes": 81564
+  },
+  "C11_Testing_Wing_Corridor": {
+   "tris": 826,
+   "glb_bytes": 87276
+  },
+  "C12_Descent_Stairwell": {
+   "tris": 912,
+   "glb_bytes": 103828
+  },
+  "C13_Power_Station_Corridor": {
+   "tris": 866,
+   "glb_bytes": 87436
+  },
+  "C14_Pipe_Junction": {
+   "tris": 1710,
+   "glb_bytes": 147644
+  },
+  "C15_Treatment_Access": {
+   "tris": 998,
+   "glb_bytes": 81664
+  },
+  "C16_Flooded_Passage": {
+   "tris": 1518,
+   "glb_bytes": 137208
+  },
+  "C18_Storage_Exit_Passage": {
+   "tris": 682,
+   "glb_bytes": 76900
+  },
+  "C19_Research_Hallway": {
+   "tris": 798,
+   "glb_bytes": 85900
+  },
+  "C20_Chamber_Access": {
+   "tris": 830,
+   "glb_bytes": 87400
+  },
+  "C21_Medical_Corridor": {
+   "tris": 846,
+   "glb_bytes": 93240
+  },
+  "C22_Archive_Corridor": {
+   "tris": 874,
+   "glb_bytes": 92044
+  },
+  "C23_Core_Antechamber": {
+   "tris": 1142,
+   "glb_bytes": 97472
+  },
+  "COL_A01": {
+   "tris": 60,
+   "glb_bytes": 4100
+  },
+  "COL_A02": {
+   "tris": 84,
+   "glb_bytes": 5400
+  },
+  "COL_A03": {
+   "tris": 60,
+   "glb_bytes": 4100
+  },
+  "COL_A04": {
+   "tris": 84,
+   "glb_bytes": 5388
+  },
+  "COL_A05": {
+   "tris": 120,
+   "glb_bytes": 7332
+  },
+  "COL_A06": {
+   "tris": 132,
+   "glb_bytes": 7992
+  },
+  "COL_A07": {
+   "tris": 96,
+   "glb_bytes": 6032
+  },
+  "COL_A08": {
+   "tris": 120,
+   "glb_bytes": 7344
+  },
+  "COL_A09": {
+   "tris": 156,
+   "glb_bytes": 9288
+  },
+  "COL_A10": {
+   "tris": 120,
+   "glb_bytes": 7344
+  },
+  "COL_A11": {
+   "tris": 84,
+   "glb_bytes": 5388
+  },
+  "COL_A12": {
+   "tris": 96,
+   "glb_bytes": 6048
+  },
+  "COL_A13": {
+   "tris": 84,
+   "glb_bytes": 5384
+  },
+  "COL_A14": {
+   "tris": 48,
+   "glb_bytes": 3456
+  },
+  "COL_A15": {
+   "tris": 60,
+   "glb_bytes": 4108
+  },
+  "COL_A16": {
+   "tris": 48,
+   "glb_bytes": 3456
+  },
+  "COL_A17": {
+   "tris": 36,
+   "glb_bytes": 2804
+  },
+  "COL_A18": {
+   "tris": 120,
+   "glb_bytes": 7344
+  },
+  "COL_A19": {
+   "tris": 132,
+   "glb_bytes": 7992
+  },
+  "COL_A20": {
+   "tris": 144,
+   "glb_bytes": 8640
+  },
+  "COL_A21": {
+   "tris": 96,
+   "glb_bytes": 6048
+  },
+  "COL_A22": {
+   "tris": 120,
+   "glb_bytes": 7348
+  },
+  "COL_A23": {
+   "tris": 108,
+   "glb_bytes": 6700
+  },
+  "COL_A24": {
+   "tris": 108,
+   "glb_bytes": 6696
+  },
+  "COL_CH1": {
+   "tris": 156,
+   "glb_bytes": 9288
+  },
+  "COL_CH2": {
+   "tris": 144,
+   "glb_bytes": 8644
+  },
+  "COL_CH3": {
+   "tris": 108,
+   "glb_bytes": 6696
+  },
+  "COL_CH4": {
+   "tris": 204,
+   "glb_bytes": 11884
+  },
+  "ELEV_Cargo_Elevator_Shaft": {
+   "tris": 656,
+   "glb_bytes": 62760
+  },
+  "PELEV_Elevator_Bottom_Passage": {
+   "tris": 574,
+   "glb_bytes": 75656
+  },
+  "S01_Office_Storage_Room": {
+   "tris": 1330,
+   "glb_bytes": 105204
+  },
+  "S02_Warehouse_Vault": {
+   "tris": 1504,
+   "glb_bytes": 129876
+  },
+  "S03_Tunnel_Shrine": {
+   "tris": 1716,
+   "glb_bytes": 146968
+  },
+  "S04_Research_File_Room": {
+   "tris": 2092,
+   "glb_bytes": 170056
+  },
+  "S05_Archive_Vault": {
+   "tris": 1944,
+   "glb_bytes": 151104
+  },
+  "S06_Core_Alcove": {
+   "tris": 1604,
+   "glb_bytes": 165156
+  },
+  "SMU_access_panel": {
+   "tris": 120,
+   "glb_bytes": 16044
+  },
+  "SMU_access_panel_LOD1": {
+   "tris": 47,
+   "glb_bytes": 11844
+  },
+  "SMU_access_panel_LOD2": {
+   "tris": 19,
+   "glb_bytes": 10352
+  },
+  "SMU_archive_box": {
+   "tris": 48,
+   "glb_bytes": 6268
+  },
+  "SMU_archive_box_LOD1": {
+   "tris": 18,
+   "glb_bytes": 4356
+  },
+  "SMU_archive_box_LOD2": {
+   "tris": 6,
+   "glb_bytes": 3584
+  },
+  "SMU_broken_chair": {
+   "tris": 60,
+   "glb_bytes": 6396
+  },
+  "SMU_broken_chair_LOD1": {
+   "tris": 24,
+   "glb_bytes": 3944
+  },
+  "SMU_broken_chair_LOD2": {
+   "tris": 7,
+   "glb_bytes": 2776
+  },
+  "SMU_cardboard_box": {
+   "tris": 60,
+   "glb_bytes": 6396
+  },
+  "SMU_cardboard_box_LOD1": {
+   "tris": 24,
+   "glb_bytes": 3940
+  },
+  "SMU_cardboard_box_LOD2": {
+   "tris": 7,
+   "glb_bytes": 2772
+  },
+  "SMU_ceiling_fan": {
+   "tris": 200,
+   "glb_bytes": 17488
+  },
+  "SMU_ceiling_fan_LOD1": {
+   "tris": 78,
+   "glb_bytes": 9004
+  },
+  "SMU_ceiling_fan_LOD2": {
+   "tris": 34,
+   "glb_bytes": 7068
+  },
+  "SMU_clue_board_experiment": {
+   "tris": 336,
+   "glb_bytes": 28756
+  },
+  "SMU_clue_board_experiment_LOD1": {
+   "tris": 150,
+   "glb_bytes": 18224
+  },
+  "SMU_clue_board_experiment_LOD2": {
+   "tris": 64,
+   "glb_bytes": 12308
+  },
+  "SMU_clue_board_gauges": {
+   "tris": 408,
+   "glb_bytes": 32164
+  },
+  "SMU_clue_board_gauges_LOD1": {
+   "tris": 176,
+   "glb_bytes": 18552
+  },
+  "SMU_clue_board_gauges_LOD2": {
+   "tris": 74,
+   "glb_bytes": 12232
+  },
+  "SMU_clue_board_sequence": {
+   "tris": 264,
+   "glb_bytes": 24544
+  },
+  "SMU_clue_board_sequence_LOD1": {
+   "tris": 102,
+   "glb_bytes": 13720
+  },
+  "SMU_clue_board_sequence_LOD2": {
+   "tris": 33,
+   "glb_bytes": 9052
+  },
+  "SMU_clue_board_switches": {
+   "tris": 236,
+   "glb_bytes": 24152
+  },
+  "SMU_clue_board_switches_LOD1": {
+   "tris": 102,
+   "glb_bytes": 16672
+  },
+  "SMU_clue_board_switches_LOD2": {
+   "tris": 35,
+   "glb_bytes": 11112
+  },
+  "SMU_clue_board_symbols": {
+   "tris": 344,
+   "glb_bytes": 30012
+  },
+  "SMU_clue_board_symbols_LOD1": {
+   "tris": 134,
+   "glb_bytes": 16488
+  },
+  "SMU_clue_board_symbols_LOD2": {
+   "tris": 45,
+   "glb_bytes": 10016
+  },
+  "SMU_computer_workstation": {
+   "tris": 172,
+   "glb_bytes": 19008
+  },
+  "SMU_computer_workstation_LOD1": {
+   "tris": 72,
+   "glb_bytes": 13044
+  },
+  "SMU_computer_workstation_LOD2": {
+   "tris": 24,
+   "glb_bytes": 9936
+  },
+  "SMU_crt_monitor": {
+   "tris": 60,
+   "glb_bytes": 8520
+  },
+  "SMU_crt_monitor_LOD1": {
+   "tris": 24,
+   "glb_bytes": 6728
+  },
+  "SMU_crt_monitor_LOD2": {
+   "tris": 7,
+   "glb_bytes": 5428
+  },
+  "SMU_emergency_light": {
+   "tris": 108,
+   "glb_bytes": 9948
+  },
+  "SMU_emergency_light_LOD1": {
+   "tris": 45,
+   "glb_bytes": 5636
+  },
+  "SMU_emergency_light_LOD2": {
+   "tris": 16,
+   "glb_bytes": 3756
+  },
+  "SMU_employee_board": {
+   "tris": 192,
+   "glb_bytes": 19536
+  },
+  "SMU_employee_board_LOD1": {
+   "tris": 72,
+   "glb_bytes": 11784
+  },
+  "SMU_employee_board_LOD2": {
+   "tris": 24,
+   "glb_bytes": 8504
+  },
+  "SMU_experiment_container": {
+   "tris": 304,
+   "glb_bytes": 26444
+  },
+  "SMU_experiment_container_LOD1": {
+   "tris": 149,
+   "glb_bytes": 18292
+  },
+  "SMU_experiment_container_LOD2": {
+   "tris": 72,
+   "glb_bytes": 14012
+  },
+  "SMU_experiment_container_blue": {
+   "tris": 304,
+   "glb_bytes": 26452
+  },
+  "SMU_experiment_container_blue_LOD1": {
+   "tris": 149,
+   "glb_bytes": 18300
+  },
+  "SMU_experiment_container_blue_LOD2": {
+   "tris": 72,
+   "glb_bytes": 14020
+  },
+  "SMU_experiment_container_red": {
+   "tris": 304,
+   "glb_bytes": 26452
+  },
+  "SMU_experiment_container_red_LOD1": {
+   "tris": 149,
+   "glb_bytes": 18300
+  },
+  "SMU_experiment_container_red_LOD2": {
+   "tris": 72,
+   "glb_bytes": 14020
+  },
+  "SMU_filing_cabinet": {
+   "tris": 156,
+   "glb_bytes": 15244
+  },
+  "SMU_filing_cabinet_LOD1": {
+   "tris": 60,
+   "glb_bytes": 9396
+  },
+  "SMU_filing_cabinet_LOD2": {
+   "tris": 25,
+   "glb_bytes": 7084
+  },
+  "SMU_fire_extinguisher": {
+   "tris": 108,
+   "glb_bytes": 11736
+  },
+  "SMU_fire_extinguisher_LOD1": {
+   "tris": 52,
+   "glb_bytes": 8964
+  },
+  "SMU_fire_extinguisher_LOD2": {
+   "tris": 22,
+   "glb_bytes": 6592
+  },
+  "SMU_fuse_item": {
+   "tris": 96,
+   "glb_bytes": 9268
+  },
+  "SMU_fuse_item_LOD1": {
+   "tris": 46,
+   "glb_bytes": 6916
+  },
+  "SMU_fuse_item_LOD2": {
+   "tris": 23,
+   "glb_bytes": 5528
+  },
+  "SMU_fuse_panel": {
+   "tris": 228,
+   "glb_bytes": 25020
+  },
+  "SMU_fuse_panel_LOD1": {
+   "tris": 88,
+   "glb_bytes": 16420
+  },
+  "SMU_fuse_panel_LOD2": {
+   "tris": 34,
+   "glb_bytes": 13448
+  },
+  "SMU_glass_partition": {
+   "tris": 84,
+   "glb_bytes": 8840
+  },
+  "SMU_glass_partition_LOD1": {
+   "tris": 33,
+   "glb_bytes": 5520
+  },
+  "SMU_glass_partition_LOD2": {
+   "tris": 10,
+   "glb_bytes": 3996
+  },
+  "SMU_hanging_cables": {
+   "tris": 192,
+   "glb_bytes": 15504
+  },
+  "SMU_hanging_cables_LOD1": {
+   "tris": 96,
+   "glb_bytes": 10716
+  },
+  "SMU_hanging_cables_LOD2": {
+   "tris": 37,
+   "glb_bytes": 6156
+  },
+  "SMU_hidden_document": {
+   "tris": 48,
+   "glb_bytes": 6488
+  },
+  "SMU_hidden_document_LOD1": {
+   "tris": 18,
+   "glb_bytes": 4580
+  },
+  "SMU_hidden_document_LOD2": {
+   "tris": 6,
+   "glb_bytes": 3788
+  },
+  "SMU_iv_stand": {
+   "tris": 80,
+   "glb_bytes": 9572
+  },
+  "SMU_iv_stand_LOD1": {
+   "tris": 35,
+   "glb_bytes": 6640
+  },
+  "SMU_iv_stand_LOD2": {
+   "tris": 10,
+   "glb_bytes": 4836
+  },
+  "SMU_junction_box": {
+   "tris": 144,
+   "glb_bytes": 15024
+  },
+  "SMU_junction_box_LOD1": {
+   "tris": 66,
+   "glb_bytes": 10840
+  },
+  "SMU_junction_box_LOD2": {
+   "tris": 31,
+   "glb_bytes": 8816
+  },
+  "SMU_keycard_reader": {
+   "tris": 48,
+   "glb_bytes": 7076
+  },
+  "SMU_keycard_reader_LOD1": {
+   "tris": 18,
+   "glb_bytes": 5280
+  },
+  "SMU_keycard_reader_LOD2": {
+   "tris": 9,
+   "glb_bytes": 4952
+  },
+  "SMU_lab_console": {
+   "tris": 252,
+   "glb_bytes": 24404
+  },
+  "SMU_lab_console_LOD1": {
+   "tris": 122,
+   "glb_bytes": 18240
+  },
+  "SMU_lab_console_LOD2": {
+   "tris": 47,
+   "glb_bytes": 12284
+  },
+  "SMU_lab_glassware": {
+   "tris": 180,
+   "glb_bytes": 16092
+  },
+  "SMU_lab_glassware_LOD1": {
+   "tris": 90,
+   "glb_bytes": 12416
+  },
+  "SMU_lab_glassware_LOD2": {
+   "tris": 42,
+   "glb_bytes": 8872
+  },
+  "SMU_machine_console": {
+   "tris": 156,
+   "glb_bytes": 19924
+  },
+  "SMU_machine_console_LOD1": {
+   "tris": 66,
+   "glb_bytes": 14764
+  },
+  "SMU_machine_console_LOD2": {
+   "tris": 25,
+   "glb_bytes": 12032
+  },
+  "SMU_medical_monitor": {
+   "tris": 68,
+   "glb_bytes": 9676
+  },
+  "SMU_medical_monitor_LOD1": {
+   "tris": 31,
+   "glb_bytes": 7572
+  },
+  "SMU_medical_monitor_LOD2": {
+   "tris": 8,
+   "glb_bytes": 5692
+  },
+  "SMU_memory_archive": {
+   "tris": 136,
+   "glb_bytes": 14320
+  },
+  "SMU_memory_archive_LOD1": {
+   "tris": 59,
+   "glb_bytes": 9600
+  },
+  "SMU_memory_archive_LOD2": {
+   "tris": 23,
+   "glb_bytes": 7084
+  },
+  "SMU_pallet_stack": {
+   "tris": 192,
+   "glb_bytes": 15892
+  },
+  "SMU_pallet_stack_LOD1": {
+   "tris": 84,
+   "glb_bytes": 9144
+  },
+  "SMU_pallet_stack_LOD2": {
+   "tris": 27,
+   "glb_bytes": 5244
+  },
+  "SMU_paper_scatter": {
+   "tris": 84,
+   "glb_bytes": 8100
+  },
+  "SMU_paper_scatter_LOD1": {
+   "tris": 38,
+   "glb_bytes": 5200
+  },
+  "SMU_paper_scatter_LOD2": {
+   "tris": 10,
+   "glb_bytes": 3028
+  },
+  "SMU_pressure_gauge": {
+   "tris": 316,
+   "glb_bytes": 25916
+  },
+  "SMU_pressure_gauge_LOD1": {
+   "tris": 150,
+   "glb_bytes": 15868
+  },
+  "SMU_pressure_gauge_LOD2": {
+   "tris": 60,
+   "glb_bytes": 10916
+  },
+  "SMU_puddle": {
+   "tris": 64,
+   "glb_bytes": 5144
+  },
+  "SMU_puddle_LOD1": {
+   "tris": 32,
+   "glb_bytes": 3292
+  },
+  "SMU_puddle_LOD2": {
+   "tris": 15,
+   "glb_bytes": 2320
+  },
+  "SMU_security_camera": {
+   "tris": 80,
+   "glb_bytes": 10528
+  },
+  "SMU_security_camera_LOD1": {
+   "tris": 36,
+   "glb_bytes": 8188
+  },
+  "SMU_security_camera_LOD2": {
+   "tris": 14,
+   "glb_bytes": 6368
+  },
+  "SMU_showroom_display": {
+   "tris": 220,
+   "glb_bytes": 21028
+  },
+  "SMU_showroom_display_LOD1": {
+   "tris": 102,
+   "glb_bytes": 14560
+  },
+  "SMU_showroom_display_LOD2": {
+   "tris": 39,
+   "glb_bytes": 9992
+  },
+  "SMU_shrine_lamp": {
+   "tris": 116,
+   "glb_bytes": 13548
+  },
+  "SMU_shrine_lamp_LOD1": {
+   "tris": 52,
+   "glb_bytes": 9784
+  },
+  "SMU_shrine_lamp_LOD2": {
+   "tris": 19,
+   "glb_bytes": 7764
+  },
+  "SMU_switchboard": {
+   "tris": 336,
+   "glb_bytes": 32180
+  },
+  "SMU_switchboard_LOD1": {
+   "tris": 150,
+   "glb_bytes": 21696
+  },
+  "SMU_switchboard_LOD2": {
+   "tris": 64,
+   "glb_bytes": 16160
+  },
+  "SMU_symbol_box_blue": {
+   "tris": 84,
+   "glb_bytes": 8624
+  },
+  "SMU_symbol_box_blue_LOD1": {
+   "tris": 36,
+   "glb_bytes": 5324
+  },
+  "SMU_symbol_box_blue_LOD2": {
+   "tris": 14,
+   "glb_bytes": 4216
+  },
+  "SMU_symbol_box_green": {
+   "tris": 72,
+   "glb_bytes": 8184
+  },
+  "SMU_symbol_box_green_LOD1": {
+   "tris": 28,
+   "glb_bytes": 5164
+  },
+  "SMU_symbol_box_green_LOD2": {
+   "tris": 9,
+   "glb_bytes": 3844
+  },
+  "SMU_symbol_box_red": {
+   "tris": 60,
+   "glb_bytes": 7048
+  },
+  "SMU_symbol_box_red_LOD1": {
+   "tris": 24,
+   "glb_bytes": 4856
+  },
+  "SMU_symbol_box_red_LOD2": {
+   "tris": 7,
+   "glb_bytes": 3680
+  },
+  "SMU_symbol_box_yellow": {
+   "tris": 64,
+   "glb_bytes": 7756
+  },
+  "SMU_symbol_box_yellow_LOD1": {
+   "tris": 27,
+   "glb_bytes": 5196
+  },
+  "SMU_symbol_box_yellow_LOD2": {
+   "tris": 8,
+   "glb_bytes": 3812
+  },
+  "SMU_teddy_bear": {
+   "tris": 180,
+   "glb_bytes": 15000
+  },
+  "SMU_teddy_bear_LOD1": {
+   "tris": 86,
+   "glb_bytes": 10200
+  },
+  "SMU_teddy_bear_LOD2": {
+   "tris": 34,
+   "glb_bytes": 6044
+  },
+  "SMU_toy_display": {
+   "tris": 244,
+   "glb_bytes": 22728
+  },
+  "SMU_toy_display_LOD1": {
+   "tris": 111,
+   "glb_bytes": 15680
+  },
+  "SMU_toy_display_LOD2": {
+   "tris": 45,
+   "glb_bytes": 10772
+  },
+  "SMU_toy_doll": {
+   "tris": 156,
+   "glb_bytes": 13316
+  },
+  "SMU_toy_doll_LOD1": {
+   "tris": 76,
+   "glb_bytes": 9248
+  },
+  "SMU_toy_doll_LOD2": {
+   "tris": 29,
+   "glb_bytes": 5732
+  },
+  "SMU_toy_parts": {
+   "tris": 112,
+   "glb_bytes": 12408
+  },
+  "SMU_toy_parts_LOD1": {
+   "tris": 48,
+   "glb_bytes": 8572
+  },
+  "SMU_toy_parts_LOD2": {
+   "tris": 18,
+   "glb_bytes": 6516
+  },
+  "SMU_valve_manifold": {
+   "tris": 668,
+   "glb_bytes": 49356
+  },
+  "SMU_valve_manifold_LOD1": {
+   "tris": 313,
+   "glb_bytes": 28748
+  },
+  "SMU_valve_manifold_LOD2": {
+   "tris": 142,
+   "glb_bytes": 19044
+  },
+  "SMU_warning_board": {
+   "tris": 84,
+   "glb_bytes": 8716
+  },
+  "SMU_warning_board_LOD1": {
+   "tris": 32,
+   "glb_bytes": 5416
+  },
+  "SMU_warning_board_LOD2": {
+   "tris": 10,
+   "glb_bytes": 3924
+  },
+  "SM_archive_shelf": {
+   "tris": 324,
+   "glb_bytes": 23828
+  },
+  "SM_archive_shelf_LOD1": {
+   "tris": 130,
+   "glb_bytes": 10756
+  },
+  "SM_archive_shelf_LOD2": {
+   "tris": 40,
+   "glb_bytes": 4388
+  },
+  "SM_barrel": {
+   "tris": 112,
+   "glb_bytes": 7968
+  },
+  "SM_barrel_LOD1": {
+   "tris": 38,
+   "glb_bytes": 3416
+  },
+  "SM_barrel_LOD2": {
+   "tris": 20,
+   "glb_bytes": 2736
+  },
+  "SM_bed": {
+   "tris": 96,
+   "glb_bytes": 7816
+  },
+  "SM_bed_LOD1": {
+   "tris": 38,
+   "glb_bytes": 3876
+  },
+  "SM_bed_LOD2": {
+   "tris": 12,
+   "glb_bytes": 2052
+  },
+  "SM_cabinet": {
+   "tris": 36,
+   "glb_bytes": 3668
+  },
+  "SM_cabinet_LOD1": {
+   "tris": 15,
+   "glb_bytes": 2232
+  },
+  "SM_cabinet_LOD2": {
+   "tris": 4,
+   "glb_bytes": 1488
+  },
+  "SM_cable_tray": {
+   "tris": 72,
+   "glb_bytes": 6192
+  },
+  "SM_cable_tray_LOD1": {
+   "tris": 28,
+   "glb_bytes": 3136
+  },
+  "SM_cable_tray_LOD2": {
+   "tris": 9,
+   "glb_bytes": 1836
+  },
+  "SM_car": {
+   "tris": 172,
+   "glb_bytes": 12164
+  },
+  "SM_car_LOD1": {
+   "tris": 80,
+   "glb_bytes": 7064
+  },
+  "SM_car_LOD2": {
+   "tris": 34,
+   "glb_bytes": 3924
+  },
+  "SM_catwalk": {
+   "tris": 60,
+   "glb_bytes": 5304
+  },
+  "SM_catwalk_LOD1": {
+   "tris": 24,
+   "glb_bytes": 2840
+  },
+  "SM_catwalk_LOD2": {
+   "tris": 7,
+   "glb_bytes": 1680
+  },
+  "SM_chair": {
+   "tris": 48,
+   "glb_bytes": 4508
+  },
+  "SM_chair_LOD1": {
+   "tris": 20,
+   "glb_bytes": 2676
+  },
+  "SM_chair_LOD2": {
+   "tris": 6,
+   "glb_bytes": 1628
+  },
+  "SM_console": {
+   "tris": 60,
+   "glb_bytes": 5356
+  },
+  "SM_console_LOD1": {
+   "tris": 24,
+   "glb_bytes": 2892
+  },
+  "SM_console_LOD2": {
+   "tris": 7,
+   "glb_bytes": 1752
+  },
+  "SM_conveyor": {
+   "tris": 72,
+   "glb_bytes": 6164
+  },
+  "SM_conveyor_LOD1": {
+   "tris": 28,
+   "glb_bytes": 3140
+  },
+  "SM_conveyor_LOD2": {
+   "tris": 9,
+   "glb_bytes": 1840
+  },
+  "SM_core_reactor": {
+   "tris": 468,
+   "glb_bytes": 29308
+  },
+  "SM_core_reactor_LOD1": {
+   "tris": 188,
+   "glb_bytes": 13612
+  },
+  "SM_core_reactor_LOD2": {
+   "tris": 93,
+   "glb_bytes": 8012
+  },
+  "SM_crate": {
+   "tris": 36,
+   "glb_bytes": 3664
+  },
+  "SM_crate_LOD1": {
+   "tris": 14,
+   "glb_bytes": 2184
+  },
+  "SM_crate_LOD2": {
+   "tris": 6,
+   "glb_bytes": 1752
+  },
+  "SM_cubicle": {
+   "tris": 84,
+   "glb_bytes": 7036
+  },
+  "SM_cubicle_LOD1": {
+   "tris": 34,
+   "glb_bytes": 3656
+  },
+  "SM_cubicle_LOD2": {
+   "tris": 10,
+   "glb_bytes": 1972
+  },
+  "SM_desk": {
+   "tris": 48,
+   "glb_bytes": 4508
+  },
+  "SM_desk_LOD1": {
+   "tris": 18,
+   "glb_bytes": 2400
+  },
+  "SM_desk_LOD2": {
+   "tris": 6,
+   "glb_bytes": 1624
+  },
+  "SM_elevator_car": {
+   "tris": 84,
+   "glb_bytes": 7040
+  },
+  "SM_elevator_car_LOD1": {
+   "tris": 32,
+   "glb_bytes": 3460
+  },
+  "SM_elevator_car_LOD2": {
+   "tris": 10,
+   "glb_bytes": 1984
+  },
+  "SM_fence": {
+   "tris": 180,
+   "glb_bytes": 13708
+  },
+  "SM_fence_LOD1": {
+   "tris": 70,
+   "glb_bytes": 6132
+  },
+  "SM_fence_LOD2": {
+   "tris": 25,
+   "glb_bytes": 3264
+  },
+  "SM_generator": {
+   "tris": 76,
+   "glb_bytes": 6196
+  },
+  "SM_generator_LOD1": {
+   "tris": 34,
+   "glb_bytes": 3700
+  },
+  "SM_generator_LOD2": {
+   "tris": 13,
+   "glb_bytes": 2196
+  },
+  "SM_gurney": {
+   "tris": 112,
+   "glb_bytes": 8736
+  },
+  "SM_gurney_LOD1": {
+   "tris": 46,
+   "glb_bytes": 4648
+  },
+  "SM_gurney_LOD2": {
+   "tris": 20,
+   "glb_bytes": 2948
+  },
+  "SM_lab_table": {
+   "tris": 96,
+   "glb_bytes": 7864
+  },
+  "SM_lab_table_LOD1": {
+   "tris": 44,
+   "glb_bytes": 4740
+  },
+  "SM_lab_table_LOD2": {
+   "tris": 12,
+   "glb_bytes": 2104
+  },
+  "SM_lamp_post": {
+   "tris": 44,
+   "glb_bytes": 4112
+  },
+  "SM_lamp_post_LOD1": {
+   "tris": 20,
+   "glb_bytes": 2620
+  },
+  "SM_lamp_post_LOD2": {
+   "tris": 7,
+   "glb_bytes": 1804
+  },
+  "SM_locker": {
+   "tris": 108,
+   "glb_bytes": 8700
+  },
+  "SM_locker_LOD1": {
+   "tris": 42,
+   "glb_bytes": 4140
+  },
+  "SM_locker_LOD2": {
+   "tris": 18,
+   "glb_bytes": 2712
+  },
+  "SM_machine": {
+   "tris": 76,
+   "glb_bytes": 6216
+  },
+  "SM_machine_LOD1": {
+   "tris": 34,
+   "glb_bytes": 3652
+  },
+  "SM_machine_LOD2": {
+   "tris": 13,
+   "glb_bytes": 2280
+  },
+  "SM_monitor_wall": {
+   "tris": 84,
+   "glb_bytes": 7032
+  },
+  "SM_monitor_wall_LOD1": {
+   "tris": 34,
+   "glb_bytes": 3716
+  },
+  "SM_monitor_wall_LOD2": {
+   "tris": 10,
+   "glb_bytes": 1980
+  },
+  "SM_pillar": {
+   "tris": 36,
+   "glb_bytes": 3652
+  },
+  "SM_pillar_LOD1": {
+   "tris": 14,
+   "glb_bytes": 2176
+  },
+  "SM_pillar_LOD2": {
+   "tris": 4,
+   "glb_bytes": 1472
+  },
+  "SM_pipe_run": {
+   "tris": 148,
+   "glb_bytes": 10476
+  },
+  "SM_pipe_run_LOD1": {
+   "tris": 70,
+   "glb_bytes": 5912
+  },
+  "SM_pipe_run_LOD2": {
+   "tris": 22,
+   "glb_bytes": 2804
+  },
+  "SM_pump": {
+   "tris": 80,
+   "glb_bytes": 6240
+  },
+  "SM_pump_LOD1": {
+   "tris": 38,
+   "glb_bytes": 3996
+  },
+  "SM_pump_LOD2": {
+   "tris": 16,
+   "glb_bytes": 2536
+  },
+  "SM_rack": {
+   "tris": 240,
+   "glb_bytes": 17924
+  },
+  "SM_rack_LOD1": {
+   "tris": 96,
+   "glb_bytes": 7968
+  },
+  "SM_rack_LOD2": {
+   "tris": 30,
+   "glb_bytes": 3532
+  },
+  "SM_railing": {
+   "tris": 60,
+   "glb_bytes": 5324
+  },
+  "SM_railing_LOD1": {
+   "tris": 24,
+   "glb_bytes": 2924
+  },
+  "SM_railing_LOD2": {
+   "tris": 9,
+   "glb_bytes": 1968
+  },
+  "SM_security_desk": {
+   "tris": 96,
+   "glb_bytes": 7888
+  },
+  "SM_security_desk_LOD1": {
+   "tris": 38,
+   "glb_bytes": 4012
+  },
+  "SM_security_desk_LOD2": {
+   "tris": 16,
+   "glb_bytes": 2600
+  },
+  "SM_server_rack": {
+   "tris": 84,
+   "glb_bytes": 7016
+  },
+  "SM_server_rack_LOD1": {
+   "tris": 32,
+   "glb_bytes": 3432
+  },
+  "SM_server_rack_LOD2": {
+   "tris": 13,
+   "glb_bytes": 2260
+  },
+  "SM_shelf": {
+   "tris": 156,
+   "glb_bytes": 12060
+  },
+  "SM_shelf_LOD1": {
+   "tris": 62,
+   "glb_bytes": 5800
+  },
+  "SM_shelf_LOD2": {
+   "tris": 19,
+   "glb_bytes": 2688
+  },
+  "SM_showroom_shelf": {
+   "tris": 192,
+   "glb_bytes": 14616
+  },
+  "SM_showroom_shelf_LOD1": {
+   "tris": 74,
+   "glb_bytes": 6480
+  },
+  "SM_showroom_shelf_LOD2": {
+   "tris": 24,
+   "glb_bytes": 3100
+  },
+  "SM_sign": {
+   "tris": 48,
+   "glb_bytes": 4508
+  },
+  "SM_sign_LOD1": {
+   "tris": 18,
+   "glb_bytes": 2400
+  },
+  "SM_sign_LOD2": {
+   "tris": 6,
+   "glb_bytes": 1624
+  },
+  "SM_sink": {
+   "tris": 52,
+   "glb_bytes": 4520
+  },
+  "SM_sink_LOD1": {
+   "tris": 25,
+   "glb_bytes": 2916
+  },
+  "SM_sink_LOD2": {
+   "tris": 10,
+   "glb_bytes": 2020
+  },
+  "SM_tank": {
+   "tris": 260,
+   "glb_bytes": 16488
+  },
+  "SM_tank_LOD1": {
+   "tris": 118,
+   "glb_bytes": 8656
+  },
+  "SM_tank_LOD2": {
+   "tris": 38,
+   "glb_bytes": 3352
+  },
+  "SM_test_pod": {
+   "tris": 184,
+   "glb_bytes": 12248
+  },
+  "SM_test_pod_LOD1": {
+   "tris": 86,
+   "glb_bytes": 6796
+  },
+  "SM_test_pod_LOD2": {
+   "tris": 44,
+   "glb_bytes": 4364
+  },
+  "SM_toy_animal": {
+   "tris": 72,
+   "glb_bytes": 6208
+  },
+  "SM_toy_animal_LOD1": {
+   "tris": 30,
+   "glb_bytes": 3340
+  },
+  "SM_toy_animal_LOD2": {
+   "tris": 12,
+   "glb_bytes": 2204
+  },
+  "SM_toy_block": {
+   "tris": 36,
+   "glb_bytes": 3680
+  },
+  "SM_toy_block_LOD1": {
+   "tris": 15,
+   "glb_bytes": 2240
+  },
+  "SM_toy_block_LOD2": {
+   "tris": 6,
+   "glb_bytes": 1764
+  },
+  "SM_transformer": {
+   "tris": 120,
+   "glb_bytes": 8796
+  },
+  "SM_transformer_LOD1": {
+   "tris": 60,
+   "glb_bytes": 6132
+  },
+  "SM_transformer_LOD2": {
+   "tris": 25,
+   "glb_bytes": 3132
+  },
+  "SM_tree": {
+   "tris": 108,
+   "glb_bytes": 7752
+  },
+  "SM_tree_LOD1": {
+   "tris": 54,
+   "glb_bytes": 5312
+  },
+  "SM_tree_LOD2": {
+   "tris": 25,
+   "glb_bytes": 3500
+  },
+  "SM_valve": {
+   "tris": 96,
+   "glb_bytes": 7104
+  },
+  "SM_valve_LOD1": {
+   "tris": 36,
+   "glb_bytes": 3660
+  },
+  "SM_valve_LOD2": {
+   "tris": 17,
+   "glb_bytes": 2560
+  },
+  "SM_workbench": {
+   "tris": 84,
+   "glb_bytes": 7008
+  },
+  "SM_workbench_LOD1": {
+   "tris": 33,
+   "glb_bytes": 3464
+  },
+  "SM_workbench_LOD2": {
+   "tris": 10,
+   "glb_bytes": 1944
+  }
+ }
+}

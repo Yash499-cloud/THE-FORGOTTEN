@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx_lod/LOD2/SM_chair_LOD2.fbx",
+ "output": "/content/tf_out/glb/SM_chair_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 6,
+ "vertices": 14,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -0.275,
+  4.725,
+  -0.0
+ ],
+ "bounds_max": [
+  0.275,
+  5.275,
+  1.025
+ ],
+ "nodes": [
+  {
+   "name": "SM_chair",
+   "tris": 6,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.55,
+  0.55,
+  1.025
+ ],
+ "glb_bytes": 1628
+}

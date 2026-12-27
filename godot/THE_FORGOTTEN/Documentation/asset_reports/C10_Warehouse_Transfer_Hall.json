@@ -1,0 +1,545 @@
+{
+ "source": "/content/tf_src/exports/unity/fbx/corridors/C10_Warehouse_Transfer_Hall_upgraded.fbx",
+ "output": "/content/tf_out/glb/C10_Warehouse_Transfer_Hall.glb",
+ "objects": 38,
+ "mesh_objects": 38,
+ "triangles": 754,
+ "vertices": 532,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive",
+  "U_color_trim",
+  "U_stain",
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_paper",
+  "U_cream",
+  "U_company_blue",
+  "U_steel_dark",
+  "U_wood",
+  "U_em_cold"
+ ],
+ "objects_without_uv": [
+  "UPG_C10_AccentHousing"
+ ],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -173.17,
+  73.875,
+  -0.3
+ ],
+ "bounds_max": [
+  -164.83,
+  78.125,
+  5.47
+ ],
+ "nodes": [
+  {
+   "name": "C10_Floor",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_Ceil",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_W_0",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_W_lintel_1",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_DF_P20_L",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_DF_P20_R",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_DF_P20_T",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_W_2",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_E_3",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_E_lintel_4",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_DF_P19_L",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_DF_P19_R",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_DF_P19_T",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_E_5",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_S_6",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_W_N_7",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_Pipe_0",
+   "tris": 148,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "C10_Strip",
+   "tris": 12,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  },
+  {
+   "name": "UPG_C10_FloorFinish",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_HazardEnd_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_HazardEnd_1",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_Upper_N_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_Band_N_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_Stripe_N_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_Upper_S_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_Band_S_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_Stripe_S_0",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_CeilCoat",
+   "tris": 2,
+   "materials": [
+    "U_color_trim"
+   ]
+  },
+  {
+   "name": "UPG_C10_Stain_0",
+   "tris": 2,
+   "materials": [
+    "U_stain"
+   ]
+  },
+  {
+   "name": "UPG_C10_Stain_1",
+   "tris": 2,
+   "materials": [
+    "U_stain"
+   ]
+  },
+  {
+   "name": "UPG_C10_Sign_0_10",
+   "tris": 2,
+   "materials": [
+    "U_atlas_ui"
+   ]
+  },
+  {
+   "name": "UPG_C10_Sign_1_0",
+   "tris": 2,
+   "materials": [
+    "U_atlas_ui"
+   ]
+  },
+  {
+   "name": "UPG_C10_archive_box_0",
+   "tris": 48,
+   "materials": [
+    "U_cardboard",
+    "U_paper",
+    "U_cream"
+   ]
+  },
+  {
+   "name": "UPG_C10_cardboard_box_1",
+   "tris": 60,
+   "materials": [
+    "U_cardboard",
+    "U_paper"
+   ]
+  },
+  {
+   "name": "UPG_C10_broken_chair_2",
+   "tris": 60,
+   "materials": [
+    "U_company_blue",
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "UPG_C10_pallet_stack_3",
+   "tris": 192,
+   "materials": [
+    "U_cardboard",
+    "U_paper",
+    "U_wood"
+   ]
+  },
+  {
+   "name": "UPG_C10_AccentHousing",
+   "tris": 12,
+   "materials": [
+    "U_steel_dark"
+   ]
+  },
+  {
+   "name": "UPG_C10_AccentGlow",
+   "tris": 2,
+   "materials": [
+    "U_em_cold"
+   ]
+  }
+ ],
+ "material_count": 23,
+ "size": [
+  8.34,
+  4.25,
+  5.77
+ ],
+ "glb_bytes": 81564
+}

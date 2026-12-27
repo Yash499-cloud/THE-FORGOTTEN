@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_toy_block.fbx",
+ "output": "/content/tf_out/glb/SM_toy_block.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 36,
+ "vertices": 24,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  9.64,
+  24.64,
+  -0.0
+ ],
+ "bounds_max": [
+  10.36,
+  25.36,
+  0.745
+ ],
+ "nodes": [
+  {
+   "name": "SM_toy_block",
+   "tris": 36,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.72,
+  0.72,
+  0.745
+ ],
+ "glb_bytes": 3680
+}

@@ -1,0 +1,54 @@
+== export start 05:36:21 version=config/version="1.3.0" java=/usr/lib/jvm/java-21-openjdk-amd64
+export rc=0
+Signed
+export: end
+-rw-r--r-- 1 root root 54561015 Dec 27 05:36 builds/android/THE_FORGOTTEN_v1.3_GAMEFLOW_FIX.apk
+-rw-r--r-- 1 root root   436146 Dec 27 05:36 builds/android/THE_FORGOTTEN_v1.3_GAMEFLOW_FIX.apk.idsig
+95babdce80a6693cff9f35ae7c3277063b438373c870f17ab1fd7cc6474620ae  builds/android/THE_FORGOTTEN_v1.3_GAMEFLOW_FIX.apk
+== apksigner
+[0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate
+[0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Android Debug, O=Android, C=US
+Signer #1 certificate SHA-256 digest: 7e4231c2a1e116cbcd638f503a263e6b878c6d82d73ad459762765c9bd18bd17
+Signer #1 certificate SHA-1 digest: bd30e10368c4521923c4d264a9f4a7cf866be199
+Signer #1 certificate MD5 digest: a949146ff914f0a141004451faacffdb
+== natives
+  6933952  2026-12-27 05:36   lib/arm64-v8a/libc++_shared.so
+ 65494072  2026-12-27 05:36   lib/arm64-v8a/libgodot_android.so
+== pck/assets
+    43168  2026-12-27 05:36   assets/.godot/imported/A01_Forest.glb-3b0d325a76a857f15340d67dd8580ee7.scn
+      171  2026-12-27 05:36   assets/Assets/Architecture/A01_Forest.glb.import
+    44280  2026-12-27 05:36   assets/.godot/imported/A02_Parking.glb-0872f833c237649dc110198533e4bbf7.scn
+      173  2026-12-27 05:36   assets/Assets/Architecture/A02_Parking.glb.import
+    54185  2026-12-27 05:36   assets/.godot/imported/A03_Checkpoint.glb-2563cff209f9612f6446ff540f751256.scn
+      175  2026-12-27 05:36   assets/Assets/Architecture/A03_Checkpoint.glb.import
+    79869  2026-12-27 05:36   assets/.godot/imported/A04_Dock.glb-a300695dc53ec53d4c9fc9bc72bf7e71.scn
+      170  2026-12-27 05:36   assets/Assets/Architecture/A04_Dock.glb.import
+    69446  2026-12-27 05:36   assets/.godot/imported/A05_Reception.glb-5551ab175dd0461dc38e7ec194641bd7.scn
+      175  2026-12-27 05:36   assets/Assets/Architecture/A05_Reception.glb.import
+    70257  2026-12-27 05:36   assets/.godot/imported/A06_Office.glb-517465c35b949a2a5cd6fcb813ac4b8d.scn
+      172  2026-12-27 05:36   assets/Assets/Architecture/A06_Office.glb.import
+== badging
+package: name='com.theforgotten.game' versionCode='3' versionName='1.3.0' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+sdkVersion:'21'
+application-label:'THE FORGOTTEN'
+application-label-af:'THE FORGOTTEN'
+application-label-am:'THE FORGOTTEN'
+application-label-ar:'THE FORGOTTEN'
+== renderer in APK
+Mobile
+rendering/renderer/rendering_method
+mobile
+rendering/renderer/rendering_method.mobile
+gl_compatibility4
+== version in pck
+      1 1.3.0
+DONE4

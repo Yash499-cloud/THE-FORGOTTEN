@@ -1,0 +1,1320 @@
+{
+ "project": "THE FORGOTTEN",
+ "unity": "6000.3.10f1",
+ "pipeline": "URP",
+ "note": "Blender PBR material set mapped to URP/Lit. Not an Unreal material conversion. All maps are albedo + normal only; no metallic/smoothness maps exist.",
+ "materials": [
+  {
+   "name": "M_concrete",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_concrete_D.png",
+   "normal_map": "T_concrete_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_metal",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.7,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_rust",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_rust_D.png",
+   "normal_map": "T_rust_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.7,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_tile",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_tile_D.png",
+   "normal_map": "T_tile_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_carpet",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_carpet_D.png",
+   "normal_map": "T_carpet_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_rubber",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_rubber_D.png",
+   "normal_map": "T_rubber_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_wet",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_wet_D.png",
+   "normal_map": "T_wet_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_nature",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_nature_D.png",
+   "normal_map": "T_nature_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": true
+  },
+  {
+   "name": "M_hazard",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_hazard_D.png",
+   "normal_map": "T_hazard_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_wood",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_wood_D.png",
+   "normal_map": "T_wood_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "M_water",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_water_D.png",
+   "normal_map": "T_water_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "smoothness": 0.85,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": true,
+   "alpha": 0.85,
+   "double_sided": false
+  },
+  {
+   "name": "M_glass",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_glass_D.png",
+   "normal_map": "T_glass_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "smoothness": 0.85,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": true,
+   "alpha": 1.0,
+   "double_sided": true
+  },
+  {
+   "name": "M_emissive",
+   "family": "base",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_emissive_D.png",
+   "normal_map": "T_emissive_N.png",
+   "base_color": [
+    1.0,
+    0.72,
+    0.35,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission_color": [
+    1.0,
+    0.72,
+    0.35
+   ],
+   "emission_intensity": 2.2,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false
+  },
+  {
+   "name": "U_steel",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.8,
+    0.84,
+    0.88,
+    1.0
+   ],
+   "metallic": 0.65,
+   "smoothness": 0.55,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_steel_dark",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.36,
+    0.4,
+    0.44,
+    1.0
+   ],
+   "metallic": 0.6,
+   "smoothness": 0.5,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_steel_blue",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.36,
+    0.54,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.45,
+   "smoothness": 0.48,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_steel_white",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.9,
+    0.92,
+    0.88,
+    1.0
+   ],
+   "metallic": 0.35,
+   "smoothness": 0.48,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_rust",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_rust_D.png",
+   "normal_map": "T_rust_N.png",
+   "base_color": [
+    1.0,
+    0.92,
+    0.85,
+    1.0
+   ],
+   "metallic": 0.25,
+   "smoothness": 0.18,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_rust_orange",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_rust_D.png",
+   "normal_map": "T_rust_N.png",
+   "base_color": [
+    1.0,
+    0.72,
+    0.48,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.22,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_company_blue",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_concrete_D.png",
+   "normal_map": "T_concrete_N.png",
+   "base_color": [
+    0.34,
+    0.53,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.05,
+   "smoothness": 0.28,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_teal",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.26,
+    0.64,
+    0.66,
+    1.0
+   ],
+   "metallic": 0.35,
+   "smoothness": 0.42,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_toy_red",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.8,
+    0.26,
+    0.22,
+    1.0
+   ],
+   "metallic": 0.08,
+   "smoothness": 0.5,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_toy_blue",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.28,
+    0.48,
+    0.74,
+    1.0
+   ],
+   "metallic": 0.08,
+   "smoothness": 0.5,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_toy_yellow",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.88,
+    0.72,
+    0.28,
+    1.0
+   ],
+   "metallic": 0.05,
+   "smoothness": 0.48,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_toy_green",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.32,
+    0.6,
+    0.38,
+    1.0
+   ],
+   "metallic": 0.05,
+   "smoothness": 0.48,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_emergency_red",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_metal_D.png",
+   "normal_map": "T_metal_N.png",
+   "base_color": [
+    0.64,
+    0.12,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_cold_white",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_concrete_D.png",
+   "normal_map": "T_concrete_N.png",
+   "base_color": [
+    0.84,
+    0.88,
+    0.86,
+    1.0
+   ],
+   "metallic": 0.02,
+   "smoothness": 0.28,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_hosp_green",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_concrete_D.png",
+   "normal_map": "T_concrete_N.png",
+   "base_color": [
+    0.5,
+    0.68,
+    0.56,
+    1.0
+   ],
+   "metallic": 0.02,
+   "smoothness": 0.26,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_dark_grey",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_concrete_D.png",
+   "normal_map": "T_concrete_N.png",
+   "base_color": [
+    0.34,
+    0.36,
+    0.39,
+    1.0
+   ],
+   "metallic": 0.04,
+   "smoothness": 0.24,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_cream",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_concrete_D.png",
+   "normal_map": "T_concrete_N.png",
+   "base_color": [
+    0.74,
+    0.7,
+    0.6,
+    1.0
+   ],
+   "metallic": 0.02,
+   "smoothness": 0.26,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_cardboard",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_wood_D.png",
+   "normal_map": "T_wood_N.png",
+   "base_color": [
+    1.0,
+    0.84,
+    0.62,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_paper",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_tile_D.png",
+   "normal_map": "T_tile_N.png",
+   "base_color": [
+    0.95,
+    0.93,
+    0.86,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.08,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_plastic_dark",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_rubber_D.png",
+   "normal_map": "T_rubber_N.png",
+   "base_color": [
+    0.34,
+    0.36,
+    0.39,
+    1.0
+   ],
+   "metallic": 0.05,
+   "smoothness": 0.54,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_rubber",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_rubber_D.png",
+   "normal_map": "T_rubber_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_wood",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_wood_D.png",
+   "normal_map": "T_wood_N.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_glass",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_glass_D.png",
+   "normal_map": "T_glass_N.png",
+   "base_color": [
+    0.72,
+    0.88,
+    0.94,
+    1.0
+   ],
+   "metallic": 0.05,
+   "smoothness": 0.92,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": true,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_glass_dirty",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_wet_D.png",
+   "normal_map": "T_wet_N.png",
+   "base_color": [
+    0.62,
+    0.78,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.05,
+   "smoothness": 0.76,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_water",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_water_D.png",
+   "normal_map": "T_water_N.png",
+   "base_color": [
+    0.65,
+    0.92,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.94,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": true,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_nature",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_nature_D.png",
+   "normal_map": "T_nature_N.png",
+   "base_color": [
+    0.55,
+    0.8,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.14,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_concrete",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_concrete_D.png",
+   "normal_map": "T_concrete_N.png",
+   "base_color": [
+    0.58,
+    0.58,
+    0.56,
+    1.0
+   ],
+   "metallic": 0.02,
+   "smoothness": 0.18,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_carpet",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_carpet_D.png",
+   "normal_map": "T_carpet_N.png",
+   "base_color": [
+    0.55,
+    0.48,
+    0.58,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_hazard",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_hazard_D.png",
+   "normal_map": "T_hazard_N.png",
+   "base_color": [
+    0.9,
+    0.8,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.25,
+   "smoothness": 0.38,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_screen_blue",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.088,
+    0.248,
+    0.4,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.75,
+   "emission_color": [
+    0.22,
+    0.62,
+    1.0
+   ],
+   "emission_intensity": 2.2,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_screen_green",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.088,
+    0.4,
+    0.208,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.75,
+   "emission_color": [
+    0.22,
+    1.0,
+    0.52
+   ],
+   "emission_intensity": 2.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_screen_red",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.4,
+    0.08,
+    0.056,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.75,
+   "emission_color": [
+    1.0,
+    0.2,
+    0.14
+   ],
+   "emission_intensity": 2.4,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_em_red",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.4,
+    0.036,
+    0.02,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.7,
+   "emission_color": [
+    1.0,
+    0.09,
+    0.05
+   ],
+   "emission_intensity": 6.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_em_blue",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.056,
+    0.184,
+    0.4,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.7,
+   "emission_color": [
+    0.14,
+    0.46,
+    1.0
+   ],
+   "emission_intensity": 4.5,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_em_cold",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.344,
+    0.372,
+    0.4,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.7,
+   "emission_color": [
+    0.86,
+    0.93,
+    1.0
+   ],
+   "emission_intensity": 4.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_em_green",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.096,
+    0.4,
+    0.184,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.7,
+   "emission_color": [
+    0.24,
+    1.0,
+    0.46
+   ],
+   "emission_intensity": 4.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_em_amber",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": null,
+   "normal_map": null,
+   "base_color": [
+    0.4,
+    0.22,
+    0.072,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.7,
+   "emission_color": [
+    1.0,
+    0.55,
+    0.18
+   ],
+   "emission_intensity": 4.5,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_atlas_ui",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_UI_Atlas.png",
+   "normal_map": null,
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.15,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "render_queue": 0
+  },
+  {
+   "name": "U_stain",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_Stain_Atlas.png",
+   "normal_map": null,
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0,
+   "smoothness": 0.1,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": true,
+   "alpha": 0.85,
+   "double_sided": true,
+   "render_queue": 3000
+  },
+  {
+   "name": "U_color_trim",
+   "family": "upgraded",
+   "shader": "Universal Render Pipeline/Lit",
+   "base_map": "T_ColorTrim_D.png",
+   "normal_map": null,
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.12,
+   "smoothness": 0.28,
+   "emission_color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_intensity": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": true,
+   "render_queue": 0
+  }
+ ]
+}

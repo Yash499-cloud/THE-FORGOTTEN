@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_memory_archive.fbx",
+ "output": "/content/tf_out/glb/SMU_memory_archive.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 136,
+ "vertices": 88,
+ "materials": [
+  "U_steel_dark",
+  "U_em_blue",
+  "U_screen_blue",
+  "U_steel",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  27.063,
+  14.5,
+  -0.0
+ ],
+ "bounds_max": [
+  28.937,
+  15.6359,
+  2.51
+ ],
+ "nodes": [
+  {
+   "name": "SMU_memory_archive",
+   "tris": 136,
+   "materials": [
+    "U_steel_dark",
+    "U_em_blue",
+    "U_screen_blue",
+    "U_steel",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  1.8739,
+  1.1359,
+  2.51
+ ],
+ "glb_bytes": 14320
+}

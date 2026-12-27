@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_teddy_bear.fbx",
+ "output": "/content/tf_out/glb/SMU_teddy_bear.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 180,
+ "vertices": 112,
+ "materials": [
+  "U_cardboard",
+  "U_cream",
+  "U_plastic_dark"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  15.6572,
+  24.865,
+  0.01
+ ],
+ "bounds_max": [
+  16.3582,
+  25.13,
+  0.71
+ ],
+ "nodes": [
+  {
+   "name": "SMU_teddy_bear",
+   "tris": 180,
+   "materials": [
+    "U_cardboard",
+    "U_cream",
+    "U_plastic_dark"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.701,
+  0.265,
+  0.7
+ ],
+ "glb_bytes": 15000
+}

@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_sink.fbx",
+ "output": "/content/tf_out/glb/SM_sink.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 52,
+ "vertices": 32,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  24.6,
+  19.65,
+  -0.0
+ ],
+ "bounds_max": [
+  25.4,
+  20.325,
+  1.25
+ ],
+ "nodes": [
+  {
+   "name": "SM_sink",
+   "tris": 52,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.8,
+  0.675,
+  1.25
+ ],
+ "glb_bytes": 4520
+}

@@ -1,0 +1,277 @@
+{
+ "chapter": 3,
+ "rooms": [
+  {
+   "id": "C12",
+   "name": "Descent Stairwell",
+   "type": "corridor",
+   "theme": "Descent Stairwell - wet concrete, corroded rails and emergency red",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 3,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -245,
+    107,
+    -221,
+    127
+   ],
+   "z_floor": -9,
+   "z_ceil": 3.5
+  },
+  {
+   "id": "C13",
+   "name": "Power Station Corridor",
+   "type": "corridor",
+   "theme": "Power Station Corridor - switch conduits and red emergency bar",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "placed": 3,
+   "skipped": 1,
+   "signs": 0,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -269,
+    136,
+    -265,
+    144
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "C14",
+   "name": "Pipe Junction",
+   "type": "corridor",
+   "theme": "Pipe Junction - leaking manifold and gauges",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -311,
+    160,
+    -303,
+    164
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.2
+  },
+  {
+   "id": "C15",
+   "name": "Treatment Access",
+   "type": "corridor",
+   "theme": "Treatment Access - wet floor and stained teal walls",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -335,
+    132,
+    -331,
+    144
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "C16",
+   "name": "Flooded Passage",
+   "type": "corridor",
+   "theme": "Flooded Passage - standing water and corroded pipes",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -383,
+    116,
+    -375,
+    120
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.2
+  },
+  {
+   "id": "ELEV",
+   "name": "Cargo Elevator Shaft",
+   "type": "corridor",
+   "theme": "Cargo Elevator Shaft - hanging cables and red service bars",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "placed": 1,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -395,
+    114,
+    -389,
+    122
+   ],
+   "z_floor": -21,
+   "z_ceil": -5.8
+  },
+  {
+   "id": "PELEV",
+   "name": "Elevator Bottom Passage",
+   "type": "corridor",
+   "theme": "Elevator Bottom Passage - emergency exit and dropped stock",
+   "band": "company_blue",
+   "stripe": "warning_yellow",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -399,
+    114,
+    -395,
+    122
+   ],
+   "z_floor": -21,
+   "z_ceil": -17.8
+  },
+  {
+   "id": "C18",
+   "name": "Storage Exit Passage",
+   "type": "corridor",
+   "theme": "Storage Exit Passage - sealed archive corridor",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 3,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": false,
+   "rect": [
+    -457,
+    118,
+    -447,
+    122
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5
+  },
+  {
+   "id": "S03",
+   "name": "Tunnel Shrine",
+   "type": "secret",
+   "theme": "Maintenance workers' shrine",
+   "reason": "Pipe crews left a small memorial for a lost colleague and a warning about the tunnel collapse.",
+   "story": "Lanterns, a valve gauge and personal offerings make a quiet shrine in the flooded tunnels.",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 11,
+   "skipped": 0,
+   "signs": 3,
+   "lights": 2,
+   "flicker": true,
+   "rect": [
+    -359,
+    86,
+    -345,
+    104
+   ],
+   "z_floor": -9,
+   "z_ceil": -5.0,
+   "focal": [
+    -352.0,
+    95.8,
+    -8.5
+   ],
+   "parent_area": "A16",
+   "portal": {
+    "id": "P50",
+    "kind": "hidden",
+    "from": "A16",
+    "to": "S03",
+    "axis": "y",
+    "plane_m": 104,
+    "center_m": -352,
+    "gap_m": [
+     -352,
+     104
+    ],
+    "z_m": -9,
+    "width_m": 1.6,
+    "height_m": 2.4,
+    "ue_cm": {
+     "gap": [
+      -35200,
+      10400,
+      -900
+     ],
+     "size": [
+      160,
+      240
+     ]
+    }
+   }
+  }
+ ],
+ "upgrade_objects": 211,
+ "upgrade_tris": 6484,
+ "total_tris": 9632,
+ "colliders_added": 9,
+ "collision_tris_added": 108,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_cold",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_glass",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_teal",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water"
+ ],
+ "fbx": "fbx/connectors/CH3_Connectors_upgraded.fbx",
+ "blend": "blend/connectors/CH3_Connectors_upgraded.blend",
+ "collision_fbx": "fbx/collision/COL_CH3_upgrade.fbx",
+ "build_s": 0.6
+}

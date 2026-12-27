@@ -1,0 +1,25 @@
+{
+ "id": "A23",
+ "name": "Security Control Center",
+ "chapter": 4,
+ "style": "control",
+ "tris": 2208,
+ "collision_tris": 432,
+ "collision_boxes": 36,
+ "objects": 66,
+ "pillars": 0,
+ "props": 26,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal",
+  "tile"
+ ],
+ "material_count": 3,
+ "fbx_bytes": 240188,
+ "collision_fbx_bytes": 14876,
+ "blend_bytes": 1193632,
+ "render_ms": 33918,
+ "render_exists": true,
+ "build_s": 34.0
+}

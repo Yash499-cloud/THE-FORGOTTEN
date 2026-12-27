@@ -1,0 +1,42 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_paper_scatter_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_paper_scatter_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 38,
+ "vertices": 35,
+ "materials": [
+  "U_paper",
+  "U_cream"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.475,
+  19.59,
+  0.006
+ ],
+ "bounds_max": [
+  4.485,
+  20.29,
+  0.018
+ ],
+ "nodes": [
+  {
+   "name": "SMU_paper_scatter_LOD1",
+   "tris": 38,
+   "materials": [
+    "U_paper",
+    "U_cream"
+   ]
+  }
+ ],
+ "material_count": 2,
+ "size": [
+  1.01,
+  0.7,
+  0.012
+ ],
+ "glb_bytes": 5200
+}

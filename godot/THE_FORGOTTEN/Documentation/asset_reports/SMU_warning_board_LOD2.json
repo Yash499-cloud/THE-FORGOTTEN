@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_warning_board_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_warning_board_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 10,
+ "vertices": 24,
+ "materials": [
+  "U_plastic_dark",
+  "U_steel_dark",
+  "U_toy_yellow"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.425,
+  29.75,
+  0.1
+ ],
+ "bounds_max": [
+  4.575,
+  30.41,
+  1.205
+ ],
+ "nodes": [
+  {
+   "name": "SMU_warning_board_LOD2",
+   "tris": 10,
+   "materials": [
+    "U_plastic_dark",
+    "U_steel_dark",
+    "U_toy_yellow"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  1.15,
+  0.66,
+  1.105
+ ],
+ "glb_bytes": 3924
+}

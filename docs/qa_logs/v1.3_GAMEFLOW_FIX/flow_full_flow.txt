@@ -1,0 +1,133 @@
+[05:29:59.294] t=0.29 scene=none state=IDLE | APP_START | version=1.3.0 godot=4.3-stable (official) os=Linux model=GenericDevice renderer=unknown adapter= viewport=(1280, 1280) window=(0, 0) userdir=/root/.local/share/godot/app_userdata/THE FORGOTTEN/ args=["--qa-mode=full_flow"]
+[05:29:59.299] t=0.30 scene=none state=IDLE | DIAG_PANEL | enabled=true
+[05:29:59.300] t=0.30 scene=none state=STARTING | SCENE_LOAD_START | path=res://Scenes/UI/MainMenu.tscn target_state=IDLE fade=0.00s
+[05:29:59.381] t=0.38 scene=none state=STARTING | SCENE_LOAD_MS | res://Scenes/UI/MainMenu.tscn load=81 ms
+[05:29:59.382] t=0.38 scene=none state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/UI/MainMenu.tscn in 82 ms
+[05:29:59.455] t=0.46 scene=none state=IDLE | MAIN_MENU_READY | save=false continue_enabled=false args=["--qa-mode=full_flow", "--fresh-settings", "--no-capture", "--qa-boot-log"]
+[05:29:59.455] t=0.46 scene=MainMenu state=IDLE | SCENE_SWAPPED | old=none new=MainMenu total=155 ms
+[05:29:59.466] t=0.47 scene=MainMenu state=IDLE | SCENE_CHANGE_DONE | scene=MainMenu state=IDLE loading=82 ms total=166 ms
+[05:29:59.478] t=0.48 scene=MainMenu state=IDLE | NEW_GAME_CLICK | New Game button pressed; busy=false has_save=false
+[05:29:59.479] t=0.48 scene=MainMenu state=IDLE | NEW_GAME_START | menu _start_new_game: awaiting Game.start_new_game
+[05:29:59.479] t=0.48 scene=MainMenu state=IDLE | NEW_GAME_CALLBACK | start_new_game entered
+[05:29:59.479] t=0.48 scene=MainMenu state=IDLE | SAVE_INIT_START | clearing previous save and resetting progress
+[05:29:59.479] t=0.48 scene=MainMenu state=IDLE | SAVE_INIT_DONE | save cleared; chapter=1 room=A01
+[05:29:59.479] t=0.48 scene=MainMenu state=STARTING | SCENE_LOAD_START | path=res://Scenes/Cinematic/OpeningCinematic.tscn target_state=OPENING fade=0.40s
+[05:30:00.559] t=0.56 scene=MainMenu state=STARTING | SCENE_LOAD_MS | res://Scenes/Cinematic/OpeningCinematic.tscn load=63 ms
+[05:30:00.560] t=0.56 scene=MainMenu state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Cinematic/OpeningCinematic.tscn in 81 ms
+[05:30:00.610] t=0.61 scene=none state=OPENING | OPENING_READY ok | duration=21.75 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 protag=true test=full_flow
+[05:30:00.611] t=0.61 scene=OpeningCinematic state=OPENING | SCENE_SWAPPED | old=MainMenu new=OpeningCinematic total=132 ms
+[05:30:00.621] t=0.62 scene=OpeningCinematic state=OPENING | OPENING_START ok | t=0.00 cam_current=true viewport_cam=CinematicCamera viewport=(1280, 1280) is_inside_tree=true
+[05:30:00.631] t=0.63 scene=OpeningCinematic state=OPENING | SCENE_CHANGE_DONE | scene=OpeningCinematic state=OPENING loading=81 ms total=152 ms
+[05:30:00.652] t=0.65 scene=OpeningCinematic state=OPENING | CINE_REVEAL | t=1.00 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=false
+[05:30:00.735] t=0.73 scene=OpeningCinematic state=OPENING | CINE_CHARACTER | t=5.02 cam_current=true viewport_cam=CinematicCamera fade_a=0.00 title=false
+[05:30:00.939] t=0.94 scene=OpeningCinematic state=OPENING | CINE_FADE_OUT | t=15.20 cam_current=true viewport_cam=CinematicCamera fade_a=0.00 title=false
+[05:30:00.987] t=0.99 scene=OpeningCinematic state=OPENING | CINE_TITLE | t=17.15 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=true
+[05:30:00.078] t=1.08 scene=OpeningCinematic state=OPENING | OPENING_FINISH | count=1 t=21.75 reason=timeline
+[05:30:00.078] t=1.08 scene=OpeningCinematic state=OPENING | OPENING_ENTER_WORLD | t=21.75 test=full_flow
+[05:30:00.080] t=1.08 scene=OpeningCinematic state=STARTING | SCENE_LOAD_START | path=res://Scenes/Game/GameWorld.tscn target_state=LOADING_WORLD fade=0.35s
+[05:30:00.239] t=1.24 scene=OpeningCinematic state=STARTING | SCENE_LOAD_MS | res://Scenes/Game/GameWorld.tscn load=150 ms
+[05:30:00.239] t=1.24 scene=OpeningCinematic state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Game/GameWorld.tscn in 158 ms
+[05:30:00.240] t=1.24 scene=none state=LOADING_WORLD | WORLD_READY | test=full_flow chapter=1 room=A01 fresh_spawn=true paused=false
+[05:30:00.294] t=1.29 scene=none state=LOADING_WORLD | A01_INIT_START | chapter=1 spawn=(0, 0.08, 54) test=full_flow fresh_spawn=true save_chapter=0
+[05:30:00.294] t=1.29 scene=none state=LOADING_WORLD | A01_CHAPTER_APPLY | chapter=1 room_hint=A01 restored=false use_save=false intro=false
+[05:30:01.143] t=2.14 scene=none state=LOADING_WORLD | PLAYER_SPAWN | pos=(0, 0.08, 54) yaw=0.00 room_hint=A01 battery=100.0 flashlight=true player_in_tree=true
+[05:30:01.145] t=2.15 scene=none state=LOADING_WORLD | CAMERA_ACTIVATE ok | cam=PlayerCamera current=true viewport_cam=PlayerCamera pos=(0, 1.72, 54) forward=(0, 0, -1) fov=77.0 near=0.045 far=140.0 cull_mask=1048575 viewport=(1280, 1280) in_tree=true other_cameras=["MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "ChapterCamera(current=false)"]
+[05:30:01.157] t=2.16 scene=none state=LOADING_WORLD | A01_INIT_DONE ok | chapter=1 room=A01 rooms=13 meshes=1002 player=true hud=true chapter_root=true took_ms=863
+[05:30:01.157] t=2.16 scene=none state=LOADING_WORLD | WORLD_NODES ok | player=true hud=true touch=true pause=true chapter_root=true rooms=13
+[05:30:01.157] t=2.16 scene=GameWorld state=LOADING_WORLD | SCENE_SWAPPED | old=OpeningCinematic new=GameWorld total=1076 ms
+[05:30:01.174] t=2.17 scene=GameWorld state=LOADING_WORLD | CONTROLS_ENABLED | player_started=true pause_can=true touch_visible=false mouse_mode=0
+[05:30:01.192] t=2.19 scene=GameWorld state=LOADING_WORLD | FIRST_PLAYABLE_FRAME ok | viewport_cam=PlayerCamera player_cam_current=true pos=(0, 1.715833, 54) forward=(0, 0, -1) viewport=(1280, 1280) visible_meshes=1002 room=A01 chapter=1 controls=true paused=false since_world_ready_ms=952
+[05:30:01.192] t=2.19 scene=GameWorld state=GAMEPLAY | GAMEPLAY | previous_state=LOADING_WORLD room=A01 renderer=unknown test=full_flow paused=false
+[05:30:01.195] t=2.19 scene=GameWorld state=GAMEPLAY | SCENE_CHANGE_DONE | scene=GameWorld state=GAMEPLAY loading=158 ms total=1114 ms
+[05:30:01.230] t=2.23 scene=GameWorld state=GAMEPLAY | CONTROLS_ENABLED | player_started=true pause_can=true touch_visible=false mouse_mode=0
+[05:30:02.100] t=3.10 scene=GameWorld state=GAMEPLAY | PLAYER_SPAWN | pos=(-49.4, 0.08, -108) yaw=1.57 room_hint=A07 battery=99.8 flashlight=true player_in_tree=true
+[05:30:02.102] t=3.10 scene=GameWorld state=GAMEPLAY | CAMERA_ACTIVATE ok | cam=PlayerCamera current=true viewport_cam=PlayerCamera pos=(-49.4, 1.72, -108) forward=(-1, 0, 0) fov=77.0 near=0.045 far=140.0 cull_mask=1048575 viewport=(1280, 1280) in_tree=true other_cameras=["MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "ChapterCamera(current=false)"]
+[05:30:03.856] t=3.86 scene=GameWorld state=GAMEPLAY | PLAYER_SPAWN | pos=(-49.4, 0.061094, -108) yaw=1.57 room_hint=A07 battery=99.8 flashlight=true player_in_tree=true
+[05:30:03.859] t=3.86 scene=GameWorld state=GAMEPLAY | CAMERA_ACTIVATE ok | cam=PlayerCamera current=true viewport_cam=PlayerCamera pos=(-49.4, 1.701094, -108) forward=(-1, 0, 0) fov=77.0 near=0.045 far=140.0 cull_mask=1048575 viewport=(1280, 1280) in_tree=true other_cameras=["MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "ChapterCamera(current=false)"]
+[05:30:03.925] t=3.92 scene=GameWorld state=GAMEPLAY | CONTROLS_ENABLED | player_started=true pause_can=true touch_visible=false mouse_mode=0
+[05:30:03.931] t=3.93 scene=GameWorld state=GAMEPLAY | FIRST_PLAYABLE_FRAME ok | viewport_cam=PlayerCamera player_cam_current=true pos=(-49.4, 1.640937, -108) forward=(-1, 0, 0) viewport=(1280, 1280) visible_meshes=1184 room=A07 chapter=2 controls=true paused=false since_world_ready_ms=2691
+[05:30:03.931] t=3.93 scene=GameWorld state=GAMEPLAY | GAMEPLAY | previous_state=GAMEPLAY room=A07 renderer=unknown test=full_flow paused=false
+[05:30:03.943] t=3.94 scene=GameWorld state=GAMEPLAY | MAIN_MENU_OPEN | from_boot=false
+[05:30:03.943] t=3.94 scene=GameWorld state=STARTING | SCENE_LOAD_START | path=res://Scenes/UI/MainMenu.tscn target_state=IDLE fade=0.35s
+[05:30:03.965] t=3.96 scene=GameWorld state=STARTING | SCENE_LOAD_MS | res://Scenes/UI/MainMenu.tscn load=1 ms
+[05:30:03.965] t=3.96 scene=GameWorld state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/UI/MainMenu.tscn in 22 ms
+[05:30:03.049] t=4.05 scene=none state=IDLE | MAIN_MENU_READY | save=true continue_enabled=true args=["--qa-mode=full_flow", "--fresh-settings", "--no-capture", "--qa-boot-log"]
+[05:30:03.050] t=4.05 scene=MainMenu state=IDLE | SCENE_SWAPPED | old=GameWorld new=MainMenu total=107 ms
+[05:30:03.100] t=4.10 scene=MainMenu state=IDLE | SCENE_CHANGE_DONE | scene=MainMenu state=IDLE loading=22 ms total=157 ms
+[05:30:03.116] t=4.12 scene=MainMenu state=IDLE | NEW_GAME_CLICK | New Game button pressed; busy=false has_save=true
+[05:30:03.116] t=4.12 scene=MainMenu state=IDLE | NEW_GAME_CONFIRM_OPEN | existing checkpoint found; asking to overwrite
+[05:30:03.121] t=4.12 scene=MainMenu state=IDLE | CONFIRM_DIALOG_CONFIRMED | action=new
+[05:30:03.121] t=4.12 scene=MainMenu state=IDLE | NEW_GAME_START | menu _start_new_game: awaiting Game.start_new_game
+[05:30:03.121] t=4.12 scene=MainMenu state=IDLE | NEW_GAME_CALLBACK | start_new_game entered
+[05:30:03.121] t=4.12 scene=MainMenu state=IDLE | SAVE_INIT_START | clearing previous save and resetting progress
+[05:30:03.121] t=4.12 scene=MainMenu state=IDLE | SAVE_INIT_DONE | save cleared; chapter=1 room=A01
+[05:30:03.122] t=4.12 scene=MainMenu state=STARTING | SCENE_LOAD_START | path=res://Scenes/Cinematic/OpeningCinematic.tscn target_state=OPENING fade=0.40s
+[05:30:03.133] t=4.13 scene=MainMenu state=STARTING | SCENE_LOAD_MS | res://Scenes/Cinematic/OpeningCinematic.tscn load=0 ms
+[05:30:03.133] t=4.13 scene=MainMenu state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Cinematic/OpeningCinematic.tscn in 11 ms
+[05:30:03.190] t=4.19 scene=none state=OPENING | OPENING_READY ok | duration=21.75 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 protag=true test=full_flow
+[05:30:03.190] t=4.19 scene=OpeningCinematic state=OPENING | SCENE_SWAPPED | old=MainMenu new=OpeningCinematic total=68 ms
+[05:30:03.194] t=4.19 scene=OpeningCinematic state=OPENING | OPENING_START ok | t=0.00 cam_current=true viewport_cam=CinematicCamera viewport=(1280, 1280) is_inside_tree=true
+[05:30:03.208] t=4.21 scene=OpeningCinematic state=OPENING | SCENE_CHANGE_DONE | scene=OpeningCinematic state=OPENING loading=11 ms total=86 ms
+[05:30:03.230] t=4.23 scene=OpeningCinematic state=OPENING | CINE_REVEAL | t=1.00 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=false
+[05:30:03.333] t=4.33 scene=OpeningCinematic state=OPENING | CINE_CHARACTER | t=5.02 cam_current=true viewport_cam=CinematicCamera fade_a=0.00 title=false
+[05:30:04.566] t=4.57 scene=OpeningCinematic state=OPENING | CINE_FADE_OUT | t=15.20 cam_current=true viewport_cam=CinematicCamera fade_a=0.00 title=false
+[05:30:04.617] t=4.62 scene=OpeningCinematic state=OPENING | CINE_TITLE | t=17.15 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=true
+[05:30:04.742] t=4.74 scene=OpeningCinematic state=OPENING | OPENING_FINISH | count=1 t=21.75 reason=timeline
+[05:30:04.742] t=4.74 scene=OpeningCinematic state=OPENING | OPENING_ENTER_WORLD | t=21.75 test=full_flow
+[05:30:04.745] t=4.75 scene=OpeningCinematic state=STARTING | SCENE_LOAD_START | path=res://Scenes/Game/GameWorld.tscn target_state=LOADING_WORLD fade=0.35s
+[05:30:04.754] t=4.75 scene=OpeningCinematic state=STARTING | SCENE_LOAD_MS | res://Scenes/Game/GameWorld.tscn load=1 ms
+[05:30:04.754] t=4.75 scene=OpeningCinematic state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Game/GameWorld.tscn in 9 ms
+[05:30:04.755] t=4.75 scene=none state=LOADING_WORLD | WORLD_READY | test=full_flow chapter=1 room=A01 fresh_spawn=true paused=false
+[05:30:04.812] t=4.81 scene=none state=LOADING_WORLD | A01_INIT_START | chapter=1 spawn=(0, 0.08, 54) test=full_flow fresh_spawn=true save_chapter=0
+[05:30:04.812] t=4.81 scene=none state=LOADING_WORLD | A01_CHAPTER_APPLY | chapter=1 room_hint=A01 restored=false use_save=false intro=false
+[05:30:05.013] t=6.01 scene=none state=LOADING_WORLD | PLAYER_SPAWN | pos=(0, 0.08, 54) yaw=0.00 room_hint=A01 battery=100.0 flashlight=true player_in_tree=true
+[05:30:05.016] t=6.02 scene=none state=LOADING_WORLD | CAMERA_ACTIVATE ok | cam=PlayerCamera current=true viewport_cam=PlayerCamera pos=(0, 1.72, 54) forward=(0, 0, -1) fov=77.0 near=0.045 far=140.0 cull_mask=1048575 viewport=(1280, 1280) in_tree=true other_cameras=["MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "ChapterCamera(current=false)"]
+[05:30:05.033] t=6.03 scene=none state=LOADING_WORLD | A01_INIT_DONE ok | chapter=1 room=A01 rooms=13 meshes=1002 player=true hud=true chapter_root=true took_ms=1222
+[05:30:05.033] t=6.03 scene=none state=LOADING_WORLD | WORLD_NODES ok | player=true hud=true touch=true pause=true chapter_root=true rooms=13
+[05:30:05.033] t=6.03 scene=GameWorld state=LOADING_WORLD | SCENE_SWAPPED | old=OpeningCinematic new=GameWorld total=1288 ms
+[05:30:05.052] t=6.05 scene=GameWorld state=LOADING_WORLD | CONTROLS_ENABLED | player_started=true pause_can=true touch_visible=false mouse_mode=0
+[05:30:05.080] t=6.08 scene=GameWorld state=LOADING_WORLD | FIRST_PLAYABLE_FRAME ok | viewport_cam=PlayerCamera player_cam_current=true pos=(0, 1.715833, 54) forward=(0, 0, -1) viewport=(1280, 1280) visible_meshes=1002 room=A01 chapter=1 controls=true paused=false since_world_ready_ms=1325
+[05:30:05.081] t=6.08 scene=GameWorld state=GAMEPLAY | GAMEPLAY | previous_state=LOADING_WORLD room=A01 renderer=unknown test=full_flow paused=false
+[05:30:05.083] t=6.08 scene=GameWorld state=GAMEPLAY | SCENE_CHANGE_DONE | scene=GameWorld state=GAMEPLAY loading=9 ms total=1338 ms
+[05:30:05.113] t=6.11 scene=GameWorld state=GAMEPLAY | MAIN_MENU_OPEN | from_boot=false
+[05:30:05.114] t=6.11 scene=GameWorld state=STARTING | SCENE_LOAD_START | path=res://Scenes/UI/MainMenu.tscn target_state=IDLE fade=0.35s
+[05:30:05.145] t=6.14 scene=GameWorld state=STARTING | SCENE_LOAD_MS | res://Scenes/UI/MainMenu.tscn load=1 ms
+[05:30:05.145] t=6.14 scene=GameWorld state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/UI/MainMenu.tscn in 31 ms
+[05:30:05.235] t=6.24 scene=none state=IDLE | MAIN_MENU_READY | save=true continue_enabled=true args=["--qa-mode=full_flow", "--fresh-settings", "--no-capture", "--qa-boot-log"]
+[05:30:05.235] t=6.24 scene=MainMenu state=IDLE | SCENE_SWAPPED | old=GameWorld new=MainMenu total=121 ms
+[05:30:05.282] t=6.28 scene=MainMenu state=IDLE | SCENE_CHANGE_DONE | scene=MainMenu state=IDLE loading=31 ms total=168 ms
+[05:30:05.309] t=6.31 scene=MainMenu state=IDLE | NEW_GAME_CLICK | New Game button pressed; busy=false has_save=true
+[05:30:05.309] t=6.31 scene=MainMenu state=IDLE | NEW_GAME_CONFIRM_OPEN | existing checkpoint found; asking to overwrite
+[05:30:05.316] t=6.32 scene=MainMenu state=IDLE | CONFIRM_DIALOG_CONFIRMED | action=new
+[05:30:05.316] t=6.32 scene=MainMenu state=IDLE | NEW_GAME_START | menu _start_new_game: awaiting Game.start_new_game
+[05:30:05.316] t=6.32 scene=MainMenu state=IDLE | NEW_GAME_CALLBACK | start_new_game entered
+[05:30:05.316] t=6.32 scene=MainMenu state=IDLE | SAVE_INIT_START | clearing previous save and resetting progress
+[05:30:05.317] t=6.32 scene=MainMenu state=IDLE | SAVE_INIT_DONE | save cleared; chapter=1 room=A01
+[05:30:05.317] t=6.32 scene=MainMenu state=STARTING | SCENE_LOAD_START | path=res://Scenes/Cinematic/OpeningCinematic.tscn target_state=OPENING fade=0.40s
+[05:30:05.339] t=6.34 scene=MainMenu state=STARTING | SCENE_LOAD_MS | res://Scenes/Cinematic/OpeningCinematic.tscn load=0 ms
+[05:30:05.339] t=6.34 scene=MainMenu state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Cinematic/OpeningCinematic.tscn in 22 ms
+[05:30:05.419] t=6.42 scene=none state=OPENING | OPENING_READY ok | duration=21.75 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 protag=true test=full_flow
+[05:30:05.419] t=6.42 scene=OpeningCinematic state=OPENING | SCENE_SWAPPED | old=MainMenu new=OpeningCinematic total=102 ms
+[05:30:05.425] t=6.42 scene=OpeningCinematic state=OPENING | OPENING_START ok | t=0.00 cam_current=true viewport_cam=CinematicCamera viewport=(1280, 1280) is_inside_tree=true
+[05:30:05.444] t=6.44 scene=OpeningCinematic state=OPENING | SCENE_CHANGE_DONE | scene=OpeningCinematic state=OPENING loading=22 ms total=127 ms
+[05:30:05.481] t=6.48 scene=OpeningCinematic state=OPENING | CINE_REVEAL | t=1.00 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=false
+[05:30:06.630] t=6.63 scene=OpeningCinematic state=OPENING | CINE_CHARACTER | t=5.02 cam_current=true viewport_cam=CinematicCamera fade_a=0.00 title=false
+[05:30:06.986] t=6.99 scene=OpeningCinematic state=OPENING | CINE_FADE_OUT | t=15.20 cam_current=true viewport_cam=CinematicCamera fade_a=0.00 title=false
+[05:30:06.054] t=7.05 scene=OpeningCinematic state=OPENING | CINE_TITLE | t=17.15 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=true
+[05:30:06.208] t=7.21 scene=OpeningCinematic state=OPENING | OPENING_FINISH | count=1 t=21.75 reason=timeline
+[05:30:06.209] t=7.21 scene=OpeningCinematic state=OPENING | OPENING_ENTER_WORLD | t=21.75 test=full_flow
+[05:30:06.212] t=7.21 scene=OpeningCinematic state=STARTING | SCENE_LOAD_START | path=res://Scenes/Game/GameWorld.tscn target_state=LOADING_WORLD fade=0.35s
+[05:30:06.225] t=7.22 scene=OpeningCinematic state=STARTING | SCENE_LOAD_MS | res://Scenes/Game/GameWorld.tscn load=0 ms
+[05:30:06.226] t=7.23 scene=OpeningCinematic state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Game/GameWorld.tscn in 14 ms
+[05:30:06.227] t=7.23 scene=none state=LOADING_WORLD | WORLD_READY | test=full_flow chapter=1 room=A01 fresh_spawn=true paused=false
+[05:30:06.313] t=7.31 scene=none state=LOADING_WORLD | A01_INIT_START | chapter=1 spawn=(0, 0.08, 54) test=full_flow fresh_spawn=true save_chapter=0
+[05:30:06.313] t=7.31 scene=none state=LOADING_WORLD | A01_CHAPTER_APPLY | chapter=1 room_hint=A01 restored=false use_save=false intro=false
+[05:30:08.559] t=8.56 scene=none state=LOADING_WORLD | PLAYER_SPAWN | pos=(0, 0.08, 54) yaw=0.00 room_hint=A01 battery=100.0 flashlight=true player_in_tree=true
+[05:30:08.562] t=8.56 scene=none state=LOADING_WORLD | CAMERA_ACTIVATE ok | cam=PlayerCamera current=true viewport_cam=PlayerCamera pos=(0, 1.72, 54) forward=(0, 0, -1) fov=77.0 near=0.045 far=140.0 cull_mask=1048575 viewport=(1280, 1280) in_tree=true other_cameras=["MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "ChapterCamera(current=false)"]
+[05:30:08.581] t=8.58 scene=none state=LOADING_WORLD | A01_INIT_DONE ok | chapter=1 room=A01 rooms=13 meshes=1002 player=true hud=true chapter_root=true took_ms=1269
+[05:30:08.581] t=8.58 scene=none state=LOADING_WORLD | WORLD_NODES ok | player=true hud=true touch=true pause=true chapter_root=true rooms=13
+[05:30:08.581] t=8.58 scene=GameWorld state=LOADING_WORLD | SCENE_SWAPPED | old=OpeningCinematic new=GameWorld total=1369 ms
+[05:30:08.601] t=8.60 scene=GameWorld state=LOADING_WORLD | CONTROLS_ENABLED | player_started=true pause_can=true touch_visible=false mouse_mode=0
+[05:30:08.628] t=8.63 scene=GameWorld state=LOADING_WORLD | FIRST_PLAYABLE_FRAME ok | viewport_cam=PlayerCamera player_cam_current=true pos=(0, 1.715833, 54) forward=(0, 0, -1) viewport=(1280, 1280) visible_meshes=1002 room=A01 chapter=1 controls=true paused=false since_world_ready_ms=1401
+[05:30:08.629] t=8.63 scene=GameWorld state=GAMEPLAY | GAMEPLAY | previous_state=LOADING_WORLD room=A01 renderer=unknown test=full_flow paused=false
+[05:30:08.632] t=8.63 scene=GameWorld state=GAMEPLAY | SCENE_CHANGE_DONE | scene=GameWorld state=GAMEPLAY loading=14 ms total=1420 ms

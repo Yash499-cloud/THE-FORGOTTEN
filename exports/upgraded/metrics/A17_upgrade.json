@@ -1,0 +1,77 @@
+{
+ "id": "A17",
+ "name": "Cargo Elevator",
+ "chapter": 3,
+ "style": "elevator",
+ "theme": "Cargo Elevator - stalled descent shaft",
+ "story": "The lift stopped between floors. A call console, keycard reader and hanging service cables show the last attempt to reach the lower level.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "rust_orange",
+  "floor": "dark_grey"
+ },
+ "upgrade_objects": 39,
+ "upgrade_tris": 1470,
+ "base_tris": 956,
+ "total_tris": 2426,
+ "base_objects": 39,
+ "colliders_added": 3,
+ "collision_tris_added": 36,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_teal",
+  "U_toy_yellow",
+  "U_water"
+ ],
+ "material_count": 21,
+ "signs": 4,
+ "placed_count": 13,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 16,
+ "stains": 4,
+ "lights": {
+  "existing_point_lights": 6,
+  "accent_light": "UPG_A17_Accent",
+  "flicker": true,
+  "mood": "Cargo Elevator - stalled descent shaft",
+  "point_lights_after": 7
+ },
+ "camera": {
+  "loc": [
+   -384.3,
+   109.5,
+   -6.75
+  ],
+  "target": [
+   -391.0,
+   118.0,
+   -7.2
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A17_Elevator_upgraded.fbx",
+ "blend": "blend/areas/A17_Elevator.blend",
+ "preview": "previews/areas/A17_Elevator_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A17_upgrade.fbx",
+ "build_s": 0.2
+}

@@ -1,0 +1,56 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_access_panel.fbx",
+ "output": "/content/tf_out/glb/SMU_access_panel.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 120,
+ "vertices": 80,
+ "materials": [
+  "U_steel_dark",
+  "U_plastic_dark",
+  "U_screen_blue",
+  "U_toy_blue",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_toy_green",
+  "U_em_green",
+  "U_company_blue"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": true,
+ "bounds_min": [
+  -0.49,
+  -0.17,
+  -0.0
+ ],
+ "bounds_max": [
+  0.49,
+  0.26,
+  1.65
+ ],
+ "nodes": [
+  {
+   "name": "SMU_access_panel",
+   "tris": 120,
+   "materials": [
+    "U_steel_dark",
+    "U_plastic_dark",
+    "U_screen_blue",
+    "U_toy_blue",
+    "U_toy_red",
+    "U_toy_yellow",
+    "U_toy_green",
+    "U_em_green",
+    "U_company_blue"
+   ]
+  }
+ ],
+ "material_count": 9,
+ "size": [
+  0.98,
+  0.43,
+  1.65
+ ],
+ "glb_bytes": 16044
+}

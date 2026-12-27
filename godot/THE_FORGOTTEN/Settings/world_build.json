@@ -1,0 +1,6826 @@
+{
+ "project": "THE FORGOTTEN",
+ "engine": "Godot 4.8.stable",
+ "renderer": "Mobile (Vulkan)",
+ "coordinate_rule": "Blender metres (x, y, z) -> Godot (x, z, -y)",
+ "counts": {
+  "areas": 24,
+  "corridors": 24,
+  "secret_rooms": 6,
+  "rooms": 54,
+  "portals": 53,
+  "chapters": 4
+ },
+ "portals": [
+  {
+   "id": "P01",
+   "from": "A01",
+   "to": "C01",
+   "kind": "walk"
+  },
+  {
+   "id": "P02",
+   "from": "C01",
+   "to": "A02",
+   "kind": "walk"
+  },
+  {
+   "id": "P03",
+   "from": "A02",
+   "to": "C02",
+   "kind": "walk"
+  },
+  {
+   "id": "P04",
+   "from": "C02",
+   "to": "A03",
+   "kind": "walk"
+  },
+  {
+   "id": "P05",
+   "from": "A03",
+   "to": "C03",
+   "kind": "walk"
+  },
+  {
+   "id": "P06",
+   "from": "C03",
+   "to": "A04",
+   "kind": "walk"
+  },
+  {
+   "id": "P07",
+   "from": "A04",
+   "to": "C04",
+   "kind": "walk"
+  },
+  {
+   "id": "P08",
+   "from": "C04",
+   "to": "A05",
+   "kind": "walk"
+  },
+  {
+   "id": "P09",
+   "from": "A05",
+   "to": "C05",
+   "kind": "walk"
+  },
+  {
+   "id": "P10",
+   "from": "C05",
+   "to": "A06",
+   "kind": "walk"
+  },
+  {
+   "id": "P11",
+   "from": "A06",
+   "to": "C06",
+   "kind": "walk"
+  },
+  {
+   "id": "P12",
+   "from": "C06",
+   "to": "A07",
+   "kind": "walk"
+  },
+  {
+   "id": "P13",
+   "from": "A07",
+   "to": "C07",
+   "kind": "walk"
+  },
+  {
+   "id": "P14",
+   "from": "C07",
+   "to": "A08",
+   "kind": "walk"
+  },
+  {
+   "id": "P15",
+   "from": "A08",
+   "to": "C08",
+   "kind": "walk"
+  },
+  {
+   "id": "P16",
+   "from": "C08",
+   "to": "A09",
+   "kind": "walk"
+  },
+  {
+   "id": "P17",
+   "from": "A09",
+   "to": "C09",
+   "kind": "walk"
+  },
+  {
+   "id": "P18",
+   "from": "C09",
+   "to": "A10",
+   "kind": "walk"
+  },
+  {
+   "id": "P19",
+   "from": "A10",
+   "to": "C10",
+   "kind": "walk"
+  },
+  {
+   "id": "P20",
+   "from": "C10",
+   "to": "A11",
+   "kind": "walk"
+  },
+  {
+   "id": "P21",
+   "from": "A11",
+   "to": "C11",
+   "kind": "walk"
+  },
+  {
+   "id": "P22",
+   "from": "C11",
+   "to": "A12",
+   "kind": "walk"
+  },
+  {
+   "id": "P23",
+   "from": "A12",
+   "to": "C12",
+   "kind": "walk"
+  },
+  {
+   "id": "P24",
+   "from": "C12",
+   "to": "A13",
+   "kind": "walk"
+  },
+  {
+   "id": "P25",
+   "from": "A13",
+   "to": "C13",
+   "kind": "walk"
+  },
+  {
+   "id": "P26",
+   "from": "C13",
+   "to": "A14",
+   "kind": "walk"
+  },
+  {
+   "id": "P27",
+   "from": "A14",
+   "to": "C14",
+   "kind": "walk"
+  },
+  {
+   "id": "P28",
+   "from": "C14",
+   "to": "A15",
+   "kind": "walk"
+  },
+  {
+   "id": "P29",
+   "from": "A15",
+   "to": "C15",
+   "kind": "walk"
+  },
+  {
+   "id": "P30",
+   "from": "C15",
+   "to": "A16",
+   "kind": "walk"
+  },
+  {
+   "id": "P31",
+   "from": "A16",
+   "to": "C16",
+   "kind": "walk"
+  },
+  {
+   "id": "P32",
+   "from": "C16",
+   "to": "A17",
+   "kind": "walk"
+  },
+  {
+   "id": "P33",
+   "from": "A17",
+   "to": "ELEV",
+   "kind": "elevator"
+  },
+  {
+   "id": "P34",
+   "from": "ELEV",
+   "to": "PELEV",
+   "kind": "elevator"
+  },
+  {
+   "id": "P35",
+   "from": "PELEV",
+   "to": "A18",
+   "kind": "walk"
+  },
+  {
+   "id": "P36",
+   "from": "A18",
+   "to": "C18",
+   "kind": "walk"
+  },
+  {
+   "id": "P37",
+   "from": "C18",
+   "to": "A19",
+   "kind": "walk"
+  },
+  {
+   "id": "P38",
+   "from": "A19",
+   "to": "C19",
+   "kind": "walk"
+  },
+  {
+   "id": "P39",
+   "from": "C19",
+   "to": "A20",
+   "kind": "walk"
+  },
+  {
+   "id": "P40",
+   "from": "A20",
+   "to": "C20",
+   "kind": "walk"
+  },
+  {
+   "id": "P41",
+   "from": "C20",
+   "to": "A21",
+   "kind": "walk"
+  },
+  {
+   "id": "P42",
+   "from": "A21",
+   "to": "C21",
+   "kind": "walk"
+  },
+  {
+   "id": "P43",
+   "from": "C21",
+   "to": "A22",
+   "kind": "walk"
+  },
+  {
+   "id": "P44",
+   "from": "A22",
+   "to": "C22",
+   "kind": "walk"
+  },
+  {
+   "id": "P45",
+   "from": "C22",
+   "to": "A23",
+   "kind": "walk"
+  },
+  {
+   "id": "P46",
+   "from": "A23",
+   "to": "C23",
+   "kind": "walk"
+  },
+  {
+   "id": "P47",
+   "from": "C23",
+   "to": "A24",
+   "kind": "walk"
+  },
+  {
+   "id": "P48",
+   "from": "A06",
+   "to": "S01",
+   "kind": "hidden"
+  },
+  {
+   "id": "P49",
+   "from": "A10",
+   "to": "S02",
+   "kind": "hidden"
+  },
+  {
+   "id": "P50",
+   "from": "A16",
+   "to": "S03",
+   "kind": "hidden"
+  },
+  {
+   "id": "P51",
+   "from": "A19",
+   "to": "S04",
+   "kind": "hidden"
+  },
+  {
+   "id": "P52",
+   "from": "A22",
+   "to": "S05",
+   "kind": "hidden"
+  },
+  {
+   "id": "P53",
+   "from": "A24",
+   "to": "S06",
+   "kind": "hidden"
+  }
+ ],
+ "chapters": [
+  {
+   "chapter": 1,
+   "name": "Chapter01_TheArrival",
+   "scene_name": "Chapter01_TheArrival",
+   "scene_path": "res://Scenes/Chapters/Chapter01_TheArrival.tscn",
+   "mood": {
+    "ambient": [
+     0.105,
+     0.1,
+     0.1
+    ],
+    "fog_density": 0.014,
+    "label": "warm industrial arrival"
+   },
+   "areas": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+   ],
+   "corridors": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+   ],
+   "secret_rooms": [
+    "S01"
+   ],
+   "rooms": [
+    "Area_A01_Forgotten_Forest_Road",
+    "Area_A02_Abandoned_Parking_Lot",
+    "Area_A03_Security_Checkpoint",
+    "Area_A04_Loading_Dock",
+    "Area_A05_Main_Reception",
+    "Area_A06_Office_Wing",
+    "Corridor_C01_Forest_Gate_Path",
+    "Corridor_C02_Lot_Service_Passage",
+    "Corridor_C03_Checkpoint_Ramp_Hall",
+    "Corridor_C04_Dock_Access_Tunnel",
+    "Corridor_C05_Reception_Back_Hall",
+    "Corridor_C06_Office_Link_Bridge",
+    "Secret_S01_Office_Storage_Room"
+   ]
+  },
+  {
+   "chapter": 2,
+   "name": "Chapter02_ThePlayground",
+   "scene_name": "Chapter02_ThePlayground",
+   "scene_path": "res://Scenes/Chapters/Chapter02_ThePlayground.tscn",
+   "mood": {
+    "ambient": [
+     0.115,
+     0.105,
+     0.095
+    ],
+    "fog_density": 0.01,
+    "label": "warm showroom / playground"
+   },
+   "areas": [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12"
+   ],
+   "corridors": [
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+   ],
+   "secret_rooms": [
+    "S02"
+   ],
+   "rooms": [
+    "Area_A07_Toy_Showroom",
+    "Area_A08_Assembly_Hall",
+    "Area_A09_Packaging_Hall",
+    "Area_A10_Main_Warehouse",
+    "Area_A11_Toy_Testing_Arena",
+    "Area_A12_Maintenance_Workshop",
+    "Corridor_C07_Showroom_Corridor",
+    "Corridor_C08_Assembly_Service_Corridor",
+    "Corridor_C09_Packaging_Ramp",
+    "Corridor_C10_Warehouse_Transfer_Hall",
+    "Corridor_C11_Testing_Wing_Corridor",
+    "Secret_S02_Warehouse_Vault"
+   ]
+  },
+  {
+   "chapter": 3,
+   "name": "Chapter03_TheDescent",
+   "scene_name": "Chapter03_TheDescent",
+   "scene_path": "res://Scenes/Chapters/Chapter03_TheDescent.tscn",
+   "mood": {
+    "ambient": [
+     0.085,
+     0.1,
+     0.12
+    ],
+    "fog_density": 0.016,
+    "label": "cold power and water"
+   },
+   "areas": [
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "corridors": [
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "ELEV",
+    "PELEV",
+    "C18"
+   ],
+   "secret_rooms": [
+    "S03"
+   ],
+   "rooms": [
+    "Area_A13_Power_Station",
+    "Area_A14_Pipe_Network",
+    "Area_A15_Water_Treatment_Facility",
+    "Area_A16_Flooded_Tunnels",
+    "Area_A17_Cargo_Elevator",
+    "Area_A18_Underground_Storage",
+    "Corridor_C12_Descent_Stairwell",
+    "Corridor_C13_Power_Station_Corridor",
+    "Corridor_C14_Pipe_Junction",
+    "Corridor_C15_Treatment_Access",
+    "Corridor_C16_Flooded_Passage",
+    "Corridor_ELEV_Cargo_Elevator_Shaft",
+    "Corridor_PELEV_Elevator_Bottom_Passage",
+    "Corridor_C18_Storage_Exit_Passage",
+    "Secret_S03_Tunnel_Shrine"
+   ]
+  },
+  {
+   "chapter": 4,
+   "name": "Chapter04_TheForgottenTruth",
+   "scene_name": "Chapter04_TheForgottenTruth",
+   "scene_path": "res://Scenes/Chapters/Chapter04_TheForgottenTruth.tscn",
+   "mood": {
+    "ambient": [
+     0.08,
+     0.095,
+     0.12
+    ],
+    "fog_density": 0.014,
+    "label": "cold lab with emergency red"
+   },
+   "areas": [
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24"
+   ],
+   "corridors": [
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23"
+   ],
+   "secret_rooms": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "rooms": [
+    "Area_A19_Research_Wing",
+    "Area_A20_Experiment_Chambers",
+    "Area_A21_Medical_Section",
+    "Area_A22_Memory_Archive",
+    "Area_A23_Security_Control_Center",
+    "Area_A24_The_Core",
+    "Corridor_C19_Research_Hallway",
+    "Corridor_C20_Chamber_Access",
+    "Corridor_C21_Medical_Corridor",
+    "Corridor_C22_Archive_Corridor",
+    "Corridor_C23_Core_Antechamber",
+    "Secret_S04_Research_File_Room",
+    "Secret_S05_Archive_Vault",
+    "Secret_S06_Core_Alcove"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "id": "A01",
+   "kind": "area",
+   "name": "Forgotten Forest Road",
+   "chapter": 1,
+   "scene_name": "Area_A01_Forgotten_Forest_Road",
+   "scene_path": "res://Scenes/Areas/Area_A01_Forgotten_Forest_Road.tscn",
+   "glb": "res://Assets/Architecture/A01_Forest.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A01.glb",
+   "bounds_min": [
+    -7,
+    0.0,
+    0
+   ],
+   "bounds_max": [
+    7,
+    18.0,
+    60
+   ],
+   "height_m": 18.0,
+   "ambient": [
+    0.05,
+    0.07,
+    0.08
+   ],
+   "fog_density": 0.035,
+   "lights": [
+    {
+     "name": "L_A01_0",
+     "pos": [
+      -5.6,
+      11.16,
+      40.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 846.4,
+     "shadow": true
+    },
+    {
+     "name": "L_A01_1",
+     "pos": [
+      -2.8,
+      11.16,
+      19.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 956.8,
+     "shadow": true
+    },
+    {
+     "name": "L_A01_2",
+     "pos": [
+      0.0,
+      11.16,
+      40.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 846.4,
+     "shadow": true
+    },
+    {
+     "name": "L_A01_3",
+     "pos": [
+      2.8,
+      11.16,
+      19.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 956.8,
+     "shadow": true
+    },
+    {
+     "name": "L_A01_4",
+     "pos": [
+      5.6,
+      11.16,
+      40.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 846.4,
+     "shadow": false
+    },
+    {
+     "name": "L_A01_Moon",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "color": [
+      0.45,
+      0.6,
+      0.9
+     ],
+     "power": 0.06,
+     "shadow": false
+    },
+    {
+     "name": "UPG_A01_Accent",
+     "pos": [
+      -2.5,
+      4.0,
+      38.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 285.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.0,
+     3.2,
+     2.8
+    ],
+    "target": [
+     0.0,
+     2.2,
+     30.0
+    ],
+    "fov": 56.11
+   }
+  },
+  {
+   "id": "A02",
+   "kind": "area",
+   "name": "Abandoned Parking Lot",
+   "chapter": 1,
+   "scene_name": "Area_A02_Abandoned_Parking_Lot",
+   "scene_path": "res://Scenes/Areas/Area_A02_Abandoned_Parking_Lot.tscn",
+   "glb": "res://Assets/Architecture/A02_Parking.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A02.glb",
+   "bounds_min": [
+    -25,
+    0.0,
+    -50
+   ],
+   "bounds_max": [
+    25,
+    10.0,
+    -6
+   ],
+   "height_m": 10.0,
+   "ambient": [
+    0.06,
+    0.07,
+    0.09
+   ],
+   "fog_density": 0.018,
+   "lights": [
+    {
+     "name": "L_A02_0",
+     "pos": [
+      -20.0,
+      6.2,
+      -20.3
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 846.4,
+     "shadow": true
+    },
+    {
+     "name": "L_A02_1",
+     "pos": [
+      -10.0,
+      6.2,
+      -35.7
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 956.8,
+     "shadow": true
+    },
+    {
+     "name": "L_A02_2",
+     "pos": [
+      0.0,
+      6.2,
+      -20.3
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 846.4,
+     "shadow": true
+    },
+    {
+     "name": "L_A02_3",
+     "pos": [
+      10.0,
+      6.2,
+      -35.7
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 956.8,
+     "shadow": true
+    },
+    {
+     "name": "L_A02_4",
+     "pos": [
+      20.0,
+      6.2,
+      -20.3
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 846.4,
+     "shadow": false
+    },
+    {
+     "name": "L_A02_Moon",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "color": [
+      0.45,
+      0.6,
+      0.9
+     ],
+     "power": 0.06,
+     "shadow": false
+    },
+    {
+     "name": "UPG_A02_Accent",
+     "pos": [
+      7.0,
+      4.5,
+      -30.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 315.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.0,
+     3.2,
+     -8.8
+    ],
+    "target": [
+     0.0,
+     2.2,
+     -28.0
+    ],
+    "fov": 56.11
+   }
+  },
+  {
+   "id": "A03",
+   "kind": "area",
+   "name": "Security Checkpoint",
+   "chapter": 1,
+   "scene_name": "Area_A03_Security_Checkpoint",
+   "scene_path": "res://Scenes/Areas/Area_A03_Security_Checkpoint.tscn",
+   "glb": "res://Assets/Architecture/A03_Checkpoint.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A03.glb",
+   "bounds_min": [
+    33,
+    0.0,
+    -52
+   ],
+   "bounds_max": [
+    45,
+    4.5,
+    -36
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.05,
+    0.06,
+    0.07
+   ],
+   "fog_density": 0.012,
+   "lights": [
+    {
+     "name": "L_A03_0",
+     "pos": [
+      34.5,
+      3.9,
+      -41.2
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 276.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A03_1",
+     "pos": [
+      37.5,
+      3.9,
+      -46.8
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 312.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A03_2",
+     "pos": [
+      40.5,
+      3.9,
+      -41.2
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 276.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A03_3",
+     "pos": [
+      43.5,
+      3.9,
+      -46.8
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 312.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_A03_Accent",
+     "pos": [
+      36.0,
+      2.6,
+      -45.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 195.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     34.3,
+     2.25,
+     -37.5
+    ],
+    "target": [
+     37.96,
+     0.99,
+     -44.85
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A04",
+   "kind": "area",
+   "name": "Loading Dock",
+   "chapter": 1,
+   "scene_name": "Area_A04_Loading_Dock",
+   "scene_path": "res://Scenes/Areas/Area_A04_Loading_Dock.tscn",
+   "glb": "res://Assets/Architecture/A04_Dock.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A04.glb",
+   "bounds_min": [
+    13,
+    0.0,
+    -88
+   ],
+   "bounds_max": [
+    57,
+    11.0,
+    -60
+   ],
+   "height_m": 11.0,
+   "ambient": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "L_A04_0",
+     "pos": [
+      15.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A04_1",
+     "pos": [
+      21.25,
+      6.82,
+      -78.9
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A04_2",
+     "pos": [
+      26.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A04_3",
+     "pos": [
+      32.25,
+      6.82,
+      -78.9
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A04_4",
+     "pos": [
+      37.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A04_5",
+     "pos": [
+      43.25,
+      6.82,
+      -78.9
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A04_6",
+     "pos": [
+      48.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A04_7",
+     "pos": [
+      25.0,
+      5.2,
+      -72.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     14.5,
+     3.3,
+     -61.3
+    ],
+    "target": [
+     35.0,
+     1.8,
+     -74.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A05",
+   "kind": "area",
+   "name": "Main Reception",
+   "chapter": 1,
+   "scene_name": "Area_A05_Main_Reception",
+   "scene_path": "res://Scenes/Areas/Area_A05_Main_Reception.tscn",
+   "glb": "res://Assets/Architecture/A05_Reception.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A05.glb",
+   "bounds_min": [
+    -21,
+    0.0,
+    -86
+   ],
+   "bounds_max": [
+    3,
+    5.5,
+    -64
+   ],
+   "height_m": 5.5,
+   "ambient": [
+    0.07,
+    0.07,
+    0.08
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "L_A05_0",
+     "pos": [
+      -19.0,
+      4.2,
+      -71.15
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 546.48,
+     "shadow": true
+    },
+    {
+     "name": "L_A05_1",
+     "pos": [
+      -15.0,
+      4.2,
+      -78.85
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 617.76,
+     "shadow": true
+    },
+    {
+     "name": "L_A05_2",
+     "pos": [
+      -11.0,
+      4.2,
+      -71.15
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 546.48,
+     "shadow": false
+    },
+    {
+     "name": "L_A05_3",
+     "pos": [
+      -7.0,
+      4.2,
+      -78.85
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 617.76,
+     "shadow": true
+    },
+    {
+     "name": "L_A05_4",
+     "pos": [
+      -3.0,
+      4.2,
+      -71.15
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 546.48,
+     "shadow": false
+    },
+    {
+     "name": "L_A05_5",
+     "pos": [
+      1.0,
+      4.2,
+      -78.85
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 617.76,
+     "shadow": true
+    },
+    {
+     "name": "UPG_A05_Accent",
+     "pos": [
+      -7.0,
+      3.0,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 210.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     1.7,
+     2.25,
+     -65.5
+    ],
+    "target": [
+     -9.0,
+     1.17,
+     -75.18
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A06",
+   "kind": "area",
+   "name": "Office Wing",
+   "chapter": 1,
+   "scene_name": "Area_A06_Office_Wing",
+   "scene_path": "res://Scenes/Areas/Area_A06_Office_Wing.tscn",
+   "glb": "res://Assets/Architecture/A06_Office.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A06.glb",
+   "bounds_min": [
+    -37,
+    0.0,
+    -120
+   ],
+   "bounds_max": [
+    -1,
+    4.2,
+    -94
+   ],
+   "height_m": 4.2,
+   "ambient": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "fog_density": 0.012,
+   "lights": [
+    {
+     "name": "L_A06_0",
+     "pos": [
+      -15.0,
+      2.8,
+      -109.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A06_1",
+     "pos": [
+      -30.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A06_2",
+     "pos": [
+      -25.75,
+      3.6,
+      -102.45
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A06_3",
+     "pos": [
+      -21.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A06_4",
+     "pos": [
+      -16.75,
+      3.6,
+      -102.45
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A06_5",
+     "pos": [
+      -12.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A06_6",
+     "pos": [
+      -7.75,
+      3.6,
+      -102.45
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A06_7",
+     "pos": [
+      -3.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -35.5,
+     2.25,
+     -95.3
+    ],
+    "target": [
+     -19.0,
+     1.26,
+     -107.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A07",
+   "kind": "area",
+   "name": "Toy Showroom",
+   "chapter": 2,
+   "scene_name": "Area_A07_Toy_Showroom",
+   "scene_path": "res://Scenes/Areas/Area_A07_Toy_Showroom.tscn",
+   "glb": "res://Assets/Architecture/A07_Showroom.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A07.glb",
+   "bounds_min": [
+    -83,
+    0.0,
+    -124
+   ],
+   "bounds_max": [
+    -47,
+    6.5,
+    -92
+   ],
+   "height_m": 6.5,
+   "ambient": [
+    0.08,
+    0.07,
+    0.07
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "L_A07_0",
+     "pos": [
+      -65.0,
+      4.4,
+      -110.0
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A07_1",
+     "pos": [
+      -76.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A07_2",
+     "pos": [
+      -71.75,
+      4.2,
+      -102.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A07_3",
+     "pos": [
+      -67.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A07_4",
+     "pos": [
+      -62.75,
+      4.2,
+      -102.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A07_5",
+     "pos": [
+      -58.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A07_6",
+     "pos": [
+      -53.75,
+      4.2,
+      -102.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A07_7",
+     "pos": [
+      -49.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -48.3,
+     2.25,
+     -93.5
+    ],
+    "target": [
+     -65.88,
+     1.27,
+     -108.3
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A08",
+   "kind": "area",
+   "name": "Assembly Hall",
+   "chapter": 2,
+   "scene_name": "Area_A08_Assembly_Hall",
+   "scene_path": "res://Scenes/Areas/Area_A08_Assembly_Hall.tscn",
+   "glb": "res://Assets/Architecture/A08_Assembly.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A08.glb",
+   "bounds_min": [
+    -105,
+    0.0,
+    -172
+   ],
+   "bounds_max": [
+    -41,
+    12.0,
+    -130
+   ],
+   "height_m": 12.0,
+   "ambient": [
+    0.07,
+    0.07,
+    0.07
+   ],
+   "fog_density": 0.018,
+   "lights": [
+    {
+     "name": "L_A08_0",
+     "pos": [
+      -67.0,
+      5.4,
+      -151.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A08_1",
+     "pos": [
+      -93.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A08_2",
+     "pos": [
+      -85.0,
+      7.44,
+      -143.65
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A08_3",
+     "pos": [
+      -77.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A08_4",
+     "pos": [
+      -69.0,
+      7.44,
+      -143.65
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A08_5",
+     "pos": [
+      -61.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A08_6",
+     "pos": [
+      -53.0,
+      7.44,
+      -143.65
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A08_7",
+     "pos": [
+      -45.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -103.5,
+     3.6,
+     -131.3
+    ],
+    "target": [
+     -72.98,
+     1.27,
+     -151.19
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A09",
+   "kind": "area",
+   "name": "Packaging Hall",
+   "chapter": 2,
+   "scene_name": "Area_A09_Packaging_Hall",
+   "scene_path": "res://Scenes/Areas/Area_A09_Packaging_Hall.tscn",
+   "glb": "res://Assets/Architecture/A09_Packaging.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A09.glb",
+   "bounds_min": [
+    -137,
+    0.0,
+    -164
+   ],
+   "bounds_max": [
+    -113,
+    9.0,
+    -108
+   ],
+   "height_m": 9.0,
+   "ambient": [
+    0.07,
+    0.07,
+    0.07
+   ],
+   "fog_density": 0.017,
+   "lights": [
+    {
+     "name": "L_A09_0",
+     "pos": [
+      -124.0,
+      4.8,
+      -142.0
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A09_1",
+     "pos": [
+      -132.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A09_2",
+     "pos": [
+      -129.5,
+      5.58,
+      -126.2
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A09_3",
+     "pos": [
+      -126.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A09_4",
+     "pos": [
+      -123.5,
+      5.58,
+      -126.2
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A09_5",
+     "pos": [
+      -120.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A09_6",
+     "pos": [
+      -117.5,
+      5.58,
+      -126.2
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A09_7",
+     "pos": [
+      -114.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -114.3,
+     2.7,
+     -109.5
+    ],
+    "target": [
+     -125.0,
+     1.27,
+     -135.87
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A10",
+   "kind": "area",
+   "name": "Main Warehouse",
+   "chapter": 2,
+   "scene_name": "Area_A10_Main_Warehouse",
+   "scene_path": "res://Scenes/Areas/Area_A10_Main_Warehouse.tscn",
+   "glb": "res://Assets/Architecture/A10_Warehouse.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A10.glb",
+   "bounds_min": [
+    -165,
+    0.0,
+    -100
+   ],
+   "bounds_max": [
+    -97,
+    13.0,
+    -52
+   ],
+   "height_m": 13.0,
+   "ambient": [
+    0.06,
+    0.065,
+    0.075
+   ],
+   "fog_density": 0.02,
+   "lights": [
+    {
+     "name": "L_A10_0",
+     "pos": [
+      -131.0,
+      5.6,
+      -84.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A10_1",
+     "pos": [
+      -152.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A10_2",
+     "pos": [
+      -143.75,
+      8.06,
+      -67.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A10_3",
+     "pos": [
+      -135.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A10_4",
+     "pos": [
+      -126.75,
+      8.06,
+      -67.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A10_5",
+     "pos": [
+      -118.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A10_6",
+     "pos": [
+      -109.75,
+      8.06,
+      -67.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A10_7",
+     "pos": [
+      -101.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -163.5,
+     3.9,
+     -98.7
+    ],
+    "target": [
+     -131.0,
+     1.8,
+     -76.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A11",
+   "kind": "area",
+   "name": "Toy Testing Arena",
+   "chapter": 2,
+   "scene_name": "Area_A11_Toy_Testing_Arena",
+   "scene_path": "res://Scenes/Areas/Area_A11_Toy_Testing_Arena.tscn",
+   "glb": "res://Assets/Architecture/A11_Arena.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A11.glb",
+   "bounds_min": [
+    -197,
+    0.0,
+    -94
+   ],
+   "bounds_max": [
+    -173,
+    8.0,
+    -60
+   ],
+   "height_m": 8.0,
+   "ambient": [
+    0.07,
+    0.065,
+    0.075
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "L_A11_0",
+     "pos": [
+      -195.0,
+      4.96,
+      -71.05
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 766.67,
+     "shadow": true
+    },
+    {
+     "name": "L_A11_1",
+     "pos": [
+      -191.0,
+      4.96,
+      -82.95
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 866.67,
+     "shadow": true
+    },
+    {
+     "name": "L_A11_2",
+     "pos": [
+      -187.0,
+      4.96,
+      -71.05
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 766.67,
+     "shadow": false
+    },
+    {
+     "name": "L_A11_3",
+     "pos": [
+      -183.0,
+      4.96,
+      -82.95
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 866.67,
+     "shadow": true
+    },
+    {
+     "name": "L_A11_4",
+     "pos": [
+      -179.0,
+      4.96,
+      -71.05
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 766.67,
+     "shadow": false
+    },
+    {
+     "name": "L_A11_5",
+     "pos": [
+      -175.0,
+      4.96,
+      -82.95
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 866.67,
+     "shadow": true
+    },
+    {
+     "name": "UPG_A11_Accent",
+     "pos": [
+      -185.0,
+      4.2,
+      -81.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 210.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -174.3,
+     2.4,
+     -61.5
+    ],
+    "target": [
+     -185.0,
+     1.8,
+     -77.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A12",
+   "kind": "area",
+   "name": "Maintenance Workshop",
+   "chapter": 2,
+   "scene_name": "Area_A12_Maintenance_Workshop",
+   "scene_path": "res://Scenes/Areas/Area_A12_Maintenance_Workshop.tscn",
+   "glb": "res://Assets/Architecture/A12_Workshop.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A12.glb",
+   "bounds_min": [
+    -221,
+    0.0,
+    -130
+   ],
+   "bounds_max": [
+    -187,
+    7.0,
+    -102
+   ],
+   "height_m": 7.0,
+   "ambient": [
+    0.06,
+    0.065,
+    0.065
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "L_A12_0",
+     "pos": [
+      -202.0,
+      3.6,
+      -115.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A12_1",
+     "pos": [
+      -214.62,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A12_2",
+     "pos": [
+      -210.38,
+      4.2,
+      -111.1
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A12_3",
+     "pos": [
+      -206.12,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A12_4",
+     "pos": [
+      -201.88,
+      4.2,
+      -111.1
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A12_5",
+     "pos": [
+      -197.62,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A12_6",
+     "pos": [
+      -193.38,
+      4.2,
+      -111.1
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A12_7",
+     "pos": [
+      -189.12,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -219.5,
+     2.25,
+     -103.3
+    ],
+    "target": [
+     -204.22,
+     1.27,
+     -116.03
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A13",
+   "kind": "area",
+   "name": "Power Station",
+   "chapter": 3,
+   "scene_name": "Area_A13_Power_Station",
+   "scene_path": "res://Scenes/Areas/Area_A13_Power_Station.tscn",
+   "glb": "res://Assets/Architecture/A13_Power.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A13.glb",
+   "bounds_min": [
+    -289,
+    -9.0,
+    -136
+   ],
+   "bounds_max": [
+    -245,
+    1.0,
+    -98
+   ],
+   "height_m": 10.0,
+   "ambient": [
+    0.07,
+    0.06,
+    0.055
+   ],
+   "fog_density": 0.02,
+   "lights": [
+    {
+     "name": "L_A13_0",
+     "pos": [
+      -265.0,
+      -5.0,
+      -120.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A13_1",
+     "pos": [
+      -280.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A13_2",
+     "pos": [
+      -275.25,
+      -2.8,
+      -110.35
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A13_3",
+     "pos": [
+      -269.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A13_4",
+     "pos": [
+      -264.25,
+      -2.8,
+      -110.35
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A13_5",
+     "pos": [
+      -258.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A13_6",
+     "pos": [
+      -253.25,
+      -2.8,
+      -110.35
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A13_7",
+     "pos": [
+      -247.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -246.3,
+     -6.0,
+     -99.5
+    ],
+    "target": [
+     -267.95,
+     -7.73,
+     -116.85
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A14",
+   "kind": "area",
+   "name": "Pipe Network",
+   "chapter": 3,
+   "scene_name": "Area_A14_Pipe_Network",
+   "scene_path": "res://Scenes/Areas/Area_A14_Pipe_Network.tscn",
+   "glb": "res://Assets/Architecture/A14_Pipes.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A14.glb",
+   "bounds_min": [
+    -303,
+    -9.0,
+    -180
+   ],
+   "bounds_max": [
+    -243,
+    -4.5,
+    -144
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.05,
+    0.065,
+    0.065
+   ],
+   "fog_density": 0.022,
+   "lights": [
+    {
+     "name": "L_A14_0",
+     "pos": [
+      -299.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A14_1",
+     "pos": [
+      -291.75,
+      -5.1,
+      -168.3
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A14_2",
+     "pos": [
+      -284.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A14_3",
+     "pos": [
+      -276.75,
+      -5.1,
+      -168.3
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A14_4",
+     "pos": [
+      -269.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A14_5",
+     "pos": [
+      -261.75,
+      -5.1,
+      -168.3
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A14_6",
+     "pos": [
+      -254.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A14_7",
+     "pos": [
+      -277.0,
+      -6.2,
+      -162.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -301.5,
+     -6.75,
+     -145.3
+    ],
+    "target": [
+     -273.0,
+     -7.65,
+     -162.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A15",
+   "kind": "area",
+   "name": "Water Treatment Facility",
+   "chapter": 3,
+   "scene_name": "Area_A15_Water_Treatment_Facility",
+   "scene_path": "res://Scenes/Areas/Area_A15_Water_Treatment_Facility.tscn",
+   "glb": "res://Assets/Architecture/A15_Water.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A15.glb",
+   "bounds_min": [
+    -355,
+    -9.0,
+    -188
+   ],
+   "bounds_max": [
+    -311,
+    1.0,
+    -144
+   ],
+   "height_m": 10.0,
+   "ambient": [
+    0.045,
+    0.065,
+    0.065
+   ],
+   "fog_density": 0.024,
+   "lights": [
+    {
+     "name": "L_A15_0",
+     "pos": [
+      -333.0,
+      -4.4,
+      -169.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A15_1",
+     "pos": [
+      -346.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A15_2",
+     "pos": [
+      -341.25,
+      -2.8,
+      -158.3
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A15_3",
+     "pos": [
+      -335.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A15_4",
+     "pos": [
+      -330.25,
+      -2.8,
+      -158.3
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A15_5",
+     "pos": [
+      -324.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A15_6",
+     "pos": [
+      -319.25,
+      -2.8,
+      -158.3
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A15_7",
+     "pos": [
+      -313.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -312.3,
+     -6.0,
+     -145.5
+    ],
+    "target": [
+     -333.0,
+     -7.2,
+     -166.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A16",
+   "kind": "area",
+   "name": "Flooded Tunnels",
+   "chapter": 3,
+   "scene_name": "Area_A16_Flooded_Tunnels",
+   "scene_path": "res://Scenes/Areas/Area_A16_Flooded_Tunnels.tscn",
+   "glb": "res://Assets/Architecture/A16_Flooded.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A16.glb",
+   "bounds_min": [
+    -375,
+    -9.0,
+    -132
+   ],
+   "bounds_max": [
+    -305,
+    -4.0,
+    -104
+   ],
+   "height_m": 5.0,
+   "ambient": [
+    0.035,
+    0.055,
+    0.055
+   ],
+   "fog_density": 0.03,
+   "lights": [
+    {
+     "name": "L_A16_0",
+     "pos": [
+      -370.62,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A16_1",
+     "pos": [
+      -361.88,
+      -4.8,
+      -122.9
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A16_2",
+     "pos": [
+      -353.12,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A16_3",
+     "pos": [
+      -344.38,
+      -4.8,
+      -122.9
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A16_4",
+     "pos": [
+      -335.62,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A16_5",
+     "pos": [
+      -326.88,
+      -4.8,
+      -122.9
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A16_6",
+     "pos": [
+      -318.12,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A16_7",
+     "pos": [
+      -346.0,
+      -6.8,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -373.5,
+     -6.75,
+     -130.7
+    ],
+    "target": [
+     -340.0,
+     -7.5,
+     -118.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A17",
+   "kind": "area",
+   "name": "Cargo Elevator",
+   "chapter": 3,
+   "scene_name": "Area_A17_Cargo_Elevator",
+   "scene_path": "res://Scenes/Areas/Area_A17_Cargo_Elevator.tscn",
+   "glb": "res://Assets/Architecture/A17_Elevator.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A17.glb",
+   "bounds_min": [
+    -399,
+    -9.0,
+    -128
+   ],
+   "bounds_max": [
+    -383,
+    -2.0,
+    -108
+   ],
+   "height_m": 7.0,
+   "ambient": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "L_A17_0",
+     "pos": [
+      -397.67,
+      -4.8,
+      -114.5
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 368.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A17_1",
+     "pos": [
+      -395.0,
+      -4.8,
+      -121.5
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 416.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A17_2",
+     "pos": [
+      -392.33,
+      -4.8,
+      -114.5
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 368.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A17_3",
+     "pos": [
+      -389.67,
+      -4.8,
+      -121.5
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 416.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A17_4",
+     "pos": [
+      -387.0,
+      -4.8,
+      -114.5
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 368.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A17_5",
+     "pos": [
+      -384.33,
+      -4.8,
+      -121.5
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 416.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_A17_Accent",
+     "pos": [
+      -391.0,
+      -5.8,
+      -120.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 180.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -384.3,
+     -6.75,
+     -109.5
+    ],
+    "target": [
+     -391.0,
+     -7.2,
+     -118.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A18",
+   "kind": "area",
+   "name": "Underground Storage",
+   "chapter": 3,
+   "scene_name": "Area_A18_Underground_Storage",
+   "scene_path": "res://Scenes/Areas/Area_A18_Underground_Storage.tscn",
+   "glb": "res://Assets/Architecture/A18_Storage.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A18.glb",
+   "bounds_min": [
+    -447,
+    -21.0,
+    -144
+   ],
+   "bounds_max": [
+    -399,
+    -13.0,
+    -96
+   ],
+   "height_m": 8.0,
+   "ambient": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "fog_density": 0.022,
+   "lights": [
+    {
+     "name": "L_A18_0",
+     "pos": [
+      -423.0,
+      -17.6,
+      -124.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A18_1",
+     "pos": [
+      -438.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A18_2",
+     "pos": [
+      -432.0,
+      -16.04,
+      -111.6
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A18_3",
+     "pos": [
+      -426.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A18_4",
+     "pos": [
+      -420.0,
+      -16.04,
+      -111.6
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A18_5",
+     "pos": [
+      -414.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A18_6",
+     "pos": [
+      -408.0,
+      -16.04,
+      -111.6
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A18_7",
+     "pos": [
+      -402.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -400.3,
+     -18.6,
+     -97.5
+    ],
+    "target": [
+     -423.0,
+     -19.2,
+     -120.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A19",
+   "kind": "area",
+   "name": "Research Wing",
+   "chapter": 4,
+   "scene_name": "Area_A19_Research_Wing",
+   "scene_path": "res://Scenes/Areas/Area_A19_Research_Wing.tscn",
+   "glb": "res://Assets/Architecture/A19_Research.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A19.glb",
+   "bounds_min": [
+    -507,
+    -21.0,
+    -140
+   ],
+   "bounds_max": [
+    -457,
+    -15.0,
+    -106
+   ],
+   "height_m": 6.0,
+   "ambient": [
+    0.05,
+    0.065,
+    0.07
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "L_A19_0",
+     "pos": [
+      -482.0,
+      -17.6,
+      -125.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A19_1",
+     "pos": [
+      -497.62,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A19_2",
+     "pos": [
+      -491.38,
+      -16.8,
+      -117.05
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A19_3",
+     "pos": [
+      -485.12,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A19_4",
+     "pos": [
+      -478.88,
+      -16.8,
+      -117.05
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A19_5",
+     "pos": [
+      -472.62,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A19_6",
+     "pos": [
+      -466.38,
+      -16.8,
+      -117.05
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A19_7",
+     "pos": [
+      -460.12,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -458.3,
+     -18.75,
+     -107.5
+    ],
+    "target": [
+     -482.18,
+     -19.73,
+     -123.71
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A20",
+   "kind": "area",
+   "name": "Experiment Chambers",
+   "chapter": 4,
+   "scene_name": "Area_A20_Experiment_Chambers",
+   "scene_path": "res://Scenes/Areas/Area_A20_Experiment_Chambers.tscn",
+   "glb": "res://Assets/Architecture/A20_Chambers.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A20.glb",
+   "bounds_min": [
+    -512,
+    -21.0,
+    -184
+   ],
+   "bounds_max": [
+    -460,
+    -14.0,
+    -146
+   ],
+   "height_m": 7.0,
+   "ambient": [
+    0.05,
+    0.065,
+    0.075
+   ],
+   "fog_density": 0.02,
+   "lights": [
+    {
+     "name": "L_A20_0",
+     "pos": [
+      -486.0,
+      -17.4,
+      -169.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A20_1",
+     "pos": [
+      -502.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A20_2",
+     "pos": [
+      -495.75,
+      -16.8,
+      -158.35
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A20_3",
+     "pos": [
+      -489.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A20_4",
+     "pos": [
+      -482.75,
+      -16.8,
+      -158.35
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A20_5",
+     "pos": [
+      -476.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A20_6",
+     "pos": [
+      -469.75,
+      -16.8,
+      -158.35
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A20_7",
+     "pos": [
+      -463.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -510.5,
+     -18.75,
+     -147.3
+    ],
+    "target": [
+     -486.0,
+     -19.2,
+     -165.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A21",
+   "kind": "area",
+   "name": "Medical Section",
+   "chapter": 4,
+   "scene_name": "Area_A21_Medical_Section",
+   "scene_path": "res://Scenes/Areas/Area_A21_Medical_Section.tscn",
+   "glb": "res://Assets/Architecture/A21_Medical.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A21.glb",
+   "bounds_min": [
+    -556,
+    -21.0,
+    -180
+   ],
+   "bounds_max": [
+    -520,
+    -16.0,
+    -152
+   ],
+   "height_m": 5.0,
+   "ambient": [
+    0.06,
+    0.07,
+    0.075
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "L_A21_0",
+     "pos": [
+      -553.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A21_1",
+     "pos": [
+      -549.25,
+      -16.8,
+      -170.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A21_2",
+     "pos": [
+      -544.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A21_3",
+     "pos": [
+      -540.25,
+      -16.8,
+      -170.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A21_4",
+     "pos": [
+      -535.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A21_5",
+     "pos": [
+      -531.25,
+      -16.8,
+      -170.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A21_6",
+     "pos": [
+      -526.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A21_7",
+     "pos": [
+      -540.0,
+      -17.8,
+      -168.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -521.3,
+     -18.75,
+     -153.5
+    ],
+    "target": [
+     -538.0,
+     -19.5,
+     -166.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A22",
+   "kind": "area",
+   "name": "Memory Archive",
+   "chapter": 4,
+   "scene_name": "Area_A22_Memory_Archive",
+   "scene_path": "res://Scenes/Areas/Area_A22_Memory_Archive.tscn",
+   "glb": "res://Assets/Architecture/A22_Archive.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A22.glb",
+   "bounds_min": [
+    -570,
+    -21.0,
+    -142
+   ],
+   "bounds_max": [
+    -526,
+    -15.0,
+    -110
+   ],
+   "height_m": 6.0,
+   "ambient": [
+    0.045,
+    0.055,
+    0.065
+   ],
+   "fog_density": 0.018,
+   "lights": [
+    {
+     "name": "L_A22_0",
+     "pos": [
+      -548.0,
+      -17.2,
+      -129.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A22_1",
+     "pos": [
+      -561.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A22_2",
+     "pos": [
+      -556.25,
+      -16.8,
+      -120.4
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A22_3",
+     "pos": [
+      -550.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A22_4",
+     "pos": [
+      -545.25,
+      -16.8,
+      -120.4
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A22_5",
+     "pos": [
+      -539.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A22_6",
+     "pos": [
+      -534.25,
+      -16.8,
+      -120.4
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A22_7",
+     "pos": [
+      -528.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -568.5,
+     -18.75,
+     -140.7
+    ],
+    "target": [
+     -548.28,
+     -19.73,
+     -126.23
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A23",
+   "kind": "area",
+   "name": "Security Control Center",
+   "chapter": 4,
+   "scene_name": "Area_A23_Security_Control_Center",
+   "scene_path": "res://Scenes/Areas/Area_A23_Security_Control_Center.tscn",
+   "glb": "res://Assets/Architecture/A23_Control.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A23.glb",
+   "bounds_min": [
+    -612,
+    -21.0,
+    -140
+   ],
+   "bounds_max": [
+    -578,
+    -15.5,
+    -112
+   ],
+   "height_m": 5.5,
+   "ambient": [
+    0.045,
+    0.06,
+    0.065
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "L_A23_0",
+     "pos": [
+      -595.0,
+      -17.6,
+      -126.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A23_1",
+     "pos": [
+      -605.62,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A23_2",
+     "pos": [
+      -601.38,
+      -16.8,
+      -121.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A23_3",
+     "pos": [
+      -597.12,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A23_4",
+     "pos": [
+      -592.88,
+      -16.8,
+      -121.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A23_5",
+     "pos": [
+      -588.62,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A23_6",
+     "pos": [
+      -584.38,
+      -16.8,
+      -121.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A23_7",
+     "pos": [
+      -580.12,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -579.3,
+     -18.75,
+     -113.5
+    ],
+    "target": [
+     -595.0,
+     -19.35,
+     -126.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "A24",
+   "kind": "area",
+   "name": "The Core",
+   "chapter": 4,
+   "scene_name": "Area_A24_The_Core",
+   "scene_path": "res://Scenes/Areas/Area_A24_The_Core.tscn",
+   "glb": "res://Assets/Architecture/A24_Core.glb",
+   "collision_glb": "res://Assets/Architecture/COL_A24.glb",
+   "bounds_min": [
+    -625,
+    -21.0,
+    -196
+   ],
+   "bounds_max": [
+    -565,
+    -7.0,
+    -152
+   ],
+   "height_m": 14.0,
+   "ambient": [
+    0.055,
+    0.05,
+    0.07
+   ],
+   "fog_density": 0.026,
+   "lights": [
+    {
+     "name": "L_A24_0",
+     "pos": [
+      -585.0,
+      -13.5,
+      -184.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A24_1",
+     "pos": [
+      -613.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A24_2",
+     "pos": [
+      -606.25,
+      -12.32,
+      -166.3
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A24_3",
+     "pos": [
+      -598.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A24_4",
+     "pos": [
+      -591.25,
+      -12.32,
+      -166.3
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A24_5",
+     "pos": [
+      -583.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    },
+    {
+     "name": "L_A24_6",
+     "pos": [
+      -576.25,
+      -12.32,
+      -166.3
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 575.0,
+     "shadow": false
+    },
+    {
+     "name": "L_A24_7",
+     "pos": [
+      -568.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 650.0,
+     "shadow": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     -623.5,
+     -16.8,
+     -153.3
+    ],
+    "target": [
+     -595.0,
+     -19.2,
+     -174.0
+    ],
+    "fov": 64.65
+   }
+  },
+  {
+   "id": "C01",
+   "kind": "corridor",
+   "name": "Forest Gate Path",
+   "chapter": 1,
+   "scene_name": "Corridor_C01_Forest_Gate_Path",
+   "scene_path": "res://Scenes/Corridors/Corridor_C01_Forest_Gate_Path.tscn",
+   "glb": "res://Assets/Corridors/C01_Forest_Gate_Path.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -3,
+    0.0,
+    -6
+   ],
+   "bounds_max": [
+    3,
+    5.0,
+    0
+   ],
+   "height_m": 5.0,
+   "ambient": [
+    0.105,
+    0.1,
+    0.1
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C01_0",
+     "pos": [
+      -1.68,
+      2.8,
+      -3.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C01_1",
+     "pos": [
+      0.3,
+      2.8,
+      -3.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C01_2",
+     "pos": [
+      1.92,
+      2.6,
+      -3.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -1.68,
+     1.65,
+     -3.0
+    ],
+    "target": [
+     1.68,
+     1.2,
+     -3.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C02",
+   "kind": "corridor",
+   "name": "Lot Service Passage",
+   "chapter": 1,
+   "scene_name": "Corridor_C02_Lot_Service_Passage",
+   "scene_path": "res://Scenes/Corridors/Corridor_C02_Lot_Service_Passage.tscn",
+   "glb": "res://Assets/Corridors/C02_Lot_Service_Passage.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    25,
+    0.0,
+    -46
+   ],
+   "bounds_max": [
+    33,
+    4.0,
+    -42
+   ],
+   "height_m": 4.0,
+   "ambient": [
+    0.105,
+    0.1,
+    0.1
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C02_0",
+     "pos": [
+      26.76,
+      2.8,
+      -44.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C02_1",
+     "pos": [
+      29.4,
+      2.8,
+      -44.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C02_2",
+     "pos": [
+      31.56,
+      2.6,
+      -44.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     26.76,
+     1.65,
+     -44.0
+    ],
+    "target": [
+     31.24,
+     1.2,
+     -44.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C03",
+   "kind": "corridor",
+   "name": "Checkpoint Ramp Hall",
+   "chapter": 1,
+   "scene_name": "Corridor_C03_Checkpoint_Ramp_Hall",
+   "scene_path": "res://Scenes/Corridors/Corridor_C03_Checkpoint_Ramp_Hall.tscn",
+   "glb": "res://Assets/Corridors/C03_Checkpoint_Ramp_Hall.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    37,
+    0.0,
+    -60
+   ],
+   "bounds_max": [
+    41,
+    4.5,
+    -52
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.105,
+    0.1,
+    0.1
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C03_0",
+     "pos": [
+      39.0,
+      2.8,
+      -53.76
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C03_1",
+     "pos": [
+      39.0,
+      2.8,
+      -56.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C03_2",
+     "pos": [
+      39.0,
+      2.6,
+      -58.56
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     39.0,
+     1.65,
+     -53.76
+    ],
+    "target": [
+     39.0,
+     1.2,
+     -58.24
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C04",
+   "kind": "corridor",
+   "name": "Dock Access Tunnel",
+   "chapter": 1,
+   "scene_name": "Corridor_C04_Dock_Access_Tunnel",
+   "scene_path": "res://Scenes/Corridors/Corridor_C04_Dock_Access_Tunnel.tscn",
+   "glb": "res://Assets/Corridors/C04_Dock_Access_Tunnel.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    3,
+    0.0,
+    -76
+   ],
+   "bounds_max": [
+    13,
+    4.5,
+    -72
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.105,
+    0.1,
+    0.1
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C04_0",
+     "pos": [
+      5.2,
+      2.8,
+      -74.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C04_1",
+     "pos": [
+      8.5,
+      2.8,
+      -74.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C04_2",
+     "pos": [
+      11.2,
+      2.6,
+      -74.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     5.2,
+     1.65,
+     -74.0
+    ],
+    "target": [
+     10.8,
+     1.2,
+     -74.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C05",
+   "kind": "corridor",
+   "name": "Reception Back Hall",
+   "chapter": 1,
+   "scene_name": "Corridor_C05_Reception_Back_Hall",
+   "scene_path": "res://Scenes/Corridors/Corridor_C05_Reception_Back_Hall.tscn",
+   "glb": "res://Assets/Corridors/C05_Reception_Back_Hall.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -11,
+    0.0,
+    -94
+   ],
+   "bounds_max": [
+    -7,
+    4.5,
+    -86
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.105,
+    0.1,
+    0.1
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C05_0",
+     "pos": [
+      -9.0,
+      2.8,
+      -87.76
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C05_1",
+     "pos": [
+      -9.0,
+      2.8,
+      -90.4
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C05_2",
+     "pos": [
+      -9.0,
+      2.6,
+      -92.56
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -9.0,
+     1.65,
+     -87.76
+    ],
+    "target": [
+     -9.0,
+     1.2,
+     -92.24
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C06",
+   "kind": "corridor",
+   "name": "Office Link Bridge",
+   "chapter": 1,
+   "scene_name": "Corridor_C06_Office_Link_Bridge",
+   "scene_path": "res://Scenes/Corridors/Corridor_C06_Office_Link_Bridge.tscn",
+   "glb": "res://Assets/Corridors/C06_Office_Link_Bridge.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -47,
+    0.0,
+    -110
+   ],
+   "bounds_max": [
+    -37,
+    4.5,
+    -106
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.105,
+    0.1,
+    0.1
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C06_0",
+     "pos": [
+      -44.8,
+      2.8,
+      -108.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C06_1",
+     "pos": [
+      -41.5,
+      2.8,
+      -108.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C06_2",
+     "pos": [
+      -38.8,
+      2.6,
+      -108.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -44.8,
+     1.65,
+     -108.0
+    ],
+    "target": [
+     -39.2,
+     1.2,
+     -108.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C07",
+   "kind": "corridor",
+   "name": "Showroom Corridor",
+   "chapter": 2,
+   "scene_name": "Corridor_C07_Showroom_Corridor",
+   "scene_path": "res://Scenes/Corridors/Corridor_C07_Showroom_Corridor.tscn",
+   "glb": "res://Assets/Corridors/C07_Showroom_Corridor.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -67,
+    0.0,
+    -130
+   ],
+   "bounds_max": [
+    -63,
+    4.5,
+    -124
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.115,
+    0.105,
+    0.095
+   ],
+   "fog_density": 0.01,
+   "lights": [
+    {
+     "name": "UPG_L_C07_0",
+     "pos": [
+      -65.0,
+      2.8,
+      -125.32
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C07_1",
+     "pos": [
+      -65.0,
+      2.8,
+      -127.3
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C07_2",
+     "pos": [
+      -65.0,
+      2.6,
+      -128.92
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -65.0,
+     1.65,
+     -125.32
+    ],
+    "target": [
+     -65.0,
+     1.2,
+     -128.68
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C08",
+   "kind": "corridor",
+   "name": "Assembly Service Corridor",
+   "chapter": 2,
+   "scene_name": "Corridor_C08_Assembly_Service_Corridor",
+   "scene_path": "res://Scenes/Corridors/Corridor_C08_Assembly_Service_Corridor.tscn",
+   "glb": "res://Assets/Corridors/C08_Assembly_Service_Corridor.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -113,
+    0.0,
+    -152
+   ],
+   "bounds_max": [
+    -105,
+    5.0,
+    -148
+   ],
+   "height_m": 5.0,
+   "ambient": [
+    0.115,
+    0.105,
+    0.095
+   ],
+   "fog_density": 0.01,
+   "lights": [
+    {
+     "name": "UPG_L_C08_0",
+     "pos": [
+      -111.24,
+      2.8,
+      -150.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C08_1",
+     "pos": [
+      -108.6,
+      2.8,
+      -150.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C08_2",
+     "pos": [
+      -106.44,
+      2.6,
+      -150.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -111.24,
+     1.65,
+     -150.0
+    ],
+    "target": [
+     -106.76,
+     1.2,
+     -150.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C09",
+   "kind": "corridor",
+   "name": "Packaging Ramp",
+   "chapter": 2,
+   "scene_name": "Corridor_C09_Packaging_Ramp",
+   "scene_path": "res://Scenes/Corridors/Corridor_C09_Packaging_Ramp.tscn",
+   "glb": "res://Assets/Corridors/C09_Packaging_Ramp.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -127,
+    0.0,
+    -108
+   ],
+   "bounds_max": [
+    -123,
+    5.0,
+    -100
+   ],
+   "height_m": 5.0,
+   "ambient": [
+    0.115,
+    0.105,
+    0.095
+   ],
+   "fog_density": 0.01,
+   "lights": [
+    {
+     "name": "UPG_L_C09_0",
+     "pos": [
+      -125.0,
+      2.8,
+      -101.76
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C09_1",
+     "pos": [
+      -125.0,
+      2.8,
+      -104.4
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C09_2",
+     "pos": [
+      -125.0,
+      2.6,
+      -106.56
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -125.0,
+     1.65,
+     -101.76
+    ],
+    "target": [
+     -125.0,
+     1.2,
+     -106.24
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C10",
+   "kind": "corridor",
+   "name": "Warehouse Transfer Hall",
+   "chapter": 2,
+   "scene_name": "Corridor_C10_Warehouse_Transfer_Hall",
+   "scene_path": "res://Scenes/Corridors/Corridor_C10_Warehouse_Transfer_Hall.tscn",
+   "glb": "res://Assets/Corridors/C10_Warehouse_Transfer_Hall.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -173,
+    0.0,
+    -78
+   ],
+   "bounds_max": [
+    -165,
+    5.0,
+    -74
+   ],
+   "height_m": 5.0,
+   "ambient": [
+    0.115,
+    0.105,
+    0.095
+   ],
+   "fog_density": 0.01,
+   "lights": [
+    {
+     "name": "UPG_L_C10_0",
+     "pos": [
+      -171.24,
+      2.8,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C10_1",
+     "pos": [
+      -168.6,
+      2.8,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C10_2",
+     "pos": [
+      -166.44,
+      2.6,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -171.24,
+     1.65,
+     -76.0
+    ],
+    "target": [
+     -166.76,
+     1.2,
+     -76.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C11",
+   "kind": "corridor",
+   "name": "Testing Wing Corridor",
+   "chapter": 2,
+   "scene_name": "Corridor_C11_Testing_Wing_Corridor",
+   "scene_path": "res://Scenes/Corridors/Corridor_C11_Testing_Wing_Corridor.tscn",
+   "glb": "res://Assets/Corridors/C11_Testing_Wing_Corridor.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -191,
+    0.0,
+    -102
+   ],
+   "bounds_max": [
+    -187,
+    4.5,
+    -94
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.115,
+    0.105,
+    0.095
+   ],
+   "fog_density": 0.01,
+   "lights": [
+    {
+     "name": "UPG_L_C11_0",
+     "pos": [
+      -189.0,
+      2.8,
+      -95.76
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C11_1",
+     "pos": [
+      -189.0,
+      2.8,
+      -98.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C11_2",
+     "pos": [
+      -189.0,
+      2.6,
+      -100.56
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -189.0,
+     1.65,
+     -95.76
+    ],
+    "target": [
+     -189.0,
+     1.2,
+     -100.24
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C12",
+   "kind": "corridor",
+   "name": "Descent Stairwell",
+   "chapter": 3,
+   "scene_name": "Corridor_C12_Descent_Stairwell",
+   "scene_path": "res://Scenes/Corridors/Corridor_C12_Descent_Stairwell.tscn",
+   "glb": "res://Assets/Corridors/C12_Descent_Stairwell.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -245,
+    -9.0,
+    -127
+   ],
+   "bounds_max": [
+    -221,
+    3.5,
+    -107
+   ],
+   "height_m": 12.5,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_C12_0",
+     "pos": [
+      -240.0,
+      -6.287,
+      -116.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 58.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C12_1",
+     "pos": [
+      -233.0,
+      -2.35,
+      -116.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 36.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C12_2",
+     "pos": [
+      -226.0,
+      1.587,
+      -116.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 58.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -239.72,
+     -7.35,
+     -117.0
+    ],
+    "target": [
+     -226.28,
+     -7.8,
+     -117.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C13",
+   "kind": "corridor",
+   "name": "Power Station Corridor",
+   "chapter": 3,
+   "scene_name": "Corridor_C13_Power_Station_Corridor",
+   "scene_path": "res://Scenes/Corridors/Corridor_C13_Power_Station_Corridor.tscn",
+   "glb": "res://Assets/Corridors/C13_Power_Station_Corridor.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -269,
+    -9.0,
+    -144
+   ],
+   "bounds_max": [
+    -265,
+    4.5,
+    -136
+   ],
+   "height_m": 13.5,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_C13_0",
+     "pos": [
+      -267.0,
+      -6.2,
+      -137.76
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C13_1",
+     "pos": [
+      -267.0,
+      -6.2,
+      -140.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C13_2",
+     "pos": [
+      -267.0,
+      -6.4,
+      -142.56
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -267.0,
+     -7.35,
+     -137.76
+    ],
+    "target": [
+     -267.0,
+     -7.8,
+     -142.24
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C14",
+   "kind": "corridor",
+   "name": "Pipe Junction",
+   "chapter": 3,
+   "scene_name": "Corridor_C14_Pipe_Junction",
+   "scene_path": "res://Scenes/Corridors/Corridor_C14_Pipe_Junction.tscn",
+   "glb": "res://Assets/Corridors/C14_Pipe_Junction.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -311,
+    -9.0,
+    -164
+   ],
+   "bounds_max": [
+    -303,
+    4.2,
+    -160
+   ],
+   "height_m": 13.2,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_C14_0",
+     "pos": [
+      -309.24,
+      -6.2,
+      -162.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C14_1",
+     "pos": [
+      -306.6,
+      -6.2,
+      -162.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C14_2",
+     "pos": [
+      -304.44,
+      -6.4,
+      -162.0
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -309.24,
+     -7.35,
+     -162.0
+    ],
+    "target": [
+     -304.76,
+     -7.8,
+     -162.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C15",
+   "kind": "corridor",
+   "name": "Treatment Access",
+   "chapter": 3,
+   "scene_name": "Corridor_C15_Treatment_Access",
+   "scene_path": "res://Scenes/Corridors/Corridor_C15_Treatment_Access.tscn",
+   "glb": "res://Assets/Corridors/C15_Treatment_Access.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -335,
+    -9.0,
+    -144
+   ],
+   "bounds_max": [
+    -331,
+    4.5,
+    -132
+   ],
+   "height_m": 13.5,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_C15_0",
+     "pos": [
+      -333.0,
+      -6.2,
+      -134.64
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C15_1",
+     "pos": [
+      -333.0,
+      -6.2,
+      -138.6
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C15_2",
+     "pos": [
+      -333.0,
+      -6.4,
+      -141.84
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -333.0,
+     -7.35,
+     -134.64
+    ],
+    "target": [
+     -333.0,
+     -7.8,
+     -141.36
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C16",
+   "kind": "corridor",
+   "name": "Flooded Passage",
+   "chapter": 3,
+   "scene_name": "Corridor_C16_Flooded_Passage",
+   "scene_path": "res://Scenes/Corridors/Corridor_C16_Flooded_Passage.tscn",
+   "glb": "res://Assets/Corridors/C16_Flooded_Passage.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -383,
+    -9.0,
+    -120
+   ],
+   "bounds_max": [
+    -375,
+    4.2,
+    -116
+   ],
+   "height_m": 13.2,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_C16_0",
+     "pos": [
+      -381.24,
+      -6.2,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C16_1",
+     "pos": [
+      -378.6,
+      -6.2,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C16_2",
+     "pos": [
+      -376.44,
+      -6.4,
+      -118.0
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -381.24,
+     -7.35,
+     -118.0
+    ],
+    "target": [
+     -376.76,
+     -7.8,
+     -118.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "ELEV",
+   "kind": "corridor",
+   "name": "Cargo Elevator Shaft",
+   "chapter": 3,
+   "scene_name": "Corridor_ELEV_Cargo_Elevator_Shaft",
+   "scene_path": "res://Scenes/Corridors/Corridor_ELEV_Cargo_Elevator_Shaft.tscn",
+   "glb": "res://Assets/Corridors/ELEV_Cargo_Elevator_Shaft.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -395,
+    -21.0,
+    -122
+   ],
+   "bounds_max": [
+    -389,
+    -5.8,
+    -114
+   ],
+   "height_m": 15.2,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_ELEV_0",
+     "pos": [
+      -392.0,
+      -19.0,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_ELEV_1",
+     "pos": [
+      -392.0,
+      -13.0,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 28.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_ELEV_2",
+     "pos": [
+      -392.0,
+      -8.0,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 28.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -392.0,
+     -19.35,
+     -115.76
+    ],
+    "target": [
+     -392.0,
+     -19.8,
+     -120.24
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "PELEV",
+   "kind": "corridor",
+   "name": "Elevator Bottom Passage",
+   "chapter": 3,
+   "scene_name": "Corridor_PELEV_Elevator_Bottom_Passage",
+   "scene_path": "res://Scenes/Corridors/Corridor_PELEV_Elevator_Bottom_Passage.tscn",
+   "glb": "res://Assets/Corridors/PELEV_Elevator_Bottom_Passage.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -399,
+    -21.0,
+    -122
+   ],
+   "bounds_max": [
+    -395,
+    -17.8,
+    -114
+   ],
+   "height_m": 3.2,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_PELEV_0",
+     "pos": [
+      -397.0,
+      -18.2,
+      -115.76
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_PELEV_1",
+     "pos": [
+      -397.0,
+      -18.2,
+      -118.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_PELEV_2",
+     "pos": [
+      -397.0,
+      -18.4,
+      -120.56
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -397.0,
+     -19.35,
+     -115.76
+    ],
+    "target": [
+     -397.0,
+     -19.8,
+     -120.24
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C18",
+   "kind": "corridor",
+   "name": "Storage Exit Passage",
+   "chapter": 3,
+   "scene_name": "Corridor_C18_Storage_Exit_Passage",
+   "scene_path": "res://Scenes/Corridors/Corridor_C18_Storage_Exit_Passage.tscn",
+   "glb": "res://Assets/Corridors/C18_Storage_Exit_Passage.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -457,
+    -21.0,
+    -122
+   ],
+   "bounds_max": [
+    -447,
+    -16.5,
+    -118
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_C18_0",
+     "pos": [
+      -454.8,
+      -18.2,
+      -120.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C18_1",
+     "pos": [
+      -451.5,
+      -18.2,
+      -120.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C18_2",
+     "pos": [
+      -448.8,
+      -18.4,
+      -120.0
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -454.8,
+     -19.35,
+     -120.0
+    ],
+    "target": [
+     -449.2,
+     -19.8,
+     -120.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C19",
+   "kind": "corridor",
+   "name": "Research Hallway",
+   "chapter": 4,
+   "scene_name": "Corridor_C19_Research_Hallway",
+   "scene_path": "res://Scenes/Corridors/Corridor_C19_Research_Hallway.tscn",
+   "glb": "res://Assets/Corridors/C19_Research_Hallway.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -492,
+    -21.0,
+    -146
+   ],
+   "bounds_max": [
+    -488,
+    -16.5,
+    -140
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C19_0",
+     "pos": [
+      -490.0,
+      -18.2,
+      -141.32
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C19_1",
+     "pos": [
+      -490.0,
+      -18.2,
+      -143.3
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C19_2",
+     "pos": [
+      -490.0,
+      -18.4,
+      -144.92
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -490.0,
+     -19.35,
+     -141.32
+    ],
+    "target": [
+     -490.0,
+     -19.8,
+     -144.68
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C20",
+   "kind": "corridor",
+   "name": "Chamber Access",
+   "chapter": 4,
+   "scene_name": "Corridor_C20_Chamber_Access",
+   "scene_path": "res://Scenes/Corridors/Corridor_C20_Chamber_Access.tscn",
+   "glb": "res://Assets/Corridors/C20_Chamber_Access.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -520,
+    -21.0,
+    -167
+   ],
+   "bounds_max": [
+    -512,
+    -16.5,
+    -163
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C20_0",
+     "pos": [
+      -518.24,
+      -18.2,
+      -165.0
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C20_1",
+     "pos": [
+      -515.6,
+      -18.2,
+      -165.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C20_2",
+     "pos": [
+      -513.44,
+      -18.4,
+      -165.0
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -518.24,
+     -19.35,
+     -165.0
+    ],
+    "target": [
+     -513.76,
+     -19.8,
+     -165.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C21",
+   "kind": "corridor",
+   "name": "Medical Corridor",
+   "chapter": 4,
+   "scene_name": "Corridor_C21_Medical_Corridor",
+   "scene_path": "res://Scenes/Corridors/Corridor_C21_Medical_Corridor.tscn",
+   "glb": "res://Assets/Corridors/C21_Medical_Corridor.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -540,
+    -21.0,
+    -152
+   ],
+   "bounds_max": [
+    -536,
+    -16.5,
+    -142
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C21_0",
+     "pos": [
+      -538.0,
+      -18.2,
+      -144.2
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C21_1",
+     "pos": [
+      -538.0,
+      -18.2,
+      -147.5
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C21_2",
+     "pos": [
+      -538.0,
+      -18.4,
+      -150.2
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -538.0,
+     -19.35,
+     -144.2
+    ],
+    "target": [
+     -538.0,
+     -19.8,
+     -149.8
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C22",
+   "kind": "corridor",
+   "name": "Archive Corridor",
+   "chapter": 4,
+   "scene_name": "Corridor_C22_Archive_Corridor",
+   "scene_path": "res://Scenes/Corridors/Corridor_C22_Archive_Corridor.tscn",
+   "glb": "res://Assets/Corridors/C22_Archive_Corridor.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -578,
+    -21.0,
+    -128
+   ],
+   "bounds_max": [
+    -570,
+    -16.5,
+    -124
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C22_0",
+     "pos": [
+      -576.24,
+      -18.2,
+      -126.0
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C22_1",
+     "pos": [
+      -573.6,
+      -18.2,
+      -126.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C22_2",
+     "pos": [
+      -571.44,
+      -18.4,
+      -126.0
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -576.24,
+     -19.35,
+     -126.0
+    ],
+    "target": [
+     -571.76,
+     -19.8,
+     -126.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "C23",
+   "kind": "corridor",
+   "name": "Core Antechamber",
+   "chapter": 4,
+   "scene_name": "Corridor_C23_Core_Antechamber",
+   "scene_path": "res://Scenes/Corridors/Corridor_C23_Core_Antechamber.tscn",
+   "glb": "res://Assets/Corridors/C23_Core_Antechamber.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -597,
+    -21.0,
+    -152
+   ],
+   "bounds_max": [
+    -593,
+    -16.5,
+    -140
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_C23_0",
+     "pos": [
+      -595.0,
+      -18.2,
+      -142.64
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power": 60.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_C23_1",
+     "pos": [
+      -595.0,
+      -18.2,
+      -146.6
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 44.0,
+     "shadow": false
+    },
+    {
+     "name": "UPG_L_C23_2",
+     "pos": [
+      -595.0,
+      -18.4,
+      -149.84
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power": 52.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -595.0,
+     -19.35,
+     -142.64
+    ],
+    "target": [
+     -595.0,
+     -19.8,
+     -149.36
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "S01",
+   "kind": "secret",
+   "name": "Office Storage Room",
+   "chapter": 1,
+   "scene_name": "Secret_S01_Office_Storage_Room",
+   "scene_path": "res://Scenes/SecretRooms/Secret_S01_Office_Storage_Room.tscn",
+   "glb": "res://Assets/SecretRooms/S01_Office_Storage_Room.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -37,
+    0.0,
+    -128
+   ],
+   "bounds_max": [
+    -29,
+    3.5,
+    -120
+   ],
+   "height_m": 3.5,
+   "ambient": [
+    0.105,
+    0.1,
+    0.1
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_S01_Key",
+     "pos": [
+      -33.0,
+      2.65,
+      -122.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power": 110.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_S01_Accent",
+     "pos": [
+      -33.0,
+      2.1,
+      -124.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power": 60.5,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -35.24,
+     1.65,
+     -124.0
+    ],
+    "target": [
+     -30.76,
+     1.2,
+     -124.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "S02",
+   "kind": "secret",
+   "name": "Warehouse Vault",
+   "chapter": 2,
+   "scene_name": "Secret_S02_Warehouse_Vault",
+   "scene_path": "res://Scenes/SecretRooms/Secret_S02_Warehouse_Vault.tscn",
+   "glb": "res://Assets/SecretRooms/S02_Warehouse_Vault.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -137,
+    0.0,
+    -52
+   ],
+   "bounds_max": [
+    -121,
+    4.5,
+    -38
+   ],
+   "height_m": 4.5,
+   "ambient": [
+    0.115,
+    0.105,
+    0.095
+   ],
+   "fog_density": 0.01,
+   "lights": [
+    {
+     "name": "UPG_L_S02_Key",
+     "pos": [
+      -129.0,
+      2.65,
+      -43.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power": 268.8,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_S02_Accent",
+     "pos": [
+      -129.0,
+      2.1,
+      -43.2
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power": 147.84,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -133.48,
+     1.65,
+     -45.0
+    ],
+    "target": [
+     -124.52,
+     1.2,
+     -45.0
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "S03",
+   "kind": "secret",
+   "name": "Tunnel Shrine",
+   "chapter": 3,
+   "scene_name": "Secret_S03_Tunnel_Shrine",
+   "scene_path": "res://Scenes/SecretRooms/Secret_S03_Tunnel_Shrine.tscn",
+   "glb": "res://Assets/SecretRooms/S03_Tunnel_Shrine.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -359,
+    -9.0,
+    -104
+   ],
+   "bounds_max": [
+    -345,
+    -5.0,
+    -86
+   ],
+   "height_m": 4.0,
+   "ambient": [
+    0.085,
+    0.1,
+    0.12
+   ],
+   "fog_density": 0.016,
+   "lights": [
+    {
+     "name": "UPG_L_S03_Key",
+     "pos": [
+      -352.0,
+      -6.35,
+      -93.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power": 302.4,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_S03_Accent",
+     "pos": [
+      -352.0,
+      -6.9,
+      -95.8
+     ],
+     "color": [
+      0.22,
+      0.95,
+      0.45
+     ],
+     "power": 166.32,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -352.0,
+     -7.35,
+     -89.96
+    ],
+    "target": [
+     -352.0,
+     -7.8,
+     -100.04
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "S04",
+   "kind": "secret",
+   "name": "Research File Room",
+   "chapter": 4,
+   "scene_name": "Secret_S04_Research_File_Room",
+   "scene_path": "res://Scenes/SecretRooms/Secret_S04_Research_File_Room.tscn",
+   "glb": "res://Assets/SecretRooms/S04_Research_File_Room.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -507,
+    -21.0,
+    -106
+   ],
+   "bounds_max": [
+    -495,
+    -17.5,
+    -88
+   ],
+   "height_m": 3.5,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_S04_Key",
+     "pos": [
+      -501.0,
+      -18.35,
+      -95.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power": 259.2,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_S04_Accent",
+     "pos": [
+      -501.0,
+      -18.9,
+      -97.5
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 142.56,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -501.0,
+     -19.35,
+     -91.96
+    ],
+    "target": [
+     -501.0,
+     -19.8,
+     -102.04
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "S05",
+   "kind": "secret",
+   "name": "Archive Vault",
+   "chapter": 4,
+   "scene_name": "Secret_S05_Archive_Vault",
+   "scene_path": "res://Scenes/SecretRooms/Secret_S05_Archive_Vault.tscn",
+   "glb": "res://Assets/SecretRooms/S05_Archive_Vault.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -570,
+    -21.0,
+    -110
+   ],
+   "bounds_max": [
+    -554,
+    -17.0,
+    -84
+   ],
+   "height_m": 4.0,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_S05_Key",
+     "pos": [
+      -562.0,
+      -18.35,
+      -95.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power": 320.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_S05_Accent",
+     "pos": [
+      -562.0,
+      -18.9,
+      -101.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power": 176.0,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -562.0,
+     -19.35,
+     -89.72
+    ],
+    "target": [
+     -562.0,
+     -19.8,
+     -104.28
+    ],
+    "fov": 66.0
+   }
+  },
+  {
+   "id": "S06",
+   "kind": "secret",
+   "name": "Core Alcove",
+   "chapter": 4,
+   "scene_name": "Secret_S06_Core_Alcove",
+   "scene_path": "res://Scenes/SecretRooms/Secret_S06_Core_Alcove.tscn",
+   "glb": "res://Assets/SecretRooms/S06_Core_Alcove.glb",
+   "collision_glb": "",
+   "bounds_min": [
+    -578,
+    -21.0,
+    -152
+   ],
+   "bounds_max": [
+    -566,
+    -17.0,
+    -142
+   ],
+   "height_m": 4.0,
+   "ambient": [
+    0.08,
+    0.095,
+    0.12
+   ],
+   "fog_density": 0.014,
+   "lights": [
+    {
+     "name": "UPG_L_S06_Key",
+     "pos": [
+      -572.0,
+      -18.35,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power": 144.0,
+     "shadow": true
+    },
+    {
+     "name": "UPG_L_S06_Accent",
+     "pos": [
+      -572.0,
+      -18.9,
+      -148.8
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power": 79.2,
+     "shadow": false
+    }
+   ],
+   "camera": {
+    "pos": [
+     -575.36,
+     -19.35,
+     -147.0
+    ],
+    "target": [
+     -568.64,
+     -19.8,
+     -147.0
+    ],
+    "fov": 66.0
+   }
+  }
+ ]
+}

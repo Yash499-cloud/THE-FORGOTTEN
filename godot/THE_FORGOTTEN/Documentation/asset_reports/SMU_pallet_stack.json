@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_pallet_stack.fbx",
+ "output": "/content/tf_out/glb/SMU_pallet_stack.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 192,
+ "vertices": 128,
+ "materials": [
+  "U_wood",
+  "U_cardboard",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -0.6,
+  19.5,
+  0.01
+ ],
+ "bounds_max": [
+  0.6,
+  20.5,
+  0.9775
+ ],
+ "nodes": [
+  {
+   "name": "SMU_pallet_stack",
+   "tris": 192,
+   "materials": [
+    "U_wood",
+    "U_cardboard",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  1.2,
+  1.0,
+  0.9675
+ ],
+ "glb_bytes": 15892
+}

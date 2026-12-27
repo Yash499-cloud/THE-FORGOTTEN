@@ -1,0 +1,26 @@
+{
+ "id": "A16",
+ "name": "Flooded Tunnels",
+ "chapter": 3,
+ "style": "flooded",
+ "tris": 4048,
+ "collision_tris": 696,
+ "collision_boxes": 58,
+ "objects": 94,
+ "pillars": 20,
+ "props": 26,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal",
+  "water",
+  "wet"
+ ],
+ "material_count": 4,
+ "fbx_bytes": 291724,
+ "collision_fbx_bytes": 16732,
+ "blend_bytes": 1271076,
+ "render_ms": 44801,
+ "render_exists": true,
+ "build_s": 45.0
+}

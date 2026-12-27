@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_lab_glassware_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_lab_glassware_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 42,
+ "vertices": 36,
+ "materials": [
+  "U_steel",
+  "U_glass",
+  "U_toy_green",
+  "U_toy_blue",
+  "U_toy_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  15.5,
+  14.725,
+  0.0167
+ ],
+ "bounds_max": [
+  16.5,
+  15.275,
+  0.36
+ ],
+ "nodes": [
+  {
+   "name": "SMU_lab_glassware_LOD2",
+   "tris": 42,
+   "materials": [
+    "U_steel",
+    "U_glass",
+    "U_toy_green",
+    "U_toy_blue",
+    "U_toy_red"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  1.0,
+  0.55,
+  0.3433
+ ],
+ "glb_bytes": 8872
+}

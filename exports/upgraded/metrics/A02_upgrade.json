@@ -1,0 +1,84 @@
+{
+ "id": "A02",
+ "name": "Abandoned Parking Lot",
+ "chapter": 1,
+ "style": "parking",
+ "theme": "Abandoned Parking Lot - rusted staff cars and evacuation boards",
+ "story": "Staff cars were left with doors open. An evacuation billboard points to a checkpoint that no longer answers.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "rust_orange",
+  "floor": "concrete_dirty"
+ },
+ "upgrade_objects": 18,
+ "upgrade_tris": 1114,
+ "base_tris": 12472,
+ "total_tris": 13586,
+ "base_objects": 91,
+ "colliders_added": 7,
+ "collision_tris_added": 84,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_dark",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water",
+  "U_wood"
+ ],
+ "material_count": 20,
+ "signs": 0,
+ "placed_count": 12,
+ "skipped": 0,
+ "billboards": [
+  {
+   "x": -14.0,
+   "y": 40.0,
+   "cell": 8,
+   "w": 3.6,
+   "h": 2.2
+  }
+ ],
+ "bands": 0,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 5,
+  "accent_light": "UPG_A02_Accent",
+  "flicker": true,
+  "mood": "Abandoned Parking Lot - rusted staff cars and evacuation boards",
+  "point_lights_after": 6
+ },
+ "camera": {
+  "loc": [
+   0.0,
+   8.8,
+   3.2
+  ],
+  "target": [
+   0.0,
+   28.0,
+   2.2
+  ],
+  "lens": 19.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A02_Parking_upgraded.fbx",
+ "blend": "blend/areas/A02_Parking.blend",
+ "preview": "previews/areas/A02_Parking_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A02_upgrade.fbx",
+ "build_s": 0.1
+}

@@ -1,0 +1,86 @@
+{
+ "id": "A03",
+ "name": "Security Checkpoint",
+ "chapter": 1,
+ "style": "checkpoint",
+ "theme": "Security Checkpoint - colour-coded NOVA access gate",
+ "story": "The guard station is intact enough to show the emergency: a colour-coded access panel, keycard reader and a sequence board still powered.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "cold_white",
+  "floor": "dirty_teal"
+ },
+ "upgrade_objects": 38,
+ "upgrade_tris": 1296,
+ "base_tris": 1080,
+ "total_tris": 2376,
+ "base_objects": 38,
+ "colliders_added": 5,
+ "collision_tris_added": 60,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_blue",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow"
+ ],
+ "material_count": 24,
+ "signs": 3,
+ "placed_count": 11,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 19,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 4,
+  "accent_light": "UPG_A03_Accent",
+  "flicker": false,
+  "mood": "Security Checkpoint - colour-coded NOVA access gate",
+  "point_lights_after": 5
+ },
+ "camera": {
+  "loc": [
+   34.3,
+   37.5,
+   2.25
+  ],
+  "target": [
+   37.96,
+   44.85,
+   0.99
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {
+  "PZ01": [
+   36.25,
+   46.25,
+   0.4
+  ]
+ },
+ "flicker": false,
+ "fbx": "fbx/areas/A03_Checkpoint_upgraded.fbx",
+ "blend": "blend/areas/A03_Checkpoint.blend",
+ "preview": "previews/areas/A03_Checkpoint_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A03_upgrade.fbx",
+ "build_s": 0.2
+}

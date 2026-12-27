@@ -1,0 +1,24 @@
+{
+ "id": "A09",
+ "name": "Packaging Hall",
+ "chapter": 2,
+ "style": "packaging",
+ "tris": 4748,
+ "collision_tris": 852,
+ "collision_boxes": 71,
+ "objects": 107,
+ "pillars": 19,
+ "props": 42,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 307868,
+ "collision_fbx_bytes": 17996,
+ "blend_bytes": 1296400,
+ "render_ms": 35473,
+ "render_exists": true,
+ "build_s": 35.6
+}

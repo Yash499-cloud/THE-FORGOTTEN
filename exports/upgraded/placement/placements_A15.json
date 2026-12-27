@@ -1,0 +1,236 @@
+{
+ "id": "A15",
+ "theme": "Water Treatment Facility - tanks, catwalks and a leaking control room",
+ "placed": [
+  {
+   "kind": "pressure_gauge",
+   "x": -329.0,
+   "y": 167.5,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "valve_manifold",
+   "x": -328.75,
+   "y": 164.25,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "machine_console",
+   "x": -353.6,
+   "y": 152.8,
+   "z": -9,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "pipe_cluster",
+   "x": -354.2,
+   "y": 157.2,
+   "z": -8.82,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "pipe_cluster",
+   "x": -322.44,
+   "y": 187.2,
+   "z": -8.82,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -311.19,
+   "y": 166.88,
+   "z": -6.8,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -335.2,
+   "y": 144.19,
+   "z": -4.8,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -333.0,
+   "y": 160.0,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 2.6,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -324.0,
+   "y": 161.0,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 2.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -340.0,
+   "y": 172.0,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 1.8,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -333.0,
+   "y": 168.0,
+   "z": 0.92,
+   "rot": 0,
+   "scale": 1.3,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": -354.81,
+   "y": 149.28,
+   "z": -7.9,
+   "rot": 270,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "warning_board",
+   "x": -342.0,
+   "y": 160.0,
+   "z": -9.0,
+   "rot": 20,
+   "scale": 1.1,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "pallet_stack",
+   "x": -343.0,
+   "y": 174.0,
+   "z": -9.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -331.0,
+   "y": 162.0,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "archive_box",
+   "x": -337.0,
+   "y": 171.0,
+   "z": -9.0,
+   "rot": 25,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 11,
+   "edge": "N",
+   "t": 0.3,
+   "z": -4.0,
+   "size": [
+    1.7,
+    1.7
+   ]
+  },
+  {
+   "cell": 2,
+   "edge": "N",
+   "t": 0.72,
+   "z": -4.0,
+   "size": [
+    1.4,
+    1.4
+   ]
+  },
+  {
+   "cell": 3,
+   "edge": "E",
+   "t": 0.5,
+   "z": -4.6,
+   "size": [
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "cell": 7,
+   "edge": "W",
+   "t": 0.65,
+   "z": -4.8,
+   "size": [
+    1.3,
+    1.0
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A15_Upper_N_0",
+  "UPG_A15_Band_N_0",
+  "UPG_A15_Stripe_N_0",
+  "UPG_A15_Upper_E_0",
+  "UPG_A15_Band_E_0",
+  "UPG_A15_Stripe_E_0",
+  "UPG_A15_Upper_E_1",
+  "UPG_A15_Band_E_1",
+  "UPG_A15_Stripe_E_1",
+  "UPG_A15_Upper_S_0",
+  "UPG_A15_Band_S_0",
+  "UPG_A15_Stripe_S_0",
+  "UPG_A15_Upper_S_1",
+  "UPG_A15_Band_S_1",
+  "UPG_A15_Stripe_S_1",
+  "UPG_A15_Upper_W_0",
+  "UPG_A15_Band_W_0",
+  "UPG_A15_Stripe_W_0",
+  "UPG_A15_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A15_Stain_0",
+  "UPG_A15_Stain_1",
+  "UPG_A15_Stain_2",
+  "UPG_A15_Stain_3"
+ ]
+}

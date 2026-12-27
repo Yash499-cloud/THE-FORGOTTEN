@@ -1,0 +1,82 @@
+{
+ "id": "A06",
+ "name": "Office Wing",
+ "chapter": 1,
+ "style": "office",
+ "theme": "Office Wing - abandoned cubicles and staff lives",
+ "story": "Cubicles hold cold coffee, unfinished forms and family photos. A shift roster and employee board show who never left.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "cream",
+  "floor": "company_blue"
+ },
+ "upgrade_objects": 58,
+ "upgrade_tris": 2626,
+ "base_tris": 2832,
+ "total_tris": 5458,
+ "base_objects": 75,
+ "colliders_added": 11,
+ "collision_tris_added": 132,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_blue",
+  "U_em_cold",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_wood"
+ ],
+ "material_count": 25,
+ "signs": 5,
+ "placed_count": 20,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 22,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A06_0",
+  "flicker": true,
+  "mood": "Office Wing - abandoned cubicles and staff lives",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -35.5,
+   95.3,
+   2.25
+  ],
+  "target": [
+   -19.0,
+   107.0,
+   1.26
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A06_Office_upgraded.fbx",
+ "blend": "blend/areas/A06_Office.blend",
+ "preview": "previews/areas/A06_Office_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A06_upgrade.fbx",
+ "build_s": 0.2
+}

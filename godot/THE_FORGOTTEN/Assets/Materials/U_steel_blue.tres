@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_metal_D.png" id="1_tc65w"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_metal_N.png" id="2_oai34"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_metal_R.png" id="3_et6mi"]
+
+[resource]
+resource_name = "U_steel_blue"
+albedo_color = Color(0.5, 0.68, 0.86, 1)
+albedo_texture = ExtResource("1_tc65w")
+metallic = 0.25
+roughness = 0.52
+roughness_texture = ExtResource("3_et6mi")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_scale = 1.15
+normal_texture = ExtResource("2_oai34")
+texture_filter = 5

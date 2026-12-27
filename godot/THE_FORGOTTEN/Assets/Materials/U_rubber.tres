@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_rubber_D.png" id="1_5pr5v"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_rubber_N.png" id="2_slgf0"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_rubber_R.png" id="3_r0iqn"]
+
+[resource]
+resource_name = "U_rubber"
+albedo_color = Color(1.5, 1.5, 1.5, 1)
+albedo_texture = ExtResource("1_5pr5v")
+roughness = 0.7
+roughness_texture = ExtResource("3_r0iqn")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_scale = 1.15
+normal_texture = ExtResource("2_slgf0")
+texture_filter = 5

@@ -1,0 +1,54 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_experiment_container.fbx",
+ "output": "/content/tf_out/glb/SMU_experiment_container.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 304,
+ "vertices": 172,
+ "materials": [
+  "U_steel_dark",
+  "U_glass_dirty",
+  "U_em_green",
+  "U_rust",
+  "U_rust_orange",
+  "U_steel",
+  "U_paper",
+  "U_em_amber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  23.34,
+  4.34,
+  -0.0
+ ],
+ "bounds_max": [
+  24.66,
+  5.66,
+  2.51
+ ],
+ "nodes": [
+  {
+   "name": "SMU_experiment_container",
+   "tris": 304,
+   "materials": [
+    "U_steel_dark",
+    "U_glass_dirty",
+    "U_em_green",
+    "U_rust",
+    "U_rust_orange",
+    "U_steel",
+    "U_paper",
+    "U_em_amber"
+   ]
+  }
+ ],
+ "material_count": 8,
+ "size": [
+  1.32,
+  1.32,
+  2.51
+ ],
+ "glb_bytes": 26444
+}

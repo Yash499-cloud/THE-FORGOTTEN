@@ -1,0 +1,62 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A13_Power_Station.tscn" id="1_rbh2q"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A14_Pipe_Network.tscn" id="2_k7wsy"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A15_Water_Treatment_Facility.tscn" id="3_t5lg3"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A16_Flooded_Tunnels.tscn" id="4_im412"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A17_Cargo_Elevator.tscn" id="5_w7qhs"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A18_Underground_Storage.tscn" id="6_ymosm"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C12_Descent_Stairwell.tscn" id="7_f38fp"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C13_Power_Station_Corridor.tscn" id="8_ts42m"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C14_Pipe_Junction.tscn" id="9_2110x"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C15_Treatment_Access.tscn" id="10_vyat4"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C16_Flooded_Passage.tscn" id="11_a8enq"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_ELEV_Cargo_Elevator_Shaft.tscn" id="12_vr1bx"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_PELEV_Elevator_Bottom_Passage.tscn" id="13_it4dj"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C18_Storage_Exit_Passage.tscn" id="14_ugrff"]
+[ext_resource type="PackedScene" path="res://Scenes/SecretRooms/Secret_S03_Tunnel_Shrine.tscn" id="15_k7rtc"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_hjcih"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 16.0
+dof_blur_far_transition = 8.0
+dof_blur_amount = 0.028
+
+[node name="Chapter03_TheDescent" type="Node3D"]
+
+[node name="Area_A13_Power_Station" type="Node3D" parent="." instance=ExtResource("1_rbh2q")]
+
+[node name="Area_A14_Pipe_Network" type="Node3D" parent="." instance=ExtResource("2_k7wsy")]
+
+[node name="Area_A15_Water_Treatment_Facility" type="Node3D" parent="." instance=ExtResource("3_t5lg3")]
+
+[node name="Area_A16_Flooded_Tunnels" type="Node3D" parent="." instance=ExtResource("4_im412")]
+
+[node name="Area_A17_Cargo_Elevator" type="Node3D" parent="." instance=ExtResource("5_w7qhs")]
+
+[node name="Area_A18_Underground_Storage" type="Node3D" parent="." instance=ExtResource("6_ymosm")]
+
+[node name="Corridor_C12_Descent_Stairwell" type="Node3D" parent="." instance=ExtResource("7_f38fp")]
+
+[node name="Corridor_C13_Power_Station_Corridor" type="Node3D" parent="." instance=ExtResource("8_ts42m")]
+
+[node name="Corridor_C14_Pipe_Junction" type="Node3D" parent="." instance=ExtResource("9_2110x")]
+
+[node name="Corridor_C15_Treatment_Access" type="Node3D" parent="." instance=ExtResource("10_vyat4")]
+
+[node name="Corridor_C16_Flooded_Passage" type="Node3D" parent="." instance=ExtResource("11_a8enq")]
+
+[node name="Corridor_ELEV_Cargo_Elevator_Shaft" type="Node3D" parent="." instance=ExtResource("12_vr1bx")]
+
+[node name="Corridor_PELEV_Elevator_Bottom_Passage" type="Node3D" parent="." instance=ExtResource("13_it4dj")]
+
+[node name="Corridor_C18_Storage_Exit_Passage" type="Node3D" parent="." instance=ExtResource("14_ugrff")]
+
+[node name="Secret_S03_Tunnel_Shrine" type="Node3D" parent="." instance=ExtResource("15_k7rtc")]
+
+[node name="ChapterCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.625354, -0.048564, 0.778829, 0, 0.998062, 0.0622343, -0.780341, -0.0389185, 0.624142, -246.3, -6, -99.5)
+attributes = SubResource("CameraAttributesPractical_hjcih")
+current = true
+fov = 64.65
+far = 120.0

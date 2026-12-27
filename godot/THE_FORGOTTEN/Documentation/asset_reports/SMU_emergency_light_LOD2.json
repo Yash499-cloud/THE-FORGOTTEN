@@ -1,0 +1,42 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_emergency_light_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_emergency_light_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 16,
+ "vertices": 31,
+ "materials": [
+  "U_steel_dark",
+  "U_em_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  15.7,
+  5.0,
+  -0.11
+ ],
+ "bounds_max": [
+  16.3,
+  5.17,
+  0.11
+ ],
+ "nodes": [
+  {
+   "name": "SMU_emergency_light_LOD2",
+   "tris": 16,
+   "materials": [
+    "U_steel_dark",
+    "U_em_red"
+   ]
+  }
+ ],
+ "material_count": 2,
+ "size": [
+  0.6,
+  0.17,
+  0.22
+ ],
+ "glb_bytes": 3756
+}

@@ -1,0 +1,56 @@
+{
+ "chapters": [
+  {
+   "camera": true,
+   "expected": 13,
+   "name": "Chapter01_TheArrival",
+   "rooms": 14
+  },
+  {
+   "camera": true,
+   "expected": 12,
+   "name": "Chapter02_ThePlayground",
+   "rooms": 13
+  },
+  {
+   "camera": true,
+   "expected": 15,
+   "name": "Chapter03_TheDescent",
+   "rooms": 16
+  },
+  {
+   "camera": true,
+   "expected": 14,
+   "name": "Chapter04_TheForgottenTruth",
+   "rooms": 15
+  }
+ ],
+ "engine": "Godot 4.8.stable",
+ "errors": [],
+ "pass": true,
+ "project": "THE FORGOTTEN",
+ "summary": {
+  "areas": 24,
+  "chapters": 4,
+  "collision_shapes": 1551,
+  "corridors": 24,
+  "lights": 418,
+  "materials_on_disk": 53,
+  "mesh_instances": 4774,
+  "missing_collision_shapes": 0,
+  "missing_glb_or_collision": 0,
+  "missing_material_overrides": 0,
+  "portals": 53,
+  "puzzles": {
+   "hidden_documents": 6,
+   "puzzles": 8
+  },
+  "rooms_expected": 54,
+  "rooms_loaded": 54,
+  "secret_rooms": 6,
+  "shadowed_lights": 126,
+  "surfaces": 7245,
+  "triangles": 250442,
+  "unknown_material_names": []
+ }
+}

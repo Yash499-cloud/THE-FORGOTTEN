@@ -1,0 +1,80 @@
+{
+ "id": "A16",
+ "name": "Flooded Tunnels",
+ "chapter": 3,
+ "style": "flooded",
+ "theme": "Flooded Tunnels - shallow water and leaking service passage",
+ "story": "Black water covers the tunnel floor. Floating papers, a dropped tool and a pressure gauge show where the workers turned back.",
+ "palette": {
+  "band": "dirty_teal",
+  "stripe": "rust_orange",
+  "floor": "wet_floor"
+ },
+ "upgrade_objects": 47,
+ "upgrade_tris": 2516,
+ "base_tris": 4048,
+ "total_tris": 6564,
+ "base_objects": 94,
+ "colliders_added": 4,
+ "collision_tris_added": 48,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_teal",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water"
+ ],
+ "material_count": 23,
+ "signs": 3,
+ "placed_count": 16,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 22,
+ "stains": 4,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A16_7",
+  "flicker": true,
+  "mood": "Flooded Tunnels - shallow water and leaking service passage",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -373.5,
+   130.7,
+   -6.75
+  ],
+  "target": [
+   -340.0,
+   118.0,
+   -7.5
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A16_Flooded_upgraded.fbx",
+ "blend": "blend/areas/A16_Flooded.blend",
+ "preview": "previews/areas/A16_Flooded_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A16_upgrade.fbx",
+ "build_s": 0.2
+}

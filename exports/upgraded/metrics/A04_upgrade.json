@@ -1,0 +1,83 @@
+{
+ "id": "A04",
+ "name": "Loading Dock",
+ "chapter": 1,
+ "style": "dock",
+ "theme": "Loading Dock - stalled NOVA TOYS shipment",
+ "story": "Pallets were dropped mid-load. A doll and toys spill from a torn carton while dock lights still burn.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "rust_orange",
+  "floor": "concrete_dirty"
+ },
+ "upgrade_objects": 46,
+ "upgrade_tris": 2162,
+ "base_tris": 3752,
+ "total_tris": 5914,
+ "base_objects": 91,
+ "colliders_added": 7,
+ "collision_tris_added": 84,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water",
+  "U_wood"
+ ],
+ "material_count": 26,
+ "signs": 4,
+ "placed_count": 18,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 19,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A04_7",
+  "flicker": true,
+  "mood": "Loading Dock - stalled NOVA TOYS shipment",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   14.5,
+   61.3,
+   3.3
+  ],
+  "target": [
+   35.0,
+   74.0,
+   1.8
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A04_Dock_upgraded.fbx",
+ "blend": "blend/areas/A04_Dock.blend",
+ "preview": "previews/areas/A04_Dock_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A04_upgrade.fbx",
+ "build_s": 0.2
+}

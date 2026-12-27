@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_rack.fbx",
+ "output": "/content/tf_out/glb/SM_rack.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 240,
+ "vertices": 160,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  23.2,
+  14.5,
+  -0.0
+ ],
+ "bounds_max": [
+  26.8,
+  15.5,
+  3.53
+ ],
+ "nodes": [
+  {
+   "name": "SM_rack",
+   "tris": 240,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  3.6,
+  1.0,
+  3.53
+ ],
+ "glb_bytes": 17924
+}

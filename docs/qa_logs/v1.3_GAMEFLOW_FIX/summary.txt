@@ -1,0 +1,10 @@
+== validate
+validate rc=0
+[GODOT_VALIDATE] PASS {"areas":24,"chapters":4,"collision_shapes":1551,"corridors":24,"lights":418,"materials_on_disk":53,"mesh_instances":4774,"missing_collision_shapes":0,"missing_glb_or_collision":0,"missing_material_overrides":0,"portals":53,"puzzles":{"hidden_documents":6,"puzzles":8},"rooms_expected":54,"rooms_loaded":54,"secret_rooms":6,"shadowed_lights":126,"surfaces":7245,"triangles":2504
+== direct_a01 rc=0
+[QA_SUMMARY] mode=direct_a01 pass=35 fail=0
+== cinematic_only rc=0
+[QA_SUMMARY] mode=cinematic_only pass=43 fail=0
+== full_flow rc=0
+[QA_SUMMARY] mode=full_flow pass=78 fail=0
+DONE

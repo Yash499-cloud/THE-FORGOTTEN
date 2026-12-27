@@ -1,0 +1,25 @@
+{
+ "id": "A06",
+ "name": "Office Wing",
+ "chapter": 1,
+ "style": "office",
+ "tris": 2832,
+ "collision_tris": 600,
+ "collision_boxes": 50,
+ "objects": 75,
+ "pillars": 0,
+ "props": 38,
+ "lights": 8,
+ "materials": [
+  "carpet",
+  "concrete",
+  "metal"
+ ],
+ "material_count": 3,
+ "fbx_bytes": 242636,
+ "collision_fbx_bytes": 16300,
+ "blend_bytes": 1191576,
+ "render_ms": 32390,
+ "render_exists": true,
+ "build_s": 32.5
+}

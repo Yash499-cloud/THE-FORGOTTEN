@@ -1,0 +1,56 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_lab_console.fbx",
+ "output": "/content/tf_out/glb/SMU_lab_console.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 252,
+ "vertices": 152,
+ "materials": [
+  "U_steel_white",
+  "U_steel_dark",
+  "U_screen_blue",
+  "U_plastic_dark",
+  "U_steel",
+  "U_glass",
+  "U_toy_green",
+  "U_toy_blue",
+  "U_toy_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  11.05,
+  14.57,
+  -0.005
+ ],
+ "bounds_max": [
+  12.95,
+  15.4,
+  1.56
+ ],
+ "nodes": [
+  {
+   "name": "SMU_lab_console",
+   "tris": 252,
+   "materials": [
+    "U_steel_white",
+    "U_steel_dark",
+    "U_screen_blue",
+    "U_plastic_dark",
+    "U_steel",
+    "U_glass",
+    "U_toy_green",
+    "U_toy_blue",
+    "U_toy_red"
+   ]
+  }
+ ],
+ "material_count": 9,
+ "size": [
+  1.9,
+  0.83,
+  1.565
+ ],
+ "glb_bytes": 24404
+}

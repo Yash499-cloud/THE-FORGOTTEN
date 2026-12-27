@@ -1,0 +1,66 @@
+{
+ "project": "THE FORGOTTEN",
+ "stage": "Final Pre-Editor Readiness",
+ "date": "2026-12-23",
+ "source_machine": "local VM /workspace/chats/043f5aaac3b683b6f81dc555/the_forgotten",
+ "target_machine": "Colab T4 session tf_unity4, /content/tf_preeditor.tar and extracted /tmp/tfsync (removed after verification)",
+ "snapshot": {
+  "tar_file": "/content/tf_preeditor.tar",
+  "tar_bytes": 495411200,
+  "tar_sha256": "f7c0265bed121625a6d45f0b0a42f34d684b35c25c0df0eb017651482e31bab4",
+  "files": 1431,
+  "total_size": "473M",
+  "manifest_definition": "sha256sum of the sorted (find . -type f -print0 | sort -z | xargs -0 sha256sum) list, paths relative to the project root",
+  "manifest_sha256": "e17939e535db5ed41a16b8dcafa8252e079a881f006aaf48cba48d68edc2d40c",
+  "push_method": "12 x 40 MiB base64 chunks over colab ssh, byte count checked after every chunk (41943040 x 11 + 34037760)",
+  "remote_tar_sha256": "f7c0265bed121625a6d45f0b0a42f34d684b35c25c0df0eb017651482e31bab4",
+  "remote_files": 1431,
+  "remote_manifest_sha256": "e17939e535db5ed41a16b8dcafa8252e079a881f006aaf48cba48d68edc2d40c",
+  "pullback_tar_sha256": "f7c0265bed121625a6d45f0b0a42f34d684b35c25c0df0eb017651482e31bab4",
+  "pullback_diff_rq_against_local": "empty (exit 0)",
+  "remote_copy_after_verification": "tar moved to /content/tf_preeditor.tar, extracted copy and chunks removed; session tf_unity4 kept alive"
+ },
+ "delta_after_snapshot": {
+  "note": "doc 14 section 7 and this report were written after the snapshot; both were pushed to the T4 session separately and their sha256 checked there.",
+  "files": ["docs/14_UNITY_SYNC_REPORT.md", "exports/unity/unity_preeditor_sync_report.json"],
+  "final_local_file_count": 1432
+ },
+ "zip_archives": {
+  "count": 11,
+  "testzip": "all OK",
+  "aggregate_sha256": "0620dd5dd03c108e625edbd2d0373f4c6cfe6d4809898650f005a8f9a5845753",
+  "note": "Identical to the aggregate recorded in docs/14 section 6, so no ZIP (including both original backups) changed in this stage."
+ },
+ "original_backups": {
+  "backups/original_source_archive/ORIGINAL_SOURCE_MANIFEST.json": {"bytes": 101333, "sha256": "4d6b5eff414b0e215d373749b23720a190c523965fa971cd02d99f7ae1385292"},
+  "backups/original_source_archive/original_sources_exports_base.zip": {"bytes": 90039213, "sha256": "2a443b462a2541e0e95ef8838ab68c058c52858cad6a245894ba8889ef753160"},
+  "backups/original_source_archive/original_sources_tools_layout_textures_docs.zip": {"bytes": 10544822, "sha256": "7878dcafed40c5db65e2c7e520fff17a8b5a6481a009d35fe69cefbfd15e2f8c"}
+ },
+ "changed_in_stage": {
+  "added": [
+   "docs/16_ANDROID_DEVICE_TEST_PREP.md",
+   "docs/17_ENVIRONMENT_QUALITY_REVIEW.md",
+   "docs/18_PUZZLE_SECRET_READINESS.md",
+   "docs/19_PERFORMANCE_RISK_REVIEW.md",
+   "docs/20_UNITY_LICENSED_IMPORT_HANDOFF.md",
+   "exports/unity/unity_android_device_checklist.json",
+   "exports/unity/unity_environment_quality_review.json",
+   "exports/unity/unity_puzzle_room_manifest.json",
+   "exports/unity/unity_performance_risk_review.json",
+   "exports/unity/unity_preeditor_sync_report.json",
+   "tools/unity_preeditor_review.py",
+   "logs/unity/cs_compile_check.log",
+   "logs/unity/unity_license_probe_2026-12-23.log",
+   "unity/THE_FORGOTTEN/Assets/THE_FORGOTTEN/Puzzles/puzzle_room_manifest.json"
+  ],
+  "modified": [
+   "unity/THE_FORGOTTEN/Assets/THE_FORGOTTEN/Editor/TheForgottenSetup.cs",
+   "unity/THE_FORGOTTEN/README_UNITY_OPEN.md",
+   "docs/13_UNITY_EDITOR_TEST_REPORT.md",
+   "docs/14_UNITY_SYNC_REPORT.md",
+   "exports/unity/unity_prevalidation_report.json (regenerated, PASS)"
+  ],
+  "not_changed": ["all FBX", "textures", "materials map", "scene manifest", "world manifest", "asset manifest", "backups", "dist ZIPs", "previews"]
+ },
+ "session": {"name": "tf_unity4", "gpu": "Tesla T4", "state": "alive at end of sync"}
+}

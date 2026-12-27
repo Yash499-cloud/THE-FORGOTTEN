@@ -1,0 +1,328 @@
+{
+ "chapter": 4,
+ "rooms": [
+  {
+   "id": "C19",
+   "name": "Research Hallway",
+   "type": "corridor",
+   "theme": "Research Hallway - clean white, glass and cold blue",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "cold_white",
+   "placed": 3,
+   "skipped": 1,
+   "signs": 0,
+   "lights": 3,
+   "flicker": false,
+   "rect": [
+    -492,
+    140,
+    -488,
+    146
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5
+  },
+  {
+   "id": "C20",
+   "name": "Chamber Access",
+   "type": "corridor",
+   "theme": "Chamber Access - observation red and specimen warning",
+   "band": "hospital_green",
+   "stripe": "emergency_red",
+   "floor": "dark_grey",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -520,
+    163,
+    -512,
+    167
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5
+  },
+  {
+   "id": "C21",
+   "name": "Medical Corridor",
+   "type": "corridor",
+   "theme": "Medical Corridor - hospital green, IV stands and cold light",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "cold_white",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -540,
+    142,
+    -536,
+    152
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5
+  },
+  {
+   "id": "C22",
+   "name": "Archive Corridor",
+   "type": "corridor",
+   "theme": "Archive Corridor - blue glowing memory stacks",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -578,
+    124,
+    -570,
+    128
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5
+  },
+  {
+   "id": "C23",
+   "name": "Core Antechamber",
+   "type": "corridor",
+   "theme": "Core Antechamber - hazard stripes and final warning",
+   "band": "dark_grey",
+   "stripe": "emergency_red",
+   "floor": "cold_white",
+   "placed": 3,
+   "skipped": 1,
+   "signs": 0,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -597,
+    140,
+    -593,
+    152
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5
+  },
+  {
+   "id": "S04",
+   "name": "Research File Room",
+   "type": "secret",
+   "theme": "Experiment 07 file room",
+   "reason": "Lead researchers duplicated the Experiment 07 records away from the main archive.",
+   "story": "A sealed file room with a lab console, specimen container and a hidden experiment report.",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 11,
+   "skipped": 0,
+   "signs": 3,
+   "lights": 2,
+   "flicker": false,
+   "rect": [
+    -507,
+    88,
+    -495,
+    106
+   ],
+   "z_floor": -21,
+   "z_ceil": -17.5,
+   "focal": [
+    -501.0,
+    97.5,
+    -20.0
+   ],
+   "parent_area": "A19",
+   "portal": {
+    "id": "P51",
+    "kind": "hidden",
+    "from": "A19",
+    "to": "S04",
+    "axis": "y",
+    "plane_m": 106,
+    "center_m": -501,
+    "gap_m": [
+     -501,
+     106
+    ],
+    "z_m": -21,
+    "width_m": 1.6,
+    "height_m": 2.4,
+    "ue_cm": {
+     "gap": [
+      -50100,
+      10600,
+      -2100
+     ],
+     "size": [
+      160,
+      240
+     ]
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "name": "Archive Vault",
+   "type": "secret",
+   "theme": "Memory Archive vault",
+   "reason": "A protected backup of the NOVA TOYS memory archive survived here, away from the core purge.",
+   "story": "Blue glowing memory stacks, archive crates and a restricted backup terminal.",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 12,
+   "skipped": 0,
+   "signs": 3,
+   "lights": 2,
+   "flicker": true,
+   "rect": [
+    -570,
+    84,
+    -554,
+    110
+   ],
+   "z_floor": -21,
+   "z_ceil": -17.0,
+   "focal": [
+    -562.0,
+    101.0,
+    -19.5
+   ],
+   "parent_area": "A22",
+   "portal": {
+    "id": "P52",
+    "kind": "hidden",
+    "from": "A22",
+    "to": "S05",
+    "axis": "y",
+    "plane_m": 110,
+    "center_m": -562,
+    "gap_m": [
+     -562,
+     110
+    ],
+    "z_m": -21,
+    "width_m": 1.6,
+    "height_m": 2.4,
+    "ue_cm": {
+     "gap": [
+      -56200,
+      11000,
+      -2100
+     ],
+     "size": [
+      160,
+      240
+     ]
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "name": "Core Alcove",
+   "type": "secret",
+   "theme": "Core technician's last post",
+   "reason": "A core technician left a final status log and emergency switch override before sealing the alcove.",
+   "story": "A cramped control nook with a switchboard, dead console and a final handwritten log.",
+   "band": "dark_grey",
+   "stripe": "emergency_red",
+   "floor": "cold_white",
+   "placed": 9,
+   "skipped": 0,
+   "signs": 3,
+   "lights": 2,
+   "flicker": true,
+   "rect": [
+    -578,
+    142,
+    -566,
+    152
+   ],
+   "z_floor": -21,
+   "z_ceil": -17.0,
+   "focal": [
+    -572.0,
+    148.8,
+    -20.0
+   ],
+   "parent_area": "A24",
+   "portal": {
+    "id": "P53",
+    "kind": "hidden",
+    "from": "A24",
+    "to": "S06",
+    "axis": "y",
+    "plane_m": 152,
+    "center_m": -572,
+    "gap_m": [
+     -572,
+     152
+    ],
+    "z_m": -21,
+    "width_m": 1.6,
+    "height_m": 2.4,
+    "ue_cm": {
+     "gap": [
+      -57200,
+      15200,
+      -2100
+     ],
+     "size": [
+      160,
+      240
+     ]
+    }
+   }
+  }
+ ],
+ "upgrade_objects": 195,
+ "upgrade_tris": 7022,
+ "total_tris": 10130,
+ "colliders_added": 17,
+ "collision_tris_added": 204,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_blue",
+  "U_em_cold",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_glass",
+  "U_glass_dirty",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_teal",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water"
+ ],
+ "fbx": "fbx/connectors/CH4_Connectors_upgraded.fbx",
+ "blend": "blend/connectors/CH4_Connectors_upgraded.blend",
+ "collision_fbx": "fbx/collision/COL_CH4_upgrade.fbx",
+ "build_s": 0.4
+}

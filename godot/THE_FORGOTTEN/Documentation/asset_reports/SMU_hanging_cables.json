@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_hanging_cables.fbx",
+ "output": "/content/tf_out/glb/SMU_hanging_cables.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 192,
+ "vertices": 118,
+ "materials": [
+  "U_rust_orange",
+  "U_steel_dark",
+  "U_rubber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  23.5241,
+  9.875,
+  -1.29
+ ],
+ "bounds_max": [
+  24.339,
+  10.1679,
+  0.0
+ ],
+ "nodes": [
+  {
+   "name": "SMU_hanging_cables",
+   "tris": 192,
+   "materials": [
+    "U_rust_orange",
+    "U_steel_dark",
+    "U_rubber"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.8149,
+  0.2929,
+  1.29
+ ],
+ "glb_bytes": 15504
+}

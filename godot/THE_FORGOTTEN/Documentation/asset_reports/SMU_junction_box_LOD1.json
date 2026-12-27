@@ -1,0 +1,50 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_junction_box_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_junction_box_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 66,
+ "vertices": 54,
+ "materials": [
+  "U_steel_dark",
+  "U_steel_blue",
+  "U_em_red",
+  "U_em_green",
+  "U_rust",
+  "U_rubber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.69,
+  15.0,
+  -0.85
+ ],
+ "bounds_max": [
+  4.31,
+  15.3454,
+  0.85
+ ],
+ "nodes": [
+  {
+   "name": "SMU_junction_box_LOD1",
+   "tris": 66,
+   "materials": [
+    "U_steel_dark",
+    "U_steel_blue",
+    "U_em_red",
+    "U_em_green",
+    "U_rust",
+    "U_rubber"
+   ]
+  }
+ ],
+ "material_count": 6,
+ "size": [
+  0.62,
+  0.3454,
+  1.7
+ ],
+ "glb_bytes": 10840
+}

@@ -1,0 +1,1019 @@
+{
+ "project": "THE FORGOTTEN",
+ "scenes": [
+  {
+   "name": "Boot",
+   "type": "persistent",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Boot.unity",
+   "chapter": 0,
+   "role": "Global scene: lighting settings, post volume, streaming controller, audio listener placeholders"
+  },
+  {
+   "name": "Chapter01_TheArrival",
+   "type": "chapter",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter01_TheArrival.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH1_upgrade.fbx",
+   "areas": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+   ],
+   "corridors": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+   ],
+   "secrets": [
+    "S01"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH1 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Chapter02_ThePlayground",
+   "type": "chapter",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter02_ThePlayground.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH2_upgrade.fbx",
+   "areas": [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12"
+   ],
+   "corridors": [
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+   ],
+   "secrets": [
+    "S02"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH2 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Chapter03_TheDescent",
+   "type": "chapter",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter03_TheDescent.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH3_upgrade.fbx",
+   "areas": [
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "corridors": [
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "ELEV",
+    "PELEV",
+    "C18"
+   ],
+   "secrets": [
+    "S03"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH3 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Chapter04_TheForgottenTruth",
+   "type": "chapter",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter04_TheForgottenTruth.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH4_upgrade.fbx",
+   "areas": [
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24"
+   ],
+   "corridors": [
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23"
+   ],
+   "secrets": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH4 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Area_A01_Forgotten_Forest_Road",
+   "type": "area",
+   "id": "A01",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A01_Forgotten_Forest_Road.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A01_Forest_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A01_upgrade.fbx",
+   "lights_key": "A01",
+   "additive": true,
+   "connected": [
+    "C01"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A02_Abandoned_Parking_Lot",
+   "type": "area",
+   "id": "A02",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A02_Abandoned_Parking_Lot.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A02_Parking_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A02_upgrade.fbx",
+   "lights_key": "A02",
+   "additive": true,
+   "connected": [
+    "C01",
+    "C02"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A03_Security_Checkpoint",
+   "type": "area",
+   "id": "A03",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A03_Security_Checkpoint.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A03_Checkpoint_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A03_upgrade.fbx",
+   "lights_key": "A03",
+   "additive": true,
+   "connected": [
+    "C02",
+    "C03"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A04_Loading_Dock",
+   "type": "area",
+   "id": "A04",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A04_Loading_Dock.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A04_Dock_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A04_upgrade.fbx",
+   "lights_key": "A04",
+   "additive": true,
+   "connected": [
+    "C03",
+    "C04"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A05_Main_Reception",
+   "type": "area",
+   "id": "A05",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A05_Main_Reception.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A05_Reception_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A05_upgrade.fbx",
+   "lights_key": "A05",
+   "additive": true,
+   "connected": [
+    "C04",
+    "C05"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A06_Office_Wing",
+   "type": "area",
+   "id": "A06",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A06_Office_Wing.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A06_Office_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A06_upgrade.fbx",
+   "lights_key": "A06",
+   "additive": true,
+   "connected": [
+    "C05",
+    "C06",
+    "S01"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A07_Toy_Showroom",
+   "type": "area",
+   "id": "A07",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A07_Toy_Showroom.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A07_Showroom_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A07_upgrade.fbx",
+   "lights_key": "A07",
+   "additive": true,
+   "connected": [
+    "C06",
+    "C07"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A08_Assembly_Hall",
+   "type": "area",
+   "id": "A08",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A08_Assembly_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A08_Assembly_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A08_upgrade.fbx",
+   "lights_key": "A08",
+   "additive": true,
+   "connected": [
+    "C07",
+    "C08"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A09_Packaging_Hall",
+   "type": "area",
+   "id": "A09",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A09_Packaging_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A09_Packaging_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A09_upgrade.fbx",
+   "lights_key": "A09",
+   "additive": true,
+   "connected": [
+    "C08",
+    "C09"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A10_Main_Warehouse",
+   "type": "area",
+   "id": "A10",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A10_Main_Warehouse.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A10_Warehouse_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A10_upgrade.fbx",
+   "lights_key": "A10",
+   "additive": true,
+   "connected": [
+    "C09",
+    "C10",
+    "S02"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A11_Toy_Testing_Arena",
+   "type": "area",
+   "id": "A11",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A11_Toy_Testing_Arena.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A11_Arena_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A11_upgrade.fbx",
+   "lights_key": "A11",
+   "additive": true,
+   "connected": [
+    "C10",
+    "C11"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A12_Maintenance_Workshop",
+   "type": "area",
+   "id": "A12",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A12_Maintenance_Workshop.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A12_Workshop_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A12_upgrade.fbx",
+   "lights_key": "A12",
+   "additive": true,
+   "connected": [
+    "C11",
+    "C12"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A13_Power_Station",
+   "type": "area",
+   "id": "A13",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A13_Power_Station.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A13_Power_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A13_upgrade.fbx",
+   "lights_key": "A13",
+   "additive": true,
+   "connected": [
+    "C12",
+    "C13"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A14_Pipe_Network",
+   "type": "area",
+   "id": "A14",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A14_Pipe_Network.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A14_Pipes_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A14_upgrade.fbx",
+   "lights_key": "A14",
+   "additive": true,
+   "connected": [
+    "C13",
+    "C14"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A15_Water_Treatment_Facility",
+   "type": "area",
+   "id": "A15",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A15_Water_Treatment_Facility.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A15_Water_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A15_upgrade.fbx",
+   "lights_key": "A15",
+   "additive": true,
+   "connected": [
+    "C14",
+    "C15"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A16_Flooded_Tunnels",
+   "type": "area",
+   "id": "A16",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A16_Flooded_Tunnels.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A16_Flooded_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A16_upgrade.fbx",
+   "lights_key": "A16",
+   "additive": true,
+   "connected": [
+    "C15",
+    "C16",
+    "S03"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A17_Cargo_Elevator",
+   "type": "area",
+   "id": "A17",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A17_Cargo_Elevator.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A17_Elevator_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A17_upgrade.fbx",
+   "lights_key": "A17",
+   "additive": true,
+   "connected": [
+    "C16",
+    "ELEV"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A18_Underground_Storage",
+   "type": "area",
+   "id": "A18",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A18_Underground_Storage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A18_Storage_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A18_upgrade.fbx",
+   "lights_key": "A18",
+   "additive": true,
+   "connected": [
+    "C18",
+    "PELEV"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A19_Research_Wing",
+   "type": "area",
+   "id": "A19",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A19_Research_Wing.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A19_Research_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A19_upgrade.fbx",
+   "lights_key": "A19",
+   "additive": true,
+   "connected": [
+    "C18",
+    "C19",
+    "S04"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A20_Experiment_Chambers",
+   "type": "area",
+   "id": "A20",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A20_Experiment_Chambers.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A20_Chambers_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A20_upgrade.fbx",
+   "lights_key": "A20",
+   "additive": true,
+   "connected": [
+    "C19",
+    "C20"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A21_Medical_Section",
+   "type": "area",
+   "id": "A21",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A21_Medical_Section.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A21_Medical_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A21_upgrade.fbx",
+   "lights_key": "A21",
+   "additive": true,
+   "connected": [
+    "C20",
+    "C21"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A22_Memory_Archive",
+   "type": "area",
+   "id": "A22",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A22_Memory_Archive.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A22_Archive_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A22_upgrade.fbx",
+   "lights_key": "A22",
+   "additive": true,
+   "connected": [
+    "C21",
+    "C22",
+    "S05"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A23_Security_Control_Center",
+   "type": "area",
+   "id": "A23",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A23_Security_Control_Center.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A23_Control_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A23_upgrade.fbx",
+   "lights_key": "A23",
+   "additive": true,
+   "connected": [
+    "C22",
+    "C23"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A24_The_Core",
+   "type": "area",
+   "id": "A24",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A24_The_Core.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A24_Core_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A24_upgrade.fbx",
+   "lights_key": "A24",
+   "additive": true,
+   "connected": [
+    "C23",
+    "S06"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Corridor_C01_Forest_Gate_Path",
+   "type": "corridor",
+   "id": "C01",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C01_Forest_Gate_Path.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C01_Forest_Gate_Path_upgraded.fbx",
+   "lights_key": "C01",
+   "additive": true,
+   "connected": [
+    "A01",
+    "A02"
+   ]
+  },
+  {
+   "name": "Corridor_C02_Lot_Service_Passage",
+   "type": "corridor",
+   "id": "C02",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C02_Lot_Service_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C02_Lot_Service_Passage_upgraded.fbx",
+   "lights_key": "C02",
+   "additive": true,
+   "connected": [
+    "A02",
+    "A03"
+   ]
+  },
+  {
+   "name": "Corridor_C03_Checkpoint_Ramp_Hall",
+   "type": "corridor",
+   "id": "C03",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C03_Checkpoint_Ramp_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C03_Checkpoint_Ramp_Hall_upgraded.fbx",
+   "lights_key": "C03",
+   "additive": true,
+   "connected": [
+    "A03",
+    "A04"
+   ]
+  },
+  {
+   "name": "Corridor_C04_Dock_Access_Tunnel",
+   "type": "corridor",
+   "id": "C04",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C04_Dock_Access_Tunnel.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C04_Dock_Access_Tunnel_upgraded.fbx",
+   "lights_key": "C04",
+   "additive": true,
+   "connected": [
+    "A04",
+    "A05"
+   ]
+  },
+  {
+   "name": "Corridor_C05_Reception_Back_Hall",
+   "type": "corridor",
+   "id": "C05",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C05_Reception_Back_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C05_Reception_Back_Hall_upgraded.fbx",
+   "lights_key": "C05",
+   "additive": true,
+   "connected": [
+    "A05",
+    "A06"
+   ]
+  },
+  {
+   "name": "Corridor_C06_Office_Link_Bridge",
+   "type": "corridor",
+   "id": "C06",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C06_Office_Link_Bridge.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C06_Office_Link_Bridge_upgraded.fbx",
+   "lights_key": "C06",
+   "additive": true,
+   "connected": [
+    "A06",
+    "A07"
+   ]
+  },
+  {
+   "name": "Corridor_C07_Showroom_Corridor",
+   "type": "corridor",
+   "id": "C07",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C07_Showroom_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C07_Showroom_Corridor_upgraded.fbx",
+   "lights_key": "C07",
+   "additive": true,
+   "connected": [
+    "A07",
+    "A08"
+   ]
+  },
+  {
+   "name": "Corridor_C08_Assembly_Service_Corridor",
+   "type": "corridor",
+   "id": "C08",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C08_Assembly_Service_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C08_Assembly_Service_Corridor_upgraded.fbx",
+   "lights_key": "C08",
+   "additive": true,
+   "connected": [
+    "A08",
+    "A09"
+   ]
+  },
+  {
+   "name": "Corridor_C09_Packaging_Ramp",
+   "type": "corridor",
+   "id": "C09",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C09_Packaging_Ramp.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C09_Packaging_Ramp_upgraded.fbx",
+   "lights_key": "C09",
+   "additive": true,
+   "connected": [
+    "A09",
+    "A10"
+   ]
+  },
+  {
+   "name": "Corridor_C10_Warehouse_Transfer_Hall",
+   "type": "corridor",
+   "id": "C10",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C10_Warehouse_Transfer_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C10_Warehouse_Transfer_Hall_upgraded.fbx",
+   "lights_key": "C10",
+   "additive": true,
+   "connected": [
+    "A10",
+    "A11"
+   ]
+  },
+  {
+   "name": "Corridor_C11_Testing_Wing_Corridor",
+   "type": "corridor",
+   "id": "C11",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C11_Testing_Wing_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C11_Testing_Wing_Corridor_upgraded.fbx",
+   "lights_key": "C11",
+   "additive": true,
+   "connected": [
+    "A11",
+    "A12"
+   ]
+  },
+  {
+   "name": "Corridor_C12_Descent_Stairwell",
+   "type": "corridor",
+   "id": "C12",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C12_Descent_Stairwell.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C12_Descent_Stairwell_upgraded.fbx",
+   "lights_key": "C12",
+   "additive": true,
+   "connected": [
+    "A12",
+    "A13"
+   ]
+  },
+  {
+   "name": "Corridor_C13_Power_Station_Corridor",
+   "type": "corridor",
+   "id": "C13",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C13_Power_Station_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C13_Power_Station_Corridor_upgraded.fbx",
+   "lights_key": "C13",
+   "additive": true,
+   "connected": [
+    "A13",
+    "A14"
+   ]
+  },
+  {
+   "name": "Corridor_C14_Pipe_Junction",
+   "type": "corridor",
+   "id": "C14",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C14_Pipe_Junction.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C14_Pipe_Junction_upgraded.fbx",
+   "lights_key": "C14",
+   "additive": true,
+   "connected": [
+    "A14",
+    "A15"
+   ]
+  },
+  {
+   "name": "Corridor_C15_Treatment_Access",
+   "type": "corridor",
+   "id": "C15",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C15_Treatment_Access.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C15_Treatment_Access_upgraded.fbx",
+   "lights_key": "C15",
+   "additive": true,
+   "connected": [
+    "A15",
+    "A16"
+   ]
+  },
+  {
+   "name": "Corridor_C16_Flooded_Passage",
+   "type": "corridor",
+   "id": "C16",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C16_Flooded_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C16_Flooded_Passage_upgraded.fbx",
+   "lights_key": "C16",
+   "additive": true,
+   "connected": [
+    "A16",
+    "A17"
+   ]
+  },
+  {
+   "name": "Corridor_ELEV_Cargo_Elevator_Shaft",
+   "type": "corridor",
+   "id": "ELEV",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_ELEV_Cargo_Elevator_Shaft.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/ELEV_Cargo_Elevator_Shaft_upgraded.fbx",
+   "lights_key": "ELEV",
+   "additive": true,
+   "connected": [
+    "A17",
+    "PELEV"
+   ]
+  },
+  {
+   "name": "Corridor_PELEV_Elevator_Bottom_Passage",
+   "type": "corridor",
+   "id": "PELEV",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_PELEV_Elevator_Bottom_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/PELEV_Elevator_Bottom_Passage_upgraded.fbx",
+   "lights_key": "PELEV",
+   "additive": true,
+   "connected": [
+    "A18",
+    "ELEV"
+   ]
+  },
+  {
+   "name": "Corridor_C18_Storage_Exit_Passage",
+   "type": "corridor",
+   "id": "C18",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C18_Storage_Exit_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C18_Storage_Exit_Passage_upgraded.fbx",
+   "lights_key": "C18",
+   "additive": true,
+   "connected": [
+    "A18",
+    "A19"
+   ]
+  },
+  {
+   "name": "Corridor_C19_Research_Hallway",
+   "type": "corridor",
+   "id": "C19",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C19_Research_Hallway.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C19_Research_Hallway_upgraded.fbx",
+   "lights_key": "C19",
+   "additive": true,
+   "connected": [
+    "A19",
+    "A20"
+   ]
+  },
+  {
+   "name": "Corridor_C20_Chamber_Access",
+   "type": "corridor",
+   "id": "C20",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C20_Chamber_Access.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C20_Chamber_Access_upgraded.fbx",
+   "lights_key": "C20",
+   "additive": true,
+   "connected": [
+    "A20",
+    "A21"
+   ]
+  },
+  {
+   "name": "Corridor_C21_Medical_Corridor",
+   "type": "corridor",
+   "id": "C21",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C21_Medical_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C21_Medical_Corridor_upgraded.fbx",
+   "lights_key": "C21",
+   "additive": true,
+   "connected": [
+    "A21",
+    "A22"
+   ]
+  },
+  {
+   "name": "Corridor_C22_Archive_Corridor",
+   "type": "corridor",
+   "id": "C22",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C22_Archive_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C22_Archive_Corridor_upgraded.fbx",
+   "lights_key": "C22",
+   "additive": true,
+   "connected": [
+    "A22",
+    "A23"
+   ]
+  },
+  {
+   "name": "Corridor_C23_Core_Antechamber",
+   "type": "corridor",
+   "id": "C23",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C23_Core_Antechamber.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C23_Core_Antechamber_upgraded.fbx",
+   "lights_key": "C23",
+   "additive": true,
+   "connected": [
+    "A23",
+    "A24"
+   ]
+  },
+  {
+   "name": "Secret_S01_Office_Storage_Room",
+   "type": "secret_room",
+   "id": "S01",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S01_Office_Storage_Room.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S01_Office_Storage_Room_upgraded.fbx",
+   "lights_key": "S01",
+   "additive": true,
+   "connected": [
+    "A06"
+   ],
+   "parent_area": "A06"
+  },
+  {
+   "name": "Secret_S02_Warehouse_Vault",
+   "type": "secret_room",
+   "id": "S02",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S02_Warehouse_Vault.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S02_Warehouse_Vault_upgraded.fbx",
+   "lights_key": "S02",
+   "additive": true,
+   "connected": [
+    "A10"
+   ],
+   "parent_area": "A10"
+  },
+  {
+   "name": "Secret_S03_Tunnel_Shrine",
+   "type": "secret_room",
+   "id": "S03",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S03_Tunnel_Shrine.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S03_Tunnel_Shrine_upgraded.fbx",
+   "lights_key": "S03",
+   "additive": true,
+   "connected": [
+    "A16"
+   ],
+   "parent_area": "A16"
+  },
+  {
+   "name": "Secret_S04_Research_File_Room",
+   "type": "secret_room",
+   "id": "S04",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S04_Research_File_Room.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S04_Research_File_Room_upgraded.fbx",
+   "lights_key": "S04",
+   "additive": true,
+   "connected": [
+    "A19"
+   ],
+   "parent_area": "A19"
+  },
+  {
+   "name": "Secret_S05_Archive_Vault",
+   "type": "secret_room",
+   "id": "S05",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S05_Archive_Vault.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S05_Archive_Vault_upgraded.fbx",
+   "lights_key": "S05",
+   "additive": true,
+   "connected": [
+    "A22"
+   ],
+   "parent_area": "A22"
+  },
+  {
+   "name": "Secret_S06_Core_Alcove",
+   "type": "secret_room",
+   "id": "S06",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S06_Core_Alcove.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S06_Core_Alcove_upgraded.fbx",
+   "lights_key": "S06",
+   "additive": true,
+   "connected": [
+    "A24"
+   ],
+   "parent_area": "A24"
+  },
+  {
+   "name": "Puzzle_PZ01_Colour_Coded_Security_Access",
+   "type": "puzzle",
+   "id": "PZ01",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ01_Colour_Coded_Security_Access.unity",
+   "areas": [
+    "A03"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ02_Missing_Fuse_Reception_Bus",
+   "type": "puzzle",
+   "id": "PZ02",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ02_Missing_Fuse_Reception_Bus.unity",
+   "areas": [
+    "A05"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ03_Toy_Display_Sequence",
+   "type": "puzzle",
+   "id": "PZ03",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ03_Toy_Display_Sequence.unity",
+   "areas": [
+    "A07"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ04_Assembly_Machine_Sequence",
+   "type": "puzzle",
+   "id": "PZ04",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ04_Assembly_Machine_Sequence.unity",
+   "areas": [
+    "A08"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ05_Symbol_and_Box_Matching",
+   "type": "puzzle",
+   "id": "PZ05",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ05_Symbol_and_Box_Matching.unity",
+   "areas": [
+    "A09"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ06_Valve_and_Pressure_Gauge",
+   "type": "puzzle",
+   "id": "PZ06",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ06_Valve_and_Pressure_Gauge.unity",
+   "areas": [
+    "A12"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ07_Power_Switch_Arrangement",
+   "type": "puzzle",
+   "id": "PZ07",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ07_Power_Switch_Arrangement.unity",
+   "areas": [
+    "A13"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ08_Experiment_ID_and_Archive_Access",
+   "type": "puzzle",
+   "id": "PZ08",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ08_Experiment_ID_and_Archive_Access.unity",
+   "areas": [
+    "A19",
+    "A22"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  }
+ ]
+}

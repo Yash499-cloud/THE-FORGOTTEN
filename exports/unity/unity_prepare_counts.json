@@ -1,0 +1,11 @@
+{
+ "area_fbx": 24,
+ "corridor_fbx": 24,
+ "secret_fbx": 6,
+ "collision_fbx": 28,
+ "prop_fbx": 50,
+ "lod_fbx": 100,
+ "textures": 30,
+ "materials_defined": 53,
+ "scenes_planned": 67
+}

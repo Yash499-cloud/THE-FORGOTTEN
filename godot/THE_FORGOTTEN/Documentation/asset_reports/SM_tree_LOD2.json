@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx_lod/LOD2/SM_tree_LOD2.fbx",
+ "output": "/content/tf_out/glb/SM_tree_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 25,
+ "vertices": 21,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  17.6093,
+  22.6093,
+  -0.0
+ ],
+ "bounds_max": [
+  22.3907,
+  27.3907,
+  6.9
+ ],
+ "nodes": [
+  {
+   "name": "SM_tree",
+   "tris": 25,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  4.7814,
+  4.7814,
+  6.9
+ ],
+ "glb_bytes": 3500
+}

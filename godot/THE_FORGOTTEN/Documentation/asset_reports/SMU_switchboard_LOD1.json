@@ -1,0 +1,60 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_switchboard_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_switchboard_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 150,
+ "vertices": 124,
+ "materials": [
+  "U_steel_dark",
+  "U_plastic_dark",
+  "U_rust_orange",
+  "U_toy_blue",
+  "U_steel",
+  "U_emergency_red",
+  "U_toy_green",
+  "U_em_amber",
+  "U_em_green",
+  "U_em_red",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  27.0,
+  19.73,
+  -0.0
+ ],
+ "bounds_max": [
+  29.0,
+  20.3,
+  2.0
+ ],
+ "nodes": [
+  {
+   "name": "SMU_switchboard_LOD1",
+   "tris": 150,
+   "materials": [
+    "U_steel_dark",
+    "U_plastic_dark",
+    "U_rust_orange",
+    "U_toy_blue",
+    "U_steel",
+    "U_emergency_red",
+    "U_toy_green",
+    "U_em_amber",
+    "U_em_green",
+    "U_em_red",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 11,
+ "size": [
+  2.0,
+  0.57,
+  2.0
+ ],
+ "glb_bytes": 21696
+}

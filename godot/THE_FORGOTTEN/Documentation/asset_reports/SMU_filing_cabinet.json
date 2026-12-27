@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_filing_cabinet.fbx",
+ "output": "/content/tf_out/glb/SMU_filing_cabinet.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 156,
+ "vertices": 104,
+ "materials": [
+  "U_dark_grey",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_paper",
+  "U_steel_white"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.6,
+  9.66,
+  0.005
+ ],
+ "bounds_max": [
+  4.4,
+  10.275,
+  1.755
+ ],
+ "nodes": [
+  {
+   "name": "SMU_filing_cabinet",
+   "tris": 156,
+   "materials": [
+    "U_dark_grey",
+    "U_steel_blue",
+    "U_steel_dark",
+    "U_paper",
+    "U_steel_white"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.8,
+  0.615,
+  1.75
+ ],
+ "glb_bytes": 15244
+}

@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_glass_partition_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_glass_partition_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 10,
+ "vertices": 24,
+ "materials": [
+  "U_steel_white",
+  "U_glass_dirty",
+  "U_steel"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  18.7833,
+  9.925,
+  -0.0
+ ],
+ "bounds_max": [
+  21.2167,
+  10.06,
+  2.6
+ ],
+ "nodes": [
+  {
+   "name": "SMU_glass_partition_LOD2",
+   "tris": 10,
+   "materials": [
+    "U_steel_white",
+    "U_glass_dirty",
+    "U_steel"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  2.4333,
+  0.135,
+  2.6
+ ],
+ "glb_bytes": 3996
+}

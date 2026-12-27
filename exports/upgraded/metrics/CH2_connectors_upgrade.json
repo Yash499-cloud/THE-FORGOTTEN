@@ -1,0 +1,208 @@
+{
+ "chapter": 2,
+ "rooms": [
+  {
+   "id": "C07",
+   "name": "Showroom Corridor",
+   "type": "corridor",
+   "theme": "Showroom Corridor - toy colour bands and dropped toys",
+   "band": "toy_yellow",
+   "stripe": "toy_blue",
+   "floor": "toy_blue",
+   "placed": 3,
+   "skipped": 0,
+   "signs": 0,
+   "lights": 3,
+   "flicker": false,
+   "rect": [
+    -67,
+    124,
+    -63,
+    130
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "C08",
+   "name": "Assembly Service Corridor",
+   "type": "corridor",
+   "theme": "Assembly Service Corridor - exposed pipes and controls",
+   "band": "toy_blue",
+   "stripe": "faded_yellow",
+   "floor": "concrete_dirty",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -113,
+    148,
+    -105,
+    152
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0
+  },
+  {
+   "id": "C09",
+   "name": "Packaging Ramp",
+   "type": "corridor",
+   "theme": "Packaging Ramp - cartons and yellow line",
+   "band": "toy_yellow",
+   "stripe": "toy_red",
+   "floor": "dark_grey",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": false,
+   "rect": [
+    -127,
+    100,
+    -123,
+    108
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0
+  },
+  {
+   "id": "C10",
+   "name": "Warehouse Transfer Hall",
+   "type": "corridor",
+   "theme": "Warehouse Transfer Hall - dark loading link",
+   "band": "company_blue",
+   "stripe": "faded_yellow",
+   "floor": "concrete_dirty",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -173,
+    74,
+    -165,
+    78
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0
+  },
+  {
+   "id": "C11",
+   "name": "Testing Wing Corridor",
+   "type": "corridor",
+   "theme": "Testing Wing Corridor - restricted trial route",
+   "band": "toy_green",
+   "stripe": "toy_red",
+   "floor": "toy_blue",
+   "placed": 4,
+   "skipped": 0,
+   "signs": 0,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -191,
+    94,
+    -187,
+    102
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "S02",
+   "name": "Warehouse Vault",
+   "type": "secret",
+   "theme": "Smuggler's toy vault",
+   "reason": "Workers hid faulty toy batches and evidence of unsafe materials in a sealed warehouse vault.",
+   "story": "A hidden toy cache: pallets, a lone teddy and a smugglers' manifest under warm amber light.",
+   "band": "faded_yellow",
+   "stripe": "toy_red",
+   "floor": "dark_grey",
+   "placed": 9,
+   "skipped": 0,
+   "signs": 3,
+   "lights": 2,
+   "flicker": true,
+   "rect": [
+    -137,
+    38,
+    -121,
+    52
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5,
+   "focal": [
+    -129.0,
+    43.2,
+    0.6
+   ],
+   "parent_area": "A10",
+   "portal": {
+    "id": "P49",
+    "kind": "hidden",
+    "from": "A10",
+    "to": "S02",
+    "axis": "y",
+    "plane_m": 52,
+    "center_m": -129,
+    "gap_m": [
+     -129,
+     52
+    ],
+    "z_m": 0,
+    "width_m": 1.6,
+    "height_m": 2.4,
+    "ue_cm": {
+     "gap": [
+      -12900,
+      5200,
+      0
+     ],
+     "size": [
+      160,
+      240
+     ]
+    }
+   }
+  }
+ ],
+ "upgrade_objects": 127,
+ "upgrade_tris": 3530,
+ "total_tris": 5690,
+ "colliders_added": 12,
+ "collision_tris_added": 144,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_em_amber",
+  "U_em_cold",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_teal",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_wood"
+ ],
+ "fbx": "fbx/connectors/CH2_Connectors_upgraded.fbx",
+ "blend": "blend/connectors/CH2_Connectors_upgraded.blend",
+ "collision_fbx": "fbx/collision/COL_CH2_upgrade.fbx",
+ "build_s": 0.4
+}

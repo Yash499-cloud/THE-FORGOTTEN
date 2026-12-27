@@ -1,0 +1,40 @@
+{
+ "source": "/content/tf_src/exports/upgraded/fbx/collision/COL_A20_upgrade.fbx",
+ "output": "/content/tf_out/glb/COL_A20.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 144,
+ "vertices": 96,
+ "materials": [],
+ "objects_without_uv": [
+  "COL_A20_upgrade"
+ ],
+ "objects_without_material": [
+  "COL_A20_upgrade"
+ ],
+ "empty_transforms": true,
+ "bounds_min": [
+  -511.26,
+  154.46,
+  -21.0
+ ],
+ "bounds_max": [
+  -460.74,
+  169.22,
+  -18.4
+ ],
+ "nodes": [
+  {
+   "name": "COL_A20_upgrade",
+   "tris": 144,
+   "materials": []
+  }
+ ],
+ "material_count": 0,
+ "size": [
+  50.52,
+  14.76,
+  2.6
+ ],
+ "glb_bytes": 8640
+}

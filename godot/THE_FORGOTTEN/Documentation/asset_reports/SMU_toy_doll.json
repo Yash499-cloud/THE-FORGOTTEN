@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_toy_doll.fbx",
+ "output": "/content/tf_out/glb/SMU_toy_doll.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 156,
+ "vertices": 96,
+ "materials": [
+  "U_toy_red",
+  "U_cream",
+  "U_plastic_dark"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  23.7982,
+  24.885,
+  -0.01
+ ],
+ "bounds_max": [
+  24.3024,
+  25.115,
+  0.715
+ ],
+ "nodes": [
+  {
+   "name": "SMU_toy_doll",
+   "tris": 156,
+   "materials": [
+    "U_toy_red",
+    "U_cream",
+    "U_plastic_dark"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.5041,
+  0.23,
+  0.725
+ ],
+ "glb_bytes": 13316
+}

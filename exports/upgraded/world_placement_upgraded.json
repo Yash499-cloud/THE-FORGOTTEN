@@ -1,0 +1,4330 @@
+{
+ "project": "THE FORGOTTEN - Upgraded World Placement",
+ "version": "1.0",
+ "date": "2026-12-21",
+ "source_layout": "layout/world_layout.json (unchanged)",
+ "authoritative_tools": [
+  "tools/world_data.py",
+  "tools/upgrade_plans.py",
+  "tools/upgrade_world.py"
+ ],
+ "counts": {
+  "areas": 24,
+  "corridors": 24,
+  "secret_rooms": 6,
+  "portals": 53,
+  "puzzle_setups": 8,
+  "puzzle_locations": 9,
+  "area_upgrade_objects": 1132,
+  "connector_upgrade_objects": 676,
+  "area_upgrade_tris": 61890,
+  "connector_upgrade_tris": 20024,
+  "area_total_tris": 178242,
+  "connector_total_tris": 30928,
+  "area_colliders_added": 193,
+  "connector_colliders_added": 51,
+  "area_placed_props": 450,
+  "area_billboards": 1,
+  "corridor_placed_props": 82,
+  "secret_placed_props": 60,
+  "area_skipped_optional": 2,
+  "corridor_skipped_optional": 5,
+  "new_props_total": 593,
+  "upgrade_objects_total": 1808,
+  "upgrade_tris_total": 81914,
+  "colliders_added_total": 244
+ },
+ "chapters": {
+  "1": {
+   "chapter": 1,
+   "name": "The Arrival",
+   "identity": "faded company blue, dirty concrete, rust, dark green overgrowth",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "upper": "concrete_dirty",
+   "ceil": "concrete_dirty",
+   "warm": [
+    1.0,
+    0.72,
+    0.44
+   ],
+   "cool": [
+    0.48,
+    0.62,
+    0.86
+   ],
+   "ambient": [
+    0.075,
+    0.09,
+    0.11
+   ],
+   "areas": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+   ],
+   "corridors": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+   ],
+   "secret_rooms": [
+    "S01"
+   ],
+   "area_upgrade_tris": 10320,
+   "area_total_tris": 42136,
+   "connector_total_tris": 5476,
+   "puzzles": [
+    "PZ01",
+    "PZ02"
+   ]
+  },
+  "2": {
+   "chapter": 2,
+   "name": "The Playground",
+   "identity": "faded toy yellow, red, blue and green on dirty walls and concrete",
+   "band": "faded_yellow",
+   "stripe": "toy_red",
+   "upper": "cream",
+   "ceil": "concrete_dirty",
+   "warm": [
+    1.0,
+    0.82,
+    0.56
+   ],
+   "cool": [
+    0.6,
+    0.72,
+    0.95
+   ],
+   "ambient": [
+    0.085,
+    0.08,
+    0.085
+   ],
+   "areas": [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12"
+   ],
+   "corridors": [
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+   ],
+   "secret_rooms": [
+    "S02"
+   ],
+   "area_upgrade_tris": 17070,
+   "area_total_tris": 46354,
+   "connector_total_tris": 5690,
+   "puzzles": [
+    "PZ03",
+    "PZ04",
+    "PZ05",
+    "PZ06"
+   ]
+  },
+  "3": {
+   "chapter": 3,
+   "name": "The Descent",
+   "identity": "dark industrial blue, dirty teal, rusty orange, wet corroded metal",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "upper": "dark_grey",
+   "ceil": "dark_grey",
+   "warm": [
+    1.0,
+    0.62,
+    0.34
+   ],
+   "cool": [
+    0.4,
+    0.66,
+    0.8
+   ],
+   "ambient": [
+    0.055,
+    0.075,
+    0.095
+   ],
+   "areas": [
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "corridors": [
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "ELEV",
+    "PELEV",
+    "C18"
+   ],
+   "secret_rooms": [
+    "S03"
+   ],
+   "area_upgrade_tris": 15384,
+   "area_total_tris": 43060,
+   "connector_total_tris": 9632,
+   "puzzles": [
+    "PZ07"
+   ]
+  },
+  "4": {
+   "chapter": 4,
+   "name": "The Forgotten Truth",
+   "identity": "cold white, faded hospital green, dark grey, selective red emergency light",
+   "band": "hospital_green",
+   "stripe": "emergency_red",
+   "upper": "cold_white",
+   "ceil": "cold_white",
+   "warm": [
+    0.86,
+    0.92,
+    0.96
+   ],
+   "cool": [
+    0.48,
+    0.68,
+    0.96
+   ],
+   "ambient": [
+    0.065,
+    0.078,
+    0.09
+   ],
+   "areas": [
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24"
+   ],
+   "corridors": [
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23"
+   ],
+   "secret_rooms": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "area_upgrade_tris": 19116,
+   "area_total_tris": 46692,
+   "connector_total_tris": 10130,
+   "puzzles": [
+    "PZ08"
+   ]
+  }
+ },
+ "areas": [
+  {
+   "id": "A01",
+   "name": "Forgotten Forest Road",
+   "chapter": 1,
+   "theme": "Forgotten Forest Road - overgrown NOVA TOYS approach",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "flicker": true,
+   "placed_count": 11,
+   "placed_prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "filing_cabinet": 1,
+    "paper_scatter": 1,
+    "puddle": 2,
+    "teddy_bear": 1,
+    "toy_parts": 1,
+    "warning_board": 2
+   },
+   "skipped": 2,
+   "signs": 0,
+   "lights": {
+    "existing_point_lights": 5,
+    "accent_light": "UPG_A01_Accent",
+    "flicker": true,
+    "mood": "Forgotten Forest Road - overgrown NOVA TOYS approach",
+    "point_lights_after": 6
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A01_Forest_upgraded.fbx",
+   "blend": "blend/areas/A01_Forest.blend",
+   "preview": "previews/areas/A01_Forgotten_Forest_Road_interior.png"
+  },
+  {
+   "id": "A02",
+   "name": "Abandoned Parking Lot",
+   "chapter": 1,
+   "theme": "Abandoned Parking Lot - rusted staff cars and evacuation boards",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "concrete_dirty",
+   "flicker": true,
+   "placed_count": 12,
+   "placed_prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "cardboard_box": 2,
+    "fire_extinguisher": 1,
+    "pallet_stack": 1,
+    "paper_scatter": 1,
+    "puddle": 2,
+    "toy_parts": 1,
+    "warning_board": 2
+   },
+   "skipped": 0,
+   "signs": 0,
+   "lights": {
+    "existing_point_lights": 5,
+    "accent_light": "UPG_A02_Accent",
+    "flicker": true,
+    "mood": "Abandoned Parking Lot - rusted staff cars and evacuation boards",
+    "point_lights_after": 6
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A02_Parking_upgraded.fbx",
+   "blend": "blend/areas/A02_Parking.blend",
+   "preview": "previews/areas/A02_Abandoned_Parking_Lot_interior.png"
+  },
+  {
+   "id": "A03",
+   "name": "Security Checkpoint",
+   "chapter": 1,
+   "theme": "Security Checkpoint - colour-coded NOVA access gate",
+   "band": "company_blue",
+   "stripe": "cold_white",
+   "floor": "dirty_teal",
+   "flicker": false,
+   "placed_count": 11,
+   "placed_prop_counts": {
+    "access_panel": 1,
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "clue_board_sequence": 1,
+    "emergency_light": 1,
+    "filing_cabinet": 1,
+    "fire_extinguisher": 1,
+    "junction_box": 1,
+    "keycard_reader": 1,
+    "paper_scatter": 1,
+    "security_camera": 1
+   },
+   "skipped": 0,
+   "signs": 3,
+   "lights": {
+    "existing_point_lights": 4,
+    "accent_light": "UPG_A03_Accent",
+    "flicker": false,
+    "mood": "Security Checkpoint - colour-coded NOVA access gate",
+    "point_lights_after": 5
+   },
+   "puzzle_ids": [
+    "PZ01"
+   ],
+   "puzzle_focus": {
+    "PZ01": [
+     36.25,
+     46.25,
+     0.4
+    ]
+   },
+   "fbx": "fbx/areas/A03_Checkpoint_upgraded.fbx",
+   "blend": "blend/areas/A03_Checkpoint.blend",
+   "preview": "previews/areas/A03_Security_Checkpoint_interior.png"
+  },
+  {
+   "id": "A04",
+   "name": "Loading Dock",
+   "chapter": 1,
+   "theme": "Loading Dock - stalled NOVA TOYS shipment",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "concrete_dirty",
+   "flicker": true,
+   "placed_count": 18,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "cardboard_box": 2,
+    "emergency_light": 1,
+    "filing_cabinet": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "pallet_stack": 2,
+    "paper_scatter": 1,
+    "puddle": 2,
+    "security_camera": 1,
+    "teddy_bear": 1,
+    "toy_doll": 1,
+    "toy_parts": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A04_7",
+    "flicker": true,
+    "mood": "Loading Dock - stalled NOVA TOYS shipment",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A04_Dock_upgraded.fbx",
+   "blend": "blend/areas/A04_Dock.blend",
+   "preview": "previews/areas/A04_Loading_Dock_interior.png"
+  },
+  {
+   "id": "A05",
+   "name": "Main Reception",
+   "chapter": 1,
+   "theme": "Main Reception - NOVA TOYS staff lobby, evacuation notice",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "cream",
+   "flicker": false,
+   "placed_count": 16,
+   "placed_prop_counts": {
+    "broken_chair": 2,
+    "cardboard_box": 1,
+    "clue_board_sequence": 1,
+    "computer_workstation": 1,
+    "emergency_light": 1,
+    "employee_board": 1,
+    "filing_cabinet": 2,
+    "fire_extinguisher": 1,
+    "fuse_item": 1,
+    "fuse_panel": 1,
+    "junction_box": 1,
+    "paper_scatter": 1,
+    "security_camera": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 6,
+    "accent_light": "UPG_A05_Accent",
+    "flicker": false,
+    "mood": "Main Reception - NOVA TOYS staff lobby, evacuation notice",
+    "point_lights_after": 7
+   },
+   "puzzle_ids": [
+    "PZ02"
+   ],
+   "puzzle_focus": {
+    "PZ02": [
+     -9.0,
+     75.47,
+     0.4
+    ]
+   },
+   "fbx": "fbx/areas/A05_Reception_upgraded.fbx",
+   "blend": "blend/areas/A05_Reception.blend",
+   "preview": "previews/areas/A05_Main_Reception_interior.png"
+  },
+  {
+   "id": "A06",
+   "name": "Office Wing",
+   "chapter": 1,
+   "theme": "Office Wing - abandoned cubicles and staff lives",
+   "band": "company_blue",
+   "stripe": "cream",
+   "floor": "company_blue",
+   "flicker": true,
+   "placed_count": 20,
+   "placed_prop_counts": {
+    "broken_chair": 3,
+    "cardboard_box": 1,
+    "ceiling_fan": 1,
+    "computer_workstation": 3,
+    "emergency_light": 1,
+    "employee_board": 2,
+    "filing_cabinet": 2,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "keycard_reader": 1,
+    "paper_scatter": 2,
+    "security_camera": 1
+   },
+   "skipped": 0,
+   "signs": 5,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A06_0",
+    "flicker": true,
+    "mood": "Office Wing - abandoned cubicles and staff lives",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A06_Office_upgraded.fbx",
+   "blend": "blend/areas/A06_Office.blend",
+   "preview": "previews/areas/A06_Office_Wing_interior.png"
+  },
+  {
+   "id": "A07",
+   "name": "Toy Showroom",
+   "chapter": 2,
+   "theme": "Toy Showroom - colourful but disturbing NOVA TOYS display",
+   "band": "faded_yellow",
+   "stripe": "toy_red",
+   "floor": "toy_blue",
+   "flicker": false,
+   "placed_count": 20,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "cardboard_box": 2,
+    "clue_board_sequence": 1,
+    "emergency_light": 1,
+    "employee_board": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "paper_scatter": 1,
+    "security_camera": 1,
+    "showroom_display": 2,
+    "teddy_bear": 2,
+    "toy_display": 1,
+    "toy_doll": 3,
+    "toy_parts": 2
+   },
+   "skipped": 0,
+   "signs": 5,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A07_0",
+    "flicker": false,
+    "mood": "Toy Showroom - colourful but disturbing NOVA TOYS display",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [
+    "PZ03"
+   ],
+   "puzzle_focus": {
+    "PZ03": [
+     -67.32,
+     108.8,
+     0.4
+    ]
+   },
+   "fbx": "fbx/areas/A07_Showroom_upgraded.fbx",
+   "blend": "blend/areas/A07_Showroom.blend",
+   "preview": "previews/areas/A07_Toy_Showroom_interior.png"
+  },
+  {
+   "id": "A08",
+   "name": "Assembly Hall",
+   "chapter": 2,
+   "theme": "Assembly Hall - stalled toy production lines",
+   "band": "toy_blue",
+   "stripe": "faded_yellow",
+   "floor": "concrete_dirty",
+   "flicker": true,
+   "placed_count": 19,
+   "placed_prop_counts": {
+    "broken_chair": 2,
+    "cardboard_box": 2,
+    "ceiling_fan": 1,
+    "clue_board_sequence": 1,
+    "emergency_light": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "machine_console": 3,
+    "pallet_stack": 1,
+    "paper_scatter": 1,
+    "security_camera": 1,
+    "toy_doll": 1,
+    "toy_parts": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A08_0",
+    "flicker": true,
+    "mood": "Assembly Hall - stalled toy production lines",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [
+    "PZ04"
+   ],
+   "puzzle_focus": {
+    "PZ04": [
+     -72.95,
+     151.49,
+     0.4
+    ]
+   },
+   "fbx": "fbx/areas/A08_Assembly_upgraded.fbx",
+   "blend": "blend/areas/A08_Assembly.blend",
+   "preview": "previews/areas/A08_Assembly_Hall_interior.png"
+  },
+  {
+   "id": "A09",
+   "name": "Packaging Hall",
+   "chapter": 2,
+   "theme": "Packaging Hall - symbol and box matching line",
+   "band": "faded_yellow",
+   "stripe": "toy_red",
+   "floor": "dark_grey",
+   "flicker": false,
+   "placed_count": 20,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "cardboard_box": 3,
+    "clue_board_symbols": 1,
+    "emergency_light": 1,
+    "employee_board": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "machine_console": 1,
+    "pallet_stack": 2,
+    "paper_scatter": 2,
+    "symbol_box_blue": 1,
+    "symbol_box_green": 1,
+    "symbol_box_red": 1,
+    "symbol_box_yellow": 1,
+    "toy_parts": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A09_0",
+    "flicker": false,
+    "mood": "Packaging Hall - symbol and box matching line",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [
+    "PZ05"
+   ],
+   "puzzle_focus": {
+    "PZ05": [
+     -125.0,
+     135.65,
+     0.4
+    ]
+   },
+   "fbx": "fbx/areas/A09_Packaging_upgraded.fbx",
+   "blend": "blend/areas/A09_Packaging.blend",
+   "preview": "previews/areas/A09_Packaging_Hall_interior.png"
+  },
+  {
+   "id": "A10",
+   "name": "Main Warehouse",
+   "chapter": 2,
+   "theme": "Main Warehouse - racking, lost stock and the hidden vault door",
+   "band": "company_blue",
+   "stripe": "faded_yellow",
+   "floor": "concrete_dirty",
+   "flicker": true,
+   "placed_count": 26,
+   "placed_prop_counts": {
+    "archive_box": 2,
+    "broken_chair": 1,
+    "cardboard_box": 3,
+    "emergency_light": 1,
+    "filing_cabinet": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "pallet_stack": 3,
+    "paper_scatter": 2,
+    "puddle": 2,
+    "security_camera": 1,
+    "teddy_bear": 1,
+    "toy_doll": 2,
+    "toy_parts": 2,
+    "warning_board": 2
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A10_0",
+    "flicker": true,
+    "mood": "Main Warehouse - racking, lost stock and the hidden vault door",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A10_Warehouse_upgraded.fbx",
+   "blend": "blend/areas/A10_Warehouse.blend",
+   "preview": "previews/areas/A10_Main_Warehouse_interior.png"
+  },
+  {
+   "id": "A11",
+   "name": "Toy Testing Arena",
+   "chapter": 2,
+   "theme": "Toy Testing Arena - safety trials that went wrong",
+   "band": "toy_green",
+   "stripe": "toy_red",
+   "floor": "toy_blue",
+   "flicker": true,
+   "placed_count": 18,
+   "placed_prop_counts": {
+    "broken_chair": 2,
+    "emergency_light": 1,
+    "employee_board": 1,
+    "hanging_cables": 1,
+    "machine_console": 1,
+    "paper_scatter": 1,
+    "puddle": 1,
+    "security_camera": 1,
+    "showroom_display": 1,
+    "teddy_bear": 2,
+    "toy_display": 1,
+    "toy_doll": 2,
+    "toy_parts": 2,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 6,
+    "accent_light": "UPG_A11_Accent",
+    "flicker": true,
+    "mood": "Toy Testing Arena - safety trials that went wrong",
+    "point_lights_after": 7
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A11_Arena_upgraded.fbx",
+   "blend": "blend/areas/A11_Arena.blend",
+   "preview": "previews/areas/A11_Toy_Testing_Arena_interior.png"
+  },
+  {
+   "id": "A12",
+   "name": "Maintenance Workshop",
+   "chapter": 2,
+   "theme": "Maintenance Workshop - valve and pressure puzzle",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "flicker": true,
+   "placed_count": 18,
+   "placed_prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "ceiling_fan": 1,
+    "clue_board_gauges": 1,
+    "emergency_light": 1,
+    "filing_cabinet": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "machine_console": 1,
+    "pallet_stack": 1,
+    "paper_scatter": 1,
+    "pipe_cluster": 2,
+    "pressure_gauge": 1,
+    "toy_parts": 1,
+    "valve_manifold": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A12_0",
+    "flicker": true,
+    "mood": "Maintenance Workshop - valve and pressure puzzle",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [
+    "PZ06"
+   ],
+   "puzzle_focus": {
+    "PZ06": [
+     -204.58,
+     116.08,
+     0.4
+    ]
+   },
+   "fbx": "fbx/areas/A12_Workshop_upgraded.fbx",
+   "blend": "blend/areas/A12_Workshop.blend",
+   "preview": "previews/areas/A12_Maintenance_Workshop_interior.png"
+  },
+  {
+   "id": "A13",
+   "name": "Power Station",
+   "chapter": 3,
+   "theme": "Power Station - switch arrangement and emergency generators",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "flicker": true,
+   "placed_count": 21,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "ceiling_fan": 1,
+    "clue_board_switches": 1,
+    "emergency_light": 2,
+    "fire_extinguisher": 1,
+    "hanging_cables": 2,
+    "junction_box": 2,
+    "machine_console": 1,
+    "pallet_stack": 1,
+    "paper_scatter": 1,
+    "pipe_cluster": 2,
+    "puddle": 2,
+    "security_camera": 1,
+    "switchboard": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A13_0",
+    "flicker": true,
+    "mood": "Power Station - switch arrangement and emergency generators",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [
+    "PZ07"
+   ],
+   "puzzle_focus": {
+    "PZ07": [
+     -269.5,
+     116.6,
+     -8.6
+    ]
+   },
+   "fbx": "fbx/areas/A13_Power_upgraded.fbx",
+   "blend": "blend/areas/A13_Power.blend",
+   "preview": "previews/areas/A13_Power_Station_interior.png"
+  },
+  {
+   "id": "A14",
+   "name": "Pipe Network",
+   "chapter": 3,
+   "theme": "Pipe Network - wet junction and leaking manifolds",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "flicker": true,
+   "placed_count": 15,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "emergency_light": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "paper_scatter": 1,
+    "pipe_cluster": 2,
+    "pressure_gauge": 1,
+    "puddle": 3,
+    "toy_parts": 1,
+    "valve_manifold": 1
+   },
+   "skipped": 0,
+   "signs": 3,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A14_7",
+    "flicker": true,
+    "mood": "Pipe Network - wet junction and leaking manifolds",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A14_Pipes_upgraded.fbx",
+   "blend": "blend/areas/A14_Pipes.blend",
+   "preview": "previews/areas/A14_Pipe_Network_interior.png"
+  },
+  {
+   "id": "A15",
+   "name": "Water Treatment Facility",
+   "chapter": 3,
+   "theme": "Water Treatment Facility - tanks, catwalks and a leaking control room",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "flicker": true,
+   "placed_count": 16,
+   "placed_prop_counts": {
+    "archive_box": 1,
+    "emergency_light": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "machine_console": 1,
+    "pallet_stack": 1,
+    "paper_scatter": 1,
+    "pipe_cluster": 2,
+    "pressure_gauge": 1,
+    "puddle": 3,
+    "valve_manifold": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A15_0",
+    "flicker": true,
+    "mood": "Water Treatment Facility - tanks, catwalks and a leaking control room",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A15_Water_upgraded.fbx",
+   "blend": "blend/areas/A15_Water.blend",
+   "preview": "previews/areas/A15_Water_Treatment_Facility_interior.png"
+  },
+  {
+   "id": "A16",
+   "name": "Flooded Tunnels",
+   "chapter": 3,
+   "theme": "Flooded Tunnels - shallow water and leaking service passage",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "flicker": true,
+   "placed_count": 16,
+   "placed_prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "emergency_light": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "paper_scatter": 2,
+    "pipe_cluster": 1,
+    "pressure_gauge": 1,
+    "puddle": 3,
+    "toy_parts": 1,
+    "valve_manifold": 1
+   },
+   "skipped": 0,
+   "signs": 3,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A16_7",
+    "flicker": true,
+    "mood": "Flooded Tunnels - shallow water and leaking service passage",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A16_Flooded_upgraded.fbx",
+   "blend": "blend/areas/A16_Flooded.blend",
+   "preview": "previews/areas/A16_Flooded_Tunnels_interior.png"
+  },
+  {
+   "id": "A17",
+   "name": "Cargo Elevator",
+   "chapter": 3,
+   "theme": "Cargo Elevator - stalled descent shaft",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "flicker": true,
+   "placed_count": 13,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "emergency_light": 2,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "keycard_reader": 1,
+    "paper_scatter": 1,
+    "pipe_cluster": 1,
+    "puddle": 1,
+    "security_camera": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 6,
+    "accent_light": "UPG_A17_Accent",
+    "flicker": true,
+    "mood": "Cargo Elevator - stalled descent shaft",
+    "point_lights_after": 7
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A17_Elevator_upgraded.fbx",
+   "blend": "blend/areas/A17_Elevator.blend",
+   "preview": "previews/areas/A17_Cargo_Elevator_interior.png"
+  },
+  {
+   "id": "A18",
+   "name": "Underground Storage",
+   "chapter": 3,
+   "theme": "Underground Storage - sealed cabinets and forgotten stock",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "flicker": false,
+   "placed_count": 23,
+   "placed_prop_counts": {
+    "archive_box": 2,
+    "broken_chair": 1,
+    "cardboard_box": 3,
+    "emergency_light": 1,
+    "filing_cabinet": 2,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "pallet_stack": 3,
+    "paper_scatter": 2,
+    "puddle": 2,
+    "security_camera": 1,
+    "teddy_bear": 1,
+    "toy_doll": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A18_0",
+    "flicker": false,
+    "mood": "Underground Storage - sealed cabinets and forgotten stock",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A18_Storage_upgraded.fbx",
+   "blend": "blend/areas/A18_Storage.blend",
+   "preview": "previews/areas/A18_Underground_Storage_interior.png"
+  },
+  {
+   "id": "A19",
+   "name": "Research Wing",
+   "chapter": 4,
+   "theme": "Research Wing - experiment identification station",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "cold_white",
+   "flicker": false,
+   "placed_count": 22,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "ceiling_fan": 1,
+    "clue_board_experiment": 1,
+    "computer_workstation": 1,
+    "emergency_light": 1,
+    "employee_board": 1,
+    "experiment_container": 1,
+    "experiment_container_blue": 1,
+    "experiment_container_red": 1,
+    "filing_cabinet": 1,
+    "fire_extinguisher": 1,
+    "glass_partition": 2,
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "keycard_reader": 1,
+    "lab_console": 1,
+    "lab_glassware": 2,
+    "paper_scatter": 2,
+    "security_camera": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A19_0",
+    "flicker": false,
+    "mood": "Research Wing - experiment identification station",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [
+    "PZ08"
+   ],
+   "puzzle_focus": {
+    "PZ08": [
+     -482.47,
+     124.86,
+     -20.6
+    ]
+   },
+   "fbx": "fbx/areas/A19_Research_upgraded.fbx",
+   "blend": "blend/areas/A19_Research.blend",
+   "preview": "previews/areas/A19_Research_Wing_interior.png"
+  },
+  {
+   "id": "A20",
+   "name": "Experiment Chambers",
+   "chapter": 4,
+   "theme": "Experiment Chambers - observation glass and specimen pods",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "cold_white",
+   "flicker": true,
+   "placed_count": 21,
+   "placed_prop_counts": {
+    "broken_chair": 1,
+    "ceiling_fan": 1,
+    "emergency_light": 2,
+    "experiment_container": 1,
+    "experiment_container_blue": 1,
+    "experiment_container_red": 1,
+    "glass_partition": 3,
+    "hanging_cables": 1,
+    "iv_stand": 2,
+    "junction_box": 1,
+    "lab_console": 1,
+    "machine_console": 1,
+    "medical_monitor": 2,
+    "paper_scatter": 1,
+    "puddle": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A20_0",
+    "flicker": true,
+    "mood": "Experiment Chambers - observation glass and specimen pods",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A20_Chambers_upgraded.fbx",
+   "blend": "blend/areas/A20_Chambers.blend",
+   "preview": "previews/areas/A20_Experiment_Chambers_interior.png"
+  },
+  {
+   "id": "A21",
+   "name": "Medical Section",
+   "chapter": 4,
+   "theme": "Medical Section - abandoned beds and cold hospital green",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "cold_white",
+   "flicker": true,
+   "placed_count": 25,
+   "placed_prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 2,
+    "ceiling_fan": 1,
+    "emergency_light": 1,
+    "filing_cabinet": 2,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "iv_stand": 3,
+    "keycard_reader": 1,
+    "lab_console": 1,
+    "lab_glassware": 2,
+    "medical_monitor": 2,
+    "paper_scatter": 3,
+    "puddle": 2,
+    "security_camera": 1,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A21_7",
+    "flicker": true,
+    "mood": "Medical Section - abandoned beds and cold hospital green",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A21_Medical_upgraded.fbx",
+   "blend": "blend/areas/A21_Medical.blend",
+   "preview": "previews/areas/A21_Medical_Section_interior.png"
+  },
+  {
+   "id": "A22",
+   "name": "Memory Archive",
+   "chapter": 4,
+   "theme": "Memory Archive - glowing archive backup terminal",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "flicker": true,
+   "placed_count": 25,
+   "placed_prop_counts": {
+    "archive_box": 3,
+    "broken_chair": 2,
+    "cardboard_box": 1,
+    "ceiling_fan": 1,
+    "clue_board_experiment": 1,
+    "emergency_light": 1,
+    "experiment_container_blue": 1,
+    "filing_cabinet": 3,
+    "fire_extinguisher": 1,
+    "hanging_cables": 2,
+    "junction_box": 1,
+    "keycard_reader": 1,
+    "lab_console": 1,
+    "memory_archive": 1,
+    "paper_scatter": 3,
+    "puddle": 1,
+    "security_camera": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A22_0",
+    "flicker": true,
+    "mood": "Memory Archive - glowing archive backup terminal",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [
+    "PZ08"
+   ],
+   "puzzle_focus": {
+    "PZ08": [
+     -548.73,
+     126.6,
+     -20.6
+    ]
+   },
+   "fbx": "fbx/areas/A22_Archive_upgraded.fbx",
+   "blend": "blend/areas/A22_Archive.blend",
+   "preview": "previews/areas/A22_Memory_Archive_interior.png"
+  },
+  {
+   "id": "A23",
+   "name": "Security Control Center",
+   "chapter": 4,
+   "theme": "Security Control Center - damaged monitors and final lockdown",
+   "band": "hospital_green",
+   "stripe": "emergency_red",
+   "floor": "dark_grey",
+   "flicker": true,
+   "placed_count": 21,
+   "placed_prop_counts": {
+    "broken_chair": 2,
+    "cardboard_box": 1,
+    "ceiling_fan": 1,
+    "computer_workstation": 2,
+    "emergency_light": 2,
+    "employee_board": 1,
+    "filing_cabinet": 2,
+    "fire_extinguisher": 1,
+    "hanging_cables": 2,
+    "junction_box": 1,
+    "keycard_reader": 1,
+    "machine_console": 1,
+    "paper_scatter": 2,
+    "puddle": 1,
+    "security_camera": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A23_0",
+    "flicker": true,
+    "mood": "Security Control Center - damaged monitors and final lockdown",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A23_Control_upgraded.fbx",
+   "blend": "blend/areas/A23_Control.blend",
+   "preview": "previews/areas/A23_Security_Control_Center_interior.png"
+  },
+  {
+   "id": "A24",
+   "name": "The Core",
+   "chapter": 4,
+   "theme": "The Core - reactor chamber and final choice",
+   "band": "dark_grey",
+   "stripe": "emergency_red",
+   "floor": "cold_white",
+   "flicker": true,
+   "placed_count": 23,
+   "placed_prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "ceiling_fan": 1,
+    "emergency_light": 2,
+    "experiment_container_blue": 1,
+    "experiment_container_red": 1,
+    "fire_extinguisher": 1,
+    "glass_partition": 2,
+    "hanging_cables": 2,
+    "junction_box": 1,
+    "lab_console": 1,
+    "machine_console": 1,
+    "memory_archive": 1,
+    "paper_scatter": 2,
+    "pipe_cluster": 2,
+    "puddle": 2,
+    "warning_board": 1
+   },
+   "skipped": 0,
+   "signs": 4,
+   "lights": {
+    "existing_point_lights": 8,
+    "accent_light": "L_A24_0",
+    "flicker": true,
+    "mood": "The Core - reactor chamber and final choice",
+    "reused_existing": true,
+    "point_lights_after": 8
+   },
+   "puzzle_ids": [],
+   "puzzle_focus": {},
+   "fbx": "fbx/areas/A24_Core_upgraded.fbx",
+   "blend": "blend/areas/A24_Core.blend",
+   "preview": "previews/areas/A24_The_Core_interior.png"
+  }
+ ],
+ "corridors": [
+  {
+   "id": "C01",
+   "name": "Forest Gate Path",
+   "chapter": 1,
+   "theme": "Forest Gate Path - overgrown entrance",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 3,
+   "skipped": 1,
+   "prop_counts": {
+    "paper_scatter": 1,
+    "puddle": 1,
+    "toy_parts": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -3,
+    0,
+    3,
+    6
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0,
+   "preview": "previews/corridors/C01_Forest_Gate_Path_interior.png"
+  },
+  {
+   "id": "C02",
+   "name": "Lot Service Passage",
+   "chapter": 1,
+   "theme": "Lot Service Passage - abandoned security route",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "concrete_dirty",
+   "placed": 3,
+   "skipped": 0,
+   "prop_counts": {
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "paper_scatter": 1
+   },
+   "signs": 2,
+   "flicker": false,
+   "lights": 3,
+   "rect_m": [
+    25,
+    42,
+    33,
+    46
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.0,
+   "preview": "previews/corridors/C02_Lot_Service_Passage_interior.png"
+  },
+  {
+   "id": "C03",
+   "name": "Checkpoint Ramp Hall",
+   "chapter": 1,
+   "theme": "Checkpoint Ramp Hall - warning stripes and access control",
+   "band": "company_blue",
+   "stripe": "warning_yellow",
+   "floor": "dirty_teal",
+   "placed": 3,
+   "skipped": 0,
+   "prop_counts": {
+    "cardboard_box": 1,
+    "emergency_light": 1,
+    "keycard_reader": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    37,
+    52,
+    41,
+    60
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C03_Checkpoint_Ramp_Hall_interior.png"
+  },
+  {
+   "id": "C04",
+   "name": "Dock Access Tunnel",
+   "chapter": 1,
+   "theme": "Dock Access Tunnel - crates and hanging service cables",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "concrete_dirty",
+   "placed": 5,
+   "skipped": 0,
+   "prop_counts": {
+    "cardboard_box": 2,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "junction_box": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    3,
+    72,
+    13,
+    76
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C04_Dock_Access_Tunnel_interior.png"
+  },
+  {
+   "id": "C05",
+   "name": "Reception Back Hall",
+   "chapter": 1,
+   "theme": "Reception Back Hall - staff notices and filing",
+   "band": "company_blue",
+   "stripe": "cream",
+   "floor": "cream",
+   "placed": 3,
+   "skipped": 0,
+   "prop_counts": {
+    "broken_chair": 1,
+    "filing_cabinet": 1,
+    "paper_scatter": 1
+   },
+   "signs": 2,
+   "flicker": false,
+   "lights": 3,
+   "rect_m": [
+    -11,
+    86,
+    -7,
+    94
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C05_Reception_Back_Hall_interior.png"
+  },
+  {
+   "id": "C06",
+   "name": "Office Link Bridge",
+   "chapter": 1,
+   "theme": "Office Link Bridge - stained carpet and dead lights",
+   "band": "company_blue",
+   "stripe": "cream",
+   "floor": "dark_grey",
+   "placed": 2,
+   "skipped": 1,
+   "prop_counts": {
+    "hanging_cables": 1,
+    "paper_scatter": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -47,
+    106,
+    -37,
+    110
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C06_Office_Link_Bridge_interior.png"
+  },
+  {
+   "id": "C07",
+   "name": "Showroom Corridor",
+   "chapter": 2,
+   "theme": "Showroom Corridor - toy colour bands and dropped toys",
+   "band": "toy_yellow",
+   "stripe": "toy_blue",
+   "floor": "toy_blue",
+   "placed": 3,
+   "skipped": 0,
+   "prop_counts": {
+    "teddy_bear": 1,
+    "toy_doll": 1,
+    "toy_parts": 1
+   },
+   "signs": 0,
+   "flicker": false,
+   "lights": 3,
+   "rect_m": [
+    -67,
+    124,
+    -63,
+    130
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C07_Showroom_Corridor_interior.png"
+  },
+  {
+   "id": "C08",
+   "name": "Assembly Service Corridor",
+   "chapter": 2,
+   "theme": "Assembly Service Corridor - exposed pipes and controls",
+   "band": "toy_blue",
+   "stripe": "faded_yellow",
+   "floor": "concrete_dirty",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "broken_chair": 1,
+    "junction_box": 1,
+    "paper_scatter": 1,
+    "pipe_cluster": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -113,
+    148,
+    -105,
+    152
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0,
+   "preview": "previews/corridors/C08_Assembly_Service_Corridor_interior.png"
+  },
+  {
+   "id": "C09",
+   "name": "Packaging Ramp",
+   "chapter": 2,
+   "theme": "Packaging Ramp - cartons and yellow line",
+   "band": "toy_yellow",
+   "stripe": "toy_red",
+   "floor": "dark_grey",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "cardboard_box": 2,
+    "pallet_stack": 1,
+    "toy_parts": 1
+   },
+   "signs": 2,
+   "flicker": false,
+   "lights": 3,
+   "rect_m": [
+    -127,
+    100,
+    -123,
+    108
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0,
+   "preview": "previews/corridors/C09_Packaging_Ramp_interior.png"
+  },
+  {
+   "id": "C10",
+   "name": "Warehouse Transfer Hall",
+   "chapter": 2,
+   "theme": "Warehouse Transfer Hall - dark loading link",
+   "band": "company_blue",
+   "stripe": "faded_yellow",
+   "floor": "concrete_dirty",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "pallet_stack": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -173,
+    74,
+    -165,
+    78
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0,
+   "preview": "previews/corridors/C10_Warehouse_Transfer_Hall_interior.png"
+  },
+  {
+   "id": "C11",
+   "name": "Testing Wing Corridor",
+   "chapter": 2,
+   "theme": "Testing Wing Corridor - restricted trial route",
+   "band": "toy_green",
+   "stripe": "toy_red",
+   "floor": "toy_blue",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "broken_chair": 1,
+    "emergency_light": 1,
+    "toy_doll": 1,
+    "toy_parts": 1
+   },
+   "signs": 0,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -191,
+    94,
+    -187,
+    102
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C11_Testing_Wing_Corridor_interior.png"
+  },
+  {
+   "id": "C12",
+   "name": "Descent Stairwell",
+   "chapter": 3,
+   "theme": "Descent Stairwell - wet concrete, corroded rails and emergency red",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 3,
+   "skipped": 0,
+   "prop_counts": {
+    "emergency_light": 2,
+    "junction_box": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -245,
+    107,
+    -221,
+    127
+   ],
+   "z_floor": -9,
+   "z_ceil": 3.5,
+   "preview": "previews/corridors/C12_Descent_Stairwell_interior.png"
+  },
+  {
+   "id": "C13",
+   "name": "Power Station Corridor",
+   "chapter": 3,
+   "theme": "Power Station Corridor - switch conduits and red emergency bar",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "placed": 3,
+   "skipped": 1,
+   "prop_counts": {
+    "junction_box": 1,
+    "pipe_cluster": 1,
+    "puddle": 1
+   },
+   "signs": 0,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -269,
+    136,
+    -265,
+    144
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C13_Power_Station_Corridor_interior.png"
+  },
+  {
+   "id": "C14",
+   "name": "Pipe Junction",
+   "chapter": 3,
+   "theme": "Pipe Junction - leaking manifold and gauges",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "pipe_cluster": 1,
+    "pressure_gauge": 1,
+    "puddle": 1,
+    "valve_manifold": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -311,
+    160,
+    -303,
+    164
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.2,
+   "preview": "previews/corridors/C14_Pipe_Junction_interior.png"
+  },
+  {
+   "id": "C15",
+   "name": "Treatment Access",
+   "chapter": 3,
+   "theme": "Treatment Access - wet floor and stained teal walls",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "cardboard_box": 1,
+    "pipe_cluster": 1,
+    "puddle": 2
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -335,
+    132,
+    -331,
+    144
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.5,
+   "preview": "previews/corridors/C15_Treatment_Access_interior.png"
+  },
+  {
+   "id": "C16",
+   "name": "Flooded Passage",
+   "chapter": 3,
+   "theme": "Flooded Passage - standing water and corroded pipes",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "pipe_cluster": 1,
+    "puddle": 1,
+    "toy_parts": 1,
+    "valve_manifold": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -383,
+    116,
+    -375,
+    120
+   ],
+   "z_floor": -9,
+   "z_ceil": 4.2,
+   "preview": "previews/corridors/C16_Flooded_Passage_interior.png"
+  },
+  {
+   "id": "ELEV",
+   "name": "Cargo Elevator Shaft",
+   "chapter": 3,
+   "theme": "Cargo Elevator Shaft - hanging cables and red service bars",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "placed": 1,
+   "skipped": 0,
+   "prop_counts": {
+    "hanging_cables": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -395,
+    114,
+    -389,
+    122
+   ],
+   "z_floor": -21,
+   "z_ceil": -5.8,
+   "preview": "previews/corridors/ELEV_Cargo_Elevator_Shaft_interior.png"
+  },
+  {
+   "id": "PELEV",
+   "name": "Elevator Bottom Passage",
+   "chapter": 3,
+   "theme": "Elevator Bottom Passage - emergency exit and dropped stock",
+   "band": "company_blue",
+   "stripe": "warning_yellow",
+   "floor": "wet_floor",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "cardboard_box": 1,
+    "emergency_light": 1,
+    "puddle": 1,
+    "warning_board": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -399,
+    114,
+    -395,
+    122
+   ],
+   "z_floor": -21,
+   "z_ceil": -17.8,
+   "preview": "previews/corridors/PELEV_Elevator_Bottom_Passage_interior.png"
+  },
+  {
+   "id": "C18",
+   "name": "Storage Exit Passage",
+   "chapter": 3,
+   "theme": "Storage Exit Passage - sealed archive corridor",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 3,
+   "skipped": 0,
+   "prop_counts": {
+    "archive_box": 1,
+    "filing_cabinet": 1,
+    "paper_scatter": 1
+   },
+   "signs": 2,
+   "flicker": false,
+   "lights": 3,
+   "rect_m": [
+    -457,
+    118,
+    -447,
+    122
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5,
+   "preview": "previews/corridors/C18_Storage_Exit_Passage_interior.png"
+  },
+  {
+   "id": "C19",
+   "name": "Research Hallway",
+   "chapter": 4,
+   "theme": "Research Hallway - clean white, glass and cold blue",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "cold_white",
+   "placed": 3,
+   "skipped": 1,
+   "prop_counts": {
+    "junction_box": 1,
+    "lab_glassware": 1,
+    "paper_scatter": 1
+   },
+   "signs": 0,
+   "flicker": false,
+   "lights": 3,
+   "rect_m": [
+    -492,
+    140,
+    -488,
+    146
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5,
+   "preview": "previews/corridors/C19_Research_Hallway_interior.png"
+  },
+  {
+   "id": "C20",
+   "name": "Chamber Access",
+   "chapter": 4,
+   "theme": "Chamber Access - observation red and specimen warning",
+   "band": "hospital_green",
+   "stripe": "emergency_red",
+   "floor": "dark_grey",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "emergency_light": 1,
+    "lab_glassware": 1,
+    "puddle": 1,
+    "warning_board": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -520,
+    163,
+    -512,
+    167
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5,
+   "preview": "previews/corridors/C20_Chamber_Access_interior.png"
+  },
+  {
+   "id": "C21",
+   "name": "Medical Corridor",
+   "chapter": 4,
+   "theme": "Medical Corridor - hospital green, IV stands and cold light",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "cold_white",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "fire_extinguisher": 1,
+    "iv_stand": 1,
+    "lab_glassware": 1,
+    "paper_scatter": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -540,
+    142,
+    -536,
+    152
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5,
+   "preview": "previews/corridors/C21_Medical_Corridor_interior.png"
+  },
+  {
+   "id": "C22",
+   "name": "Archive Corridor",
+   "chapter": 4,
+   "theme": "Archive Corridor - blue glowing memory stacks",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 4,
+   "skipped": 0,
+   "prop_counts": {
+    "archive_box": 1,
+    "filing_cabinet": 1,
+    "hanging_cables": 1,
+    "paper_scatter": 1
+   },
+   "signs": 2,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -578,
+    124,
+    -570,
+    128
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5,
+   "preview": "previews/corridors/C22_Archive_Corridor_interior.png"
+  },
+  {
+   "id": "C23",
+   "name": "Core Antechamber",
+   "chapter": 4,
+   "theme": "Core Antechamber - hazard stripes and final warning",
+   "band": "dark_grey",
+   "stripe": "emergency_red",
+   "floor": "cold_white",
+   "placed": 3,
+   "skipped": 1,
+   "prop_counts": {
+    "hanging_cables": 1,
+    "junction_box": 1,
+    "pipe_cluster": 1
+   },
+   "signs": 0,
+   "flicker": true,
+   "lights": 3,
+   "rect_m": [
+    -597,
+    140,
+    -593,
+    152
+   ],
+   "z_floor": -21,
+   "z_ceil": -16.5,
+   "preview": "previews/corridors/C23_Core_Antechamber_interior.png"
+  }
+ ],
+ "secret_rooms": [
+  {
+   "id": "S01",
+   "name": "Office Storage Room",
+   "parent_area": "A06",
+   "chapter": 1,
+   "theme": "Whistleblower's filing cache",
+   "reason": "An office worker hid duplicate personnel files and a memo here before the evacuation.",
+   "story": "A dusty filing cache with a hidden memo and shift evidence under a single cold inspection lamp.",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "placed": 8,
+   "skipped": 0,
+   "hidden_document": 1,
+   "prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "filing_cabinet": 3,
+    "hanging_cables": 1,
+    "hidden_document": 1
+   },
+   "signs": 2,
+   "lights": 2,
+   "focal": [
+    -33.0,
+    124.0,
+    0.25
+   ],
+   "rect_m": [
+    -37,
+    120,
+    -29,
+    128
+   ],
+   "z_floor": 0,
+   "height": 3.5,
+   "preview": "previews/secrets/S01_Office_Storage_Room_interior.png"
+  },
+  {
+   "id": "S02",
+   "name": "Warehouse Vault",
+   "parent_area": "A10",
+   "chapter": 2,
+   "theme": "Smuggler's toy vault",
+   "reason": "Workers hid faulty toy batches and evidence of unsafe materials in a sealed warehouse vault.",
+   "story": "A hidden toy cache: pallets, a lone teddy and a smugglers' manifest under warm amber light.",
+   "band": "faded_yellow",
+   "stripe": "toy_red",
+   "floor": "dark_grey",
+   "placed": 9,
+   "skipped": 0,
+   "hidden_document": 1,
+   "prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "cardboard_box": 1,
+    "hidden_document": 1,
+    "pallet_stack": 2,
+    "teddy_bear": 1,
+    "toy_doll": 1,
+    "toy_parts": 1
+   },
+   "signs": 3,
+   "lights": 2,
+   "focal": [
+    -129.0,
+    43.2,
+    0.6
+   ],
+   "rect_m": [
+    -137,
+    38,
+    -121,
+    52
+   ],
+   "z_floor": 0,
+   "height": 4.5,
+   "preview": "previews/secrets/S02_Warehouse_Vault_interior.png"
+  },
+  {
+   "id": "S03",
+   "name": "Tunnel Shrine",
+   "parent_area": "A16",
+   "chapter": 3,
+   "theme": "Maintenance workers' shrine",
+   "reason": "Pipe crews left a small memorial for a lost colleague and a warning about the tunnel collapse.",
+   "story": "Lanterns, a valve gauge and personal offerings make a quiet shrine in the flooded tunnels.",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 11,
+   "skipped": 0,
+   "hidden_document": 1,
+   "prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "hidden_document": 1,
+    "paper_scatter": 1,
+    "pressure_gauge": 1,
+    "puddle": 1,
+    "shrine_lamp": 3,
+    "teddy_bear": 1,
+    "toy_parts": 1
+   },
+   "signs": 3,
+   "lights": 2,
+   "focal": [
+    -352.0,
+    95.8,
+    -8.5
+   ],
+   "rect_m": [
+    -359,
+    86,
+    -345,
+    104
+   ],
+   "z_floor": -9,
+   "height": 4.0,
+   "preview": "previews/secrets/S03_Tunnel_Shrine_interior.png"
+  },
+  {
+   "id": "S04",
+   "name": "Research File Room",
+   "parent_area": "A19",
+   "chapter": 4,
+   "theme": "Experiment 07 file room",
+   "reason": "Lead researchers duplicated the Experiment 07 records away from the main archive.",
+   "story": "A sealed file room with a lab console, specimen container and a hidden experiment report.",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 11,
+   "skipped": 0,
+   "hidden_document": 1,
+   "prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "experiment_container_blue": 1,
+    "filing_cabinet": 3,
+    "hanging_cables": 1,
+    "hidden_document": 1,
+    "lab_console": 1,
+    "lab_glassware": 1,
+    "paper_scatter": 1
+   },
+   "signs": 3,
+   "lights": 2,
+   "focal": [
+    -501.0,
+    97.5,
+    -20.0
+   ],
+   "rect_m": [
+    -507,
+    88,
+    -495,
+    106
+   ],
+   "z_floor": -21,
+   "height": 3.5,
+   "preview": "previews/secrets/S04_Research_File_Room_interior.png"
+  },
+  {
+   "id": "S05",
+   "name": "Archive Vault",
+   "parent_area": "A22",
+   "chapter": 4,
+   "theme": "Memory Archive vault",
+   "reason": "A protected backup of the NOVA TOYS memory archive survived here, away from the core purge.",
+   "story": "Blue glowing memory stacks, archive crates and a restricted backup terminal.",
+   "band": "hospital_green",
+   "stripe": "cold_white",
+   "floor": "dark_grey",
+   "placed": 12,
+   "skipped": 0,
+   "hidden_document": 1,
+   "prop_counts": {
+    "archive_box": 2,
+    "broken_chair": 1,
+    "experiment_container_blue": 1,
+    "filing_cabinet": 2,
+    "hanging_cables": 2,
+    "hidden_document": 1,
+    "memory_archive": 1,
+    "paper_scatter": 1,
+    "puddle": 1
+   },
+   "signs": 3,
+   "lights": 2,
+   "focal": [
+    -562.0,
+    101.0,
+    -19.5
+   ],
+   "rect_m": [
+    -570,
+    84,
+    -554,
+    110
+   ],
+   "z_floor": -21,
+   "height": 4.0,
+   "preview": "previews/secrets/S05_Archive_Vault_interior.png"
+  },
+  {
+   "id": "S06",
+   "name": "Core Alcove",
+   "parent_area": "A24",
+   "chapter": 4,
+   "theme": "Core technician's last post",
+   "reason": "A core technician left a final status log and emergency switch override before sealing the alcove.",
+   "story": "A cramped control nook with a switchboard, dead console and a final handwritten log.",
+   "band": "dark_grey",
+   "stripe": "emergency_red",
+   "floor": "cold_white",
+   "placed": 9,
+   "skipped": 0,
+   "hidden_document": 1,
+   "prop_counts": {
+    "archive_box": 1,
+    "broken_chair": 1,
+    "fire_extinguisher": 1,
+    "hanging_cables": 1,
+    "hidden_document": 1,
+    "machine_console": 1,
+    "paper_scatter": 1,
+    "shrine_lamp": 1,
+    "switchboard": 1
+   },
+   "signs": 3,
+   "lights": 2,
+   "focal": [
+    -572.0,
+    148.8,
+    -20.0
+   ],
+   "rect_m": [
+    -578,
+    142,
+    -566,
+    152
+   ],
+   "z_floor": -21,
+   "height": 4.0,
+   "preview": "previews/secrets/S06_Core_Alcove_interior.png"
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "PZ01",
+   "name": "Colour-Coded Security Access",
+   "concept": "Security checkpoint access panel",
+   "clue": "clue_board_sequence",
+   "clue_text": "Four colour tiles in order: blue, red, yellow, green. Paper pips count 1-4.",
+   "interaction": "Four large colour buttons on the access panel, left to right: blue, red, yellow, green.",
+   "solution": "Press blue, red, yellow, green.",
+   "locations": [
+    {
+     "area": "A03",
+     "area_name": "Security Checkpoint",
+     "role": "Puzzle setup",
+     "required": [
+      "access_panel",
+      "clue_board_sequence"
+     ],
+     "found_counts": {
+      "access_panel": 1,
+      "clue_board_sequence": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ01_Colour_Coded_Security_Access.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ01_Colour_Coded_Security_Access.png"
+   ]
+  },
+  {
+   "id": "PZ02",
+   "name": "Missing Fuse / Reception Bus",
+   "concept": "Reception fuse and electrical panel",
+   "clue": "fuse_panel + fuse_item",
+   "clue_text": "Fuse panel has six sockets; two are visibly empty. One spare fuse lies on the floor.",
+   "interaction": "Six fuse sockets on the panel and the loose fuse item on the floor in front.",
+   "solution": "Fit the fuse into the empty socket that matches the unlit bus indicator.",
+   "locations": [
+    {
+     "area": "A05",
+     "area_name": "Main Reception",
+     "role": "Puzzle setup",
+     "required": [
+      "fuse_panel",
+      "fuse_item",
+      "clue_board_sequence"
+     ],
+     "found_counts": {
+      "fuse_panel": 1,
+      "fuse_item": 1,
+      "clue_board_sequence": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ02_Missing_Fuse___Reception_Bus.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ02_Missing_Fuse___Reception_Bus.png"
+   ]
+  },
+  {
+   "id": "PZ03",
+   "name": "Toy Display Sequence",
+   "concept": "Toy showroom display order",
+   "clue": "clue_board_sequence",
+   "clue_text": "Four numbered colour tiles: blue, red, yellow, green. The display repeats the same four colours out of order.",
+   "interaction": "Four toy positions on the central display pedestal.",
+   "solution": "Rearrange the toys to blue, red, yellow, green.",
+   "locations": [
+    {
+     "area": "A07",
+     "area_name": "Toy Showroom",
+     "role": "Puzzle setup",
+     "required": [
+      "toy_display",
+      "clue_board_sequence"
+     ],
+     "found_counts": {
+      "toy_display": 1,
+      "clue_board_sequence": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ03_Toy_Display_Sequence.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ03_Toy_Display_Sequence.png"
+   ]
+  },
+  {
+   "id": "PZ04",
+   "name": "Assembly Machine Sequence",
+   "concept": "Assembly hall machine control order",
+   "clue": "clue_board_sequence",
+   "clue_text": "Numbered colour sequence board next to the control pedestal. Console has four matching buttons.",
+   "interaction": "Four colour buttons and lever on the machine console.",
+   "solution": "Start the line in order blue, red, yellow, green.",
+   "locations": [
+    {
+     "area": "A08",
+     "area_name": "Assembly Hall",
+     "role": "Puzzle setup",
+     "required": [
+      "machine_console",
+      "clue_board_sequence"
+     ],
+     "found_counts": {
+      "machine_console": 3,
+      "clue_board_sequence": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ04_Assembly_Machine_Sequence.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ04_Assembly_Machine_Sequence.png"
+   ]
+  },
+  {
+   "id": "PZ05",
+   "name": "Symbol and Box Matching",
+   "concept": "Packaging hall symbol/box match",
+   "clue": "clue_board_symbols",
+   "clue_text": "Board shows red square, blue circle, yellow triangle, green cross with order pips 1-4. Four boxes carry the same emblems.",
+   "interaction": "Four symbol boxes and the matching board at the packing station.",
+   "solution": "Place boxes in order red (square), blue (circle), yellow (triangle), green (cross).",
+   "locations": [
+    {
+     "area": "A09",
+     "area_name": "Packaging Hall",
+     "role": "Puzzle setup",
+     "required": [
+      "clue_board_symbols",
+      "symbol_box_red",
+      "symbol_box_blue",
+      "symbol_box_yellow",
+      "symbol_box_green"
+     ],
+     "found_counts": {
+      "clue_board_symbols": 1,
+      "symbol_box_red": 1,
+      "symbol_box_blue": 1,
+      "symbol_box_yellow": 1,
+      "symbol_box_green": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ05_Symbol_and_Box_Matching.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ05_Symbol_and_Box_Matching.png"
+   ]
+  },
+  {
+   "id": "PZ06",
+   "name": "Valve and Pressure Gauge",
+   "concept": "Maintenance workshop valve/pressure setup",
+   "clue": "clue_board_gauges",
+   "clue_text": "Three dials with coloured rims and needle angles: orange 30 deg, teal 0 deg, red 60 deg. Manifold wheels use the same colours.",
+   "interaction": "Three colour valve wheels and three gauges on the manifold, plus the large pressure gauge.",
+   "solution": "Set each valve until its gauge needle matches the clue board angle.",
+   "locations": [
+    {
+     "area": "A12",
+     "area_name": "Maintenance Workshop",
+     "role": "Puzzle setup",
+     "required": [
+      "valve_manifold",
+      "pressure_gauge",
+      "clue_board_gauges"
+     ],
+     "found_counts": {
+      "valve_manifold": 1,
+      "pressure_gauge": 1,
+      "clue_board_gauges": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ06_Valve_and_Pressure_Gauge.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ06_Valve_and_Pressure_Gauge.png"
+   ]
+  },
+  {
+   "id": "PZ07",
+   "name": "Power Switch Arrangement",
+   "concept": "Power station electrical switch order",
+   "clue": "clue_board_switches",
+   "clue_text": "Four coloured switch tiles with alternating lever direction and order pips 1-4: blue, orange, red, green.",
+   "interaction": "Four large lever switches on the switchboard, left to right blue, orange, red, green.",
+   "solution": "Throw the levers up/down in the order shown on the board.",
+   "locations": [
+    {
+     "area": "A13",
+     "area_name": "Power Station",
+     "role": "Puzzle setup",
+     "required": [
+      "switchboard",
+      "clue_board_switches"
+     ],
+     "found_counts": {
+      "switchboard": 1,
+      "clue_board_switches": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ07_Power_Switch_Arrangement.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ07_Power_Switch_Arrangement.png"
+   ]
+  },
+  {
+   "id": "PZ08",
+   "name": "Experiment ID and Archive Access",
+   "concept": "Research wing experiment identification and memory archive access",
+   "clue": "clue_board_experiment",
+   "clue_text": "Three specimen tubes: green, blue, red; blue is highlighted.",
+   "interaction": "Research lab console, three specimen containers, then the memory archive terminal in A22.",
+   "solution": "Identify blue in A19, then confirm blue at the A22 memory archive terminal.",
+   "locations": [
+    {
+     "area": "A19",
+     "area_name": "Research Wing",
+     "role": "Experiment identification",
+     "required": [
+      "lab_console",
+      "clue_board_experiment",
+      "experiment_container",
+      "experiment_container_blue",
+      "experiment_container_red"
+     ],
+     "found_counts": {
+      "lab_console": 1,
+      "clue_board_experiment": 1,
+      "experiment_container": 1,
+      "experiment_container_blue": 1,
+      "experiment_container_red": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ08_A19_Experiment_identification.png"
+     ]
+    },
+    {
+     "area": "A22",
+     "area_name": "Memory Archive",
+     "role": "Memory archive access",
+     "required": [
+      "memory_archive",
+      "lab_console",
+      "clue_board_experiment"
+     ],
+     "found_counts": {
+      "memory_archive": 1,
+      "lab_console": 1,
+      "clue_board_experiment": 1
+     },
+     "missing": [],
+     "preview": [
+      "PZ08_A22_Memory_archive_access.png"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ08_A19_Experiment_identification.png"
+   ]
+  }
+ ],
+ "assets": {
+  "count": 50,
+  "tris_lod0_total": 8628,
+  "tris_lod1_total": 4314,
+  "tris_lod2_total": 2132,
+  "fbx_bytes_total": 1507688,
+  "tri_reduction_lod1_pct": 50.0,
+  "tri_reduction_lod2_pct": 75.3,
+  "unique_materials": [
+   "U_cardboard",
+   "U_company_blue",
+   "U_cream",
+   "U_dark_grey",
+   "U_em_amber",
+   "U_em_blue",
+   "U_em_green",
+   "U_em_red",
+   "U_emergency_red",
+   "U_glass",
+   "U_glass_dirty",
+   "U_paper",
+   "U_plastic_dark",
+   "U_rubber",
+   "U_rust",
+   "U_rust_orange",
+   "U_screen_blue",
+   "U_screen_green",
+   "U_steel",
+   "U_steel_blue",
+   "U_steel_dark",
+   "U_steel_white",
+   "U_teal",
+   "U_toy_blue",
+   "U_toy_green",
+   "U_toy_red",
+   "U_toy_yellow",
+   "U_water",
+   "U_wood"
+  ],
+  "assets": [
+   {
+    "asset": "SMU_access_panel",
+    "kind": "access_panel",
+    "category": "collidable",
+    "tris_lod0": 120,
+    "tris_lod1": 60,
+    "tris_lod2": 30,
+    "size_m": [
+     0.98,
+     0.43,
+     1.65
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_plastic_dark",
+     "U_screen_blue",
+     "U_toy_blue",
+     "U_toy_red",
+     "U_toy_yellow",
+     "U_toy_green",
+     "U_em_green",
+     "U_company_blue"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.78,
+      0.52,
+      0.22,
+      1.56
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_access_panel.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_access_panel_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_access_panel_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_archive_box",
+    "kind": "archive_box",
+    "category": "decor",
+    "tris_lod0": 48,
+    "tris_lod1": 24,
+    "tris_lod2": 12,
+    "size_m": [
+     0.53,
+     0.43,
+     0.41
+    ],
+    "materials": [
+     "U_cardboard",
+     "U_paper",
+     "U_cream"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_archive_box.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_archive_box_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_archive_box_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_broken_chair",
+    "kind": "broken_chair",
+    "category": "collidable",
+    "tris_lod0": 60,
+    "tris_lod1": 30,
+    "tris_lod2": 14,
+    "size_m": [
+     0.68,
+     0.66,
+     0.77
+    ],
+    "materials": [
+     "U_company_blue",
+     "U_steel_dark"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.3,
+      0.32,
+      0.32,
+      0.6
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_broken_chair.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_broken_chair_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_broken_chair_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_cardboard_box",
+    "kind": "cardboard_box",
+    "category": "collidable",
+    "tris_lod0": 60,
+    "tris_lod1": 30,
+    "tris_lod2": 14,
+    "size_m": [
+     0.72,
+     0.6,
+     0.52
+    ],
+    "materials": [
+     "U_cardboard",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.25,
+      0.36,
+      0.3,
+      0.5
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_cardboard_box.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_cardboard_box_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_cardboard_box_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_ceiling_fan",
+    "kind": "ceiling_fan",
+    "category": "decor",
+    "tris_lod0": 200,
+    "tris_lod1": 100,
+    "tris_lod2": 50,
+    "size_m": [
+     1.9,
+     1.9,
+     0.6
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_steel",
+     "U_steel_blue",
+     "U_rubber"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_ceiling_fan.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_ceiling_fan_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_ceiling_fan_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_clue_board_experiment",
+    "kind": "clue_board_experiment",
+    "category": "collidable",
+    "tris_lod0": 336,
+    "tris_lod1": 168,
+    "tris_lod2": 84,
+    "size_m": [
+     1.7,
+     0.28,
+     1.9
+    ],
+    "materials": [
+     "U_dark_grey",
+     "U_steel_dark",
+     "U_paper",
+     "U_glass",
+     "U_em_green",
+     "U_em_blue",
+     "U_em_red"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.95,
+      0.9,
+      0.14,
+      1.9
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_clue_board_experiment.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_experiment_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_experiment_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_clue_board_gauges",
+    "kind": "clue_board_gauges",
+    "category": "collidable",
+    "tris_lod0": 408,
+    "tris_lod1": 204,
+    "tris_lod2": 102,
+    "size_m": [
+     1.7,
+     0.17,
+     1.9
+    ],
+    "materials": [
+     "U_dark_grey",
+     "U_steel_dark",
+     "U_paper",
+     "U_rust_orange",
+     "U_plastic_dark",
+     "U_teal",
+     "U_emergency_red"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.95,
+      0.9,
+      0.14,
+      1.9
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_clue_board_gauges.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_gauges_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_gauges_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_clue_board_sequence",
+    "kind": "clue_board_sequence",
+    "category": "collidable",
+    "tris_lod0": 264,
+    "tris_lod1": 132,
+    "tris_lod2": 66,
+    "size_m": [
+     1.7,
+     0.14,
+     1.9
+    ],
+    "materials": [
+     "U_dark_grey",
+     "U_steel_dark",
+     "U_paper",
+     "U_toy_blue",
+     "U_toy_red",
+     "U_toy_yellow",
+     "U_toy_green"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.95,
+      0.9,
+      0.14,
+      1.9
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_clue_board_sequence.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_sequence_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_sequence_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_clue_board_switches",
+    "kind": "clue_board_switches",
+    "category": "collidable",
+    "tris_lod0": 236,
+    "tris_lod1": 118,
+    "tris_lod2": 58,
+    "size_m": [
+     1.7,
+     0.15,
+     1.9
+    ],
+    "materials": [
+     "U_dark_grey",
+     "U_steel_dark",
+     "U_paper",
+     "U_toy_blue",
+     "U_steel",
+     "U_rust_orange",
+     "U_emergency_red",
+     "U_toy_green",
+     "U_em_amber"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.95,
+      0.9,
+      0.14,
+      1.9
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_clue_board_switches.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_switches_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_switches_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_clue_board_symbols",
+    "kind": "clue_board_symbols",
+    "category": "collidable",
+    "tris_lod0": 344,
+    "tris_lod1": 172,
+    "tris_lod2": 86,
+    "size_m": [
+     1.7,
+     0.15,
+     1.9
+    ],
+    "materials": [
+     "U_dark_grey",
+     "U_steel_dark",
+     "U_paper",
+     "U_toy_red",
+     "U_toy_blue",
+     "U_toy_yellow",
+     "U_toy_green"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.95,
+      0.9,
+      0.14,
+      1.9
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_clue_board_symbols.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_symbols_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_symbols_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_computer_workstation",
+    "kind": "computer_workstation",
+    "category": "collidable",
+    "tris_lod0": 172,
+    "tris_lod1": 86,
+    "tris_lod2": 42,
+    "size_m": [
+     1.8,
+     0.8,
+     1.22
+    ],
+    "materials": [
+     "U_wood",
+     "U_steel_dark",
+     "U_steel",
+     "U_screen_blue",
+     "U_plastic_dark",
+     "U_paper",
+     "U_em_blue",
+     "U_cream"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.48,
+      0.95,
+      0.45,
+      0.96
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_computer_workstation.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_computer_workstation_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_computer_workstation_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_crt_monitor",
+    "kind": "crt_monitor",
+    "category": "collidable",
+    "tris_lod0": 60,
+    "tris_lod1": 30,
+    "tris_lod2": 14,
+    "size_m": [
+     0.52,
+     0.53,
+     0.71
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_steel",
+     "U_screen_green",
+     "U_plastic_dark",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.35,
+      0.35,
+      0.28,
+      0.7
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_crt_monitor.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_crt_monitor_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_crt_monitor_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_emergency_light",
+    "kind": "emergency_light",
+    "category": "decor",
+    "tris_lod0": 108,
+    "tris_lod1": 54,
+    "tris_lod2": 26,
+    "size_m": [
+     0.6,
+     0.17,
+     0.22
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_em_red"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_emergency_light.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_emergency_light_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_emergency_light_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_employee_board",
+    "kind": "employee_board",
+    "category": "collidable",
+    "tris_lod0": 192,
+    "tris_lod1": 96,
+    "tris_lod2": 48,
+    "size_m": [
+     1.7,
+     0.12,
+     1.9
+    ],
+    "materials": [
+     "U_wood",
+     "U_steel_dark",
+     "U_emergency_red",
+     "U_paper",
+     "U_toy_red",
+     "U_cream",
+     "U_toy_yellow"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.95,
+      0.9,
+      0.14,
+      1.9
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_employee_board.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_employee_board_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_employee_board_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_experiment_container",
+    "kind": "experiment_container",
+    "category": "collidable",
+    "tris_lod0": 304,
+    "tris_lod1": 152,
+    "tris_lod2": 76,
+    "size_m": [
+     1.32,
+     1.32,
+     2.51
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_glass_dirty",
+     "U_em_green",
+     "U_rust",
+     "U_rust_orange",
+     "U_steel",
+     "U_paper",
+     "U_em_amber"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      1.15,
+      0.66,
+      0.66,
+      2.3
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_experiment_container.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_experiment_container_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_experiment_container_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_experiment_container_blue",
+    "kind": "experiment_container_blue",
+    "category": "collidable",
+    "tris_lod0": 304,
+    "tris_lod1": 152,
+    "tris_lod2": 76,
+    "size_m": [
+     1.32,
+     1.32,
+     2.51
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_glass_dirty",
+     "U_em_blue",
+     "U_rust",
+     "U_rust_orange",
+     "U_steel",
+     "U_paper",
+     "U_em_amber"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      1.15,
+      0.66,
+      0.66,
+      2.3
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_experiment_container_blue.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_experiment_container_blue_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_experiment_container_blue_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_experiment_container_red",
+    "kind": "experiment_container_red",
+    "category": "collidable",
+    "tris_lod0": 304,
+    "tris_lod1": 152,
+    "tris_lod2": 76,
+    "size_m": [
+     1.32,
+     1.32,
+     2.51
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_glass_dirty",
+     "U_em_red",
+     "U_rust",
+     "U_rust_orange",
+     "U_steel",
+     "U_paper",
+     "U_em_amber"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      1.15,
+      0.66,
+      0.66,
+      2.3
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_experiment_container_red.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_experiment_container_red_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_experiment_container_red_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_filing_cabinet",
+    "kind": "filing_cabinet",
+    "category": "collidable",
+    "tris_lod0": 156,
+    "tris_lod1": 78,
+    "tris_lod2": 38,
+    "size_m": [
+     0.8,
+     0.62,
+     1.75
+    ],
+    "materials": [
+     "U_dark_grey",
+     "U_steel_blue",
+     "U_steel_dark",
+     "U_paper",
+     "U_steel_white"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.9,
+      0.42,
+      0.3,
+      1.8
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_filing_cabinet.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_filing_cabinet_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_filing_cabinet_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_fire_extinguisher",
+    "kind": "fire_extinguisher",
+    "category": "collidable",
+    "tris_lod0": 108,
+    "tris_lod1": 54,
+    "tris_lod2": 26,
+    "size_m": [
+     0.38,
+     0.3,
+     0.8
+    ],
+    "materials": [
+     "U_emergency_red",
+     "U_steel_dark",
+     "U_steel",
+     "U_rubber",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.35,
+      0.2,
+      0.2,
+      0.7
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_fire_extinguisher.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_fire_extinguisher_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_fire_extinguisher_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_fuse_item",
+    "kind": "fuse_item",
+    "category": "decor",
+    "tris_lod0": 96,
+    "tris_lod1": 48,
+    "tris_lod2": 24,
+    "size_m": [
+     0.25,
+     0.12,
+     0.11
+    ],
+    "materials": [
+     "U_cream",
+     "U_steel",
+     "U_em_amber"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_fuse_item.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_fuse_item_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_fuse_item_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_fuse_panel",
+    "kind": "fuse_panel",
+    "category": "collidable",
+    "tris_lod0": 228,
+    "tris_lod1": 114,
+    "tris_lod2": 56,
+    "size_m": [
+     1.6,
+     0.47,
+     1.93
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_plastic_dark",
+     "U_cream",
+     "U_steel",
+     "U_rubber",
+     "U_em_green",
+     "U_em_amber",
+     "U_em_red",
+     "U_emergency_red",
+     "U_paper",
+     "U_rust_orange"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.98,
+      0.82,
+      0.22,
+      1.96
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_fuse_panel.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_fuse_panel_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_fuse_panel_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_glass_partition",
+    "kind": "glass_partition",
+    "category": "collidable",
+    "tris_lod0": 84,
+    "tris_lod1": 42,
+    "tris_lod2": 20,
+    "size_m": [
+     2.5,
+     0.14,
+     2.6
+    ],
+    "materials": [
+     "U_steel_white",
+     "U_glass_dirty",
+     "U_steel"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      1.3,
+      1.22,
+      0.1,
+      2.6
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_glass_partition.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_glass_partition_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_glass_partition_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_hanging_cables",
+    "kind": "hanging_cables",
+    "category": "decor",
+    "tris_lod0": 192,
+    "tris_lod1": 96,
+    "tris_lod2": 48,
+    "size_m": [
+     0.81,
+     0.29,
+     1.29
+    ],
+    "materials": [
+     "U_rust_orange",
+     "U_steel_dark",
+     "U_rubber"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_hanging_cables.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_hanging_cables_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_hanging_cables_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_hidden_document",
+    "kind": "hidden_document",
+    "category": "decor",
+    "tris_lod0": 48,
+    "tris_lod1": 24,
+    "tris_lod2": 12,
+    "size_m": [
+     0.34,
+     0.28,
+     0.07
+    ],
+    "materials": [
+     "U_cream",
+     "U_paper",
+     "U_em_amber"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_hidden_document.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_hidden_document_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_hidden_document_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_iv_stand",
+    "kind": "iv_stand",
+    "category": "decor",
+    "tris_lod0": 80,
+    "tris_lod1": 40,
+    "tris_lod2": 20,
+    "size_m": [
+     0.56,
+     0.45,
+     1.93
+    ],
+    "materials": [
+     "U_steel",
+     "U_glass_dirty",
+     "U_teal",
+     "U_cream"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_iv_stand.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_iv_stand_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_iv_stand_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_junction_box",
+    "kind": "junction_box",
+    "category": "decor",
+    "tris_lod0": 144,
+    "tris_lod1": 72,
+    "tris_lod2": 36,
+    "size_m": [
+     0.62,
+     0.37,
+     1.7
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_steel_blue",
+     "U_em_red",
+     "U_em_green",
+     "U_rust",
+     "U_rubber"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_junction_box.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_junction_box_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_junction_box_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_keycard_reader",
+    "kind": "keycard_reader",
+    "category": "decor",
+    "tris_lod0": 48,
+    "tris_lod1": 24,
+    "tris_lod2": 12,
+    "size_m": [
+     0.18,
+     0.11,
+     0.28
+    ],
+    "materials": [
+     "U_plastic_dark",
+     "U_rubber",
+     "U_em_red",
+     "U_em_green"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_keycard_reader.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_keycard_reader_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_keycard_reader_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_lab_console",
+    "kind": "lab_console",
+    "category": "collidable",
+    "tris_lod0": 252,
+    "tris_lod1": 126,
+    "tris_lod2": 62,
+    "size_m": [
+     1.9,
+     0.83,
+     1.57
+    ],
+    "materials": [
+     "U_steel_white",
+     "U_steel_dark",
+     "U_screen_blue",
+     "U_plastic_dark",
+     "U_steel",
+     "U_glass",
+     "U_toy_green",
+     "U_toy_blue",
+     "U_toy_red"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.6,
+      0.98,
+      0.42,
+      1.2
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_lab_console.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_lab_console_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_lab_console_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_lab_glassware",
+    "kind": "lab_glassware",
+    "category": "decor",
+    "tris_lod0": 180,
+    "tris_lod1": 90,
+    "tris_lod2": 44,
+    "size_m": [
+     1.0,
+     0.55,
+     0.36
+    ],
+    "materials": [
+     "U_steel",
+     "U_glass",
+     "U_toy_green",
+     "U_toy_blue",
+     "U_toy_red"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_lab_glassware.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_lab_glassware_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_lab_glassware_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_machine_console",
+    "kind": "machine_console",
+    "category": "collidable",
+    "tris_lod0": 156,
+    "tris_lod1": 78,
+    "tris_lod2": 38,
+    "size_m": [
+     1.45,
+     0.75,
+     1.5
+    ],
+    "materials": [
+     "U_steel_blue",
+     "U_plastic_dark",
+     "U_steel_dark",
+     "U_screen_blue",
+     "U_toy_blue",
+     "U_toy_red",
+     "U_toy_yellow",
+     "U_toy_green",
+     "U_steel",
+     "U_emergency_red",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.6,
+      0.72,
+      0.4,
+      1.2
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_machine_console.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_machine_console_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_machine_console_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_medical_monitor",
+    "kind": "medical_monitor",
+    "category": "collidable",
+    "tris_lod0": 68,
+    "tris_lod1": 34,
+    "tris_lod2": 16,
+    "size_m": [
+     0.52,
+     0.5,
+     1.74
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_steel",
+     "U_steel_white",
+     "U_screen_green",
+     "U_em_red"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.85,
+      0.3,
+      0.22,
+      1.7
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_medical_monitor.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_medical_monitor_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_medical_monitor_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_memory_archive",
+    "kind": "memory_archive",
+    "category": "collidable",
+    "tris_lod0": 136,
+    "tris_lod1": 68,
+    "tris_lod2": 34,
+    "size_m": [
+     1.87,
+     1.14,
+     2.51
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_em_blue",
+     "U_screen_blue",
+     "U_steel",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      1.15,
+      0.56,
+      0.42,
+      2.3
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_memory_archive.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_memory_archive_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_memory_archive_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_pallet_stack",
+    "kind": "pallet_stack",
+    "category": "collidable",
+    "tris_lod0": 192,
+    "tris_lod1": 96,
+    "tris_lod2": 48,
+    "size_m": [
+     1.2,
+     1.0,
+     0.97
+    ],
+    "materials": [
+     "U_wood",
+     "U_cardboard",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.48,
+      0.64,
+      0.54,
+      0.96
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_pallet_stack.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_pallet_stack_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_pallet_stack_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_paper_scatter",
+    "kind": "paper_scatter",
+    "category": "decor",
+    "tris_lod0": 84,
+    "tris_lod1": 42,
+    "tris_lod2": 20,
+    "size_m": [
+     1.01,
+     0.7,
+     0.01
+    ],
+    "materials": [
+     "U_paper",
+     "U_cream"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_paper_scatter.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_paper_scatter_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_paper_scatter_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_pressure_gauge",
+    "kind": "pressure_gauge",
+    "category": "collidable",
+    "tris_lod0": 316,
+    "tris_lod1": 158,
+    "tris_lod2": 78,
+    "size_m": [
+     0.82,
+     0.48,
+     2.38
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_teal",
+     "U_rust",
+     "U_rust_orange",
+     "U_paper",
+     "U_emergency_red"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.98,
+      0.26,
+      0.2,
+      1.96
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_pressure_gauge.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_pressure_gauge_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_pressure_gauge_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_puddle",
+    "kind": "puddle",
+    "category": "decor",
+    "tris_lod0": 64,
+    "tris_lod1": 32,
+    "tris_lod2": 16,
+    "size_m": [
+     1.18,
+     0.84,
+     0.01
+    ],
+    "materials": [
+     "U_water"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_puddle.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_puddle_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_puddle_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_security_camera",
+    "kind": "security_camera",
+    "category": "decor",
+    "tris_lod0": 80,
+    "tris_lod1": 40,
+    "tris_lod2": 20,
+    "size_m": [
+     0.17,
+     0.69,
+     0.21
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_steel",
+     "U_steel_white",
+     "U_plastic_dark",
+     "U_em_red"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_security_camera.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_security_camera_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_security_camera_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_showroom_display",
+    "kind": "showroom_display",
+    "category": "collidable",
+    "tris_lod0": 220,
+    "tris_lod1": 110,
+    "tris_lod2": 54,
+    "size_m": [
+     2.04,
+     0.94,
+     1.7
+    ],
+    "materials": [
+     "U_cream",
+     "U_toy_yellow",
+     "U_company_blue",
+     "U_toy_red",
+     "U_toy_blue",
+     "U_toy_green",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.5,
+      1.05,
+      0.48,
+      1.0
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_showroom_display.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_showroom_display_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_showroom_display_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_shrine_lamp",
+    "kind": "shrine_lamp",
+    "category": "decor",
+    "tris_lod0": 116,
+    "tris_lod1": 58,
+    "tris_lod2": 28,
+    "size_m": [
+     0.3,
+     0.3,
+     0.5
+    ],
+    "materials": [
+     "U_rust",
+     "U_steel_dark",
+     "U_glass",
+     "U_em_green",
+     "U_rust_orange",
+     "U_steel"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_shrine_lamp.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_shrine_lamp_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_shrine_lamp_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_switchboard",
+    "kind": "switchboard",
+    "category": "collidable",
+    "tris_lod0": 336,
+    "tris_lod1": 168,
+    "tris_lod2": 84,
+    "size_m": [
+     2.0,
+     0.57,
+     2.0
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_plastic_dark",
+     "U_rust_orange",
+     "U_toy_blue",
+     "U_steel",
+     "U_emergency_red",
+     "U_toy_green",
+     "U_em_amber",
+     "U_em_green",
+     "U_em_red",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      1.0,
+      0.98,
+      0.24,
+      2.0
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_switchboard.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_switchboard_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_switchboard_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_symbol_box_blue",
+    "kind": "symbol_box_blue",
+    "category": "collidable",
+    "tris_lod0": 84,
+    "tris_lod1": 42,
+    "tris_lod2": 20,
+    "size_m": [
+     0.72,
+     0.61,
+     0.48
+    ],
+    "materials": [
+     "U_cardboard",
+     "U_toy_blue",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.25,
+      0.36,
+      0.3,
+      0.5
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_symbol_box_blue.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_blue_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_blue_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_symbol_box_green",
+    "kind": "symbol_box_green",
+    "category": "collidable",
+    "tris_lod0": 72,
+    "tris_lod1": 36,
+    "tris_lod2": 18,
+    "size_m": [
+     0.72,
+     0.61,
+     0.48
+    ],
+    "materials": [
+     "U_cardboard",
+     "U_toy_green",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.25,
+      0.36,
+      0.3,
+      0.5
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_symbol_box_green.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_green_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_green_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_symbol_box_red",
+    "kind": "symbol_box_red",
+    "category": "collidable",
+    "tris_lod0": 60,
+    "tris_lod1": 30,
+    "tris_lod2": 14,
+    "size_m": [
+     0.72,
+     0.61,
+     0.48
+    ],
+    "materials": [
+     "U_cardboard",
+     "U_toy_red",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.25,
+      0.36,
+      0.3,
+      0.5
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_symbol_box_red.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_red_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_red_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_symbol_box_yellow",
+    "kind": "symbol_box_yellow",
+    "category": "collidable",
+    "tris_lod0": 64,
+    "tris_lod1": 32,
+    "tris_lod2": 16,
+    "size_m": [
+     0.72,
+     0.63,
+     0.48
+    ],
+    "materials": [
+     "U_cardboard",
+     "U_toy_yellow",
+     "U_paper"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.25,
+      0.36,
+      0.3,
+      0.5
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_symbol_box_yellow.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_yellow_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_yellow_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_teddy_bear",
+    "kind": "teddy_bear",
+    "category": "decor",
+    "tris_lod0": 180,
+    "tris_lod1": 90,
+    "tris_lod2": 44,
+    "size_m": [
+     0.7,
+     0.27,
+     0.7
+    ],
+    "materials": [
+     "U_cardboard",
+     "U_cream",
+     "U_plastic_dark"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_teddy_bear.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_teddy_bear_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_teddy_bear_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_toy_display",
+    "kind": "toy_display",
+    "category": "collidable",
+    "tris_lod0": 244,
+    "tris_lod1": 122,
+    "tris_lod2": 60,
+    "size_m": [
+     2.44,
+     1.0,
+     1.07
+    ],
+    "materials": [
+     "U_cream",
+     "U_company_blue",
+     "U_toy_yellow",
+     "U_toy_blue",
+     "U_paper",
+     "U_toy_red",
+     "U_toy_green"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.36,
+      1.25,
+      0.52,
+      0.72
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_toy_display.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_toy_display_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_toy_display_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_toy_doll",
+    "kind": "toy_doll",
+    "category": "decor",
+    "tris_lod0": 156,
+    "tris_lod1": 78,
+    "tris_lod2": 38,
+    "size_m": [
+     0.5,
+     0.23,
+     0.73
+    ],
+    "materials": [
+     "U_toy_red",
+     "U_cream",
+     "U_plastic_dark"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_toy_doll.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_toy_doll_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_toy_doll_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_toy_parts",
+    "kind": "toy_parts",
+    "category": "decor",
+    "tris_lod0": 112,
+    "tris_lod1": 56,
+    "tris_lod2": 28,
+    "size_m": [
+     0.87,
+     0.71,
+     0.17
+    ],
+    "materials": [
+     "U_toy_red",
+     "U_toy_blue",
+     "U_toy_yellow",
+     "U_toy_green",
+     "U_cream"
+    ],
+    "collider_boxes": [],
+    "fbx": "assets_fbx/SMU_toy_parts.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_toy_parts_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_toy_parts_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_valve_manifold",
+    "kind": "valve_manifold",
+    "category": "collidable",
+    "tris_lod0": 668,
+    "tris_lod1": 334,
+    "tris_lod2": 166,
+    "size_m": [
+     2.3,
+     0.58,
+     1.78
+    ],
+    "materials": [
+     "U_steel_dark",
+     "U_rust_orange",
+     "U_steel",
+     "U_paper",
+     "U_plastic_dark",
+     "U_teal",
+     "U_emergency_red",
+     "U_rust"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.88,
+      1.15,
+      0.22,
+      1.76
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_valve_manifold.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_valve_manifold_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_valve_manifold_LOD2.fbx"
+   },
+   {
+    "asset": "SMU_warning_board",
+    "kind": "warning_board",
+    "category": "collidable",
+    "tris_lod0": 84,
+    "tris_lod1": 42,
+    "tris_lod2": 20,
+    "size_m": [
+     1.15,
+     0.68,
+     1.13
+    ],
+    "materials": [
+     "U_plastic_dark",
+     "U_steel_dark",
+     "U_toy_yellow"
+    ],
+    "collider_boxes": [
+     [
+      0,
+      0,
+      0.55,
+      0.6,
+      0.28,
+      1.1
+     ]
+    ],
+    "fbx": "assets_fbx/SMU_warning_board.fbx",
+    "lod1": "assets_fbx_lod/LOD1/SMU_warning_board_LOD1.fbx",
+    "lod2": "assets_fbx_lod/LOD2/SMU_warning_board_LOD2.fbx"
+   }
+  ]
+ },
+ "validation": {
+  "checks": [
+   {
+    "check": "original 24 areas present in layout",
+    "ok": true,
+    "detail": "24 areas"
+   },
+   {
+    "check": "original 24 corridors present in layout",
+    "ok": true,
+    "detail": "24 corridors"
+   },
+   {
+    "check": "original 6 secret rooms present in layout",
+    "ok": true,
+    "detail": "6 secret rooms"
+   },
+   {
+    "check": "portal count unchanged",
+    "ok": true,
+    "detail": "53 portals"
+   },
+   {
+    "check": "upgraded area metrics complete",
+    "ok": true,
+    "detail": "24/24"
+   },
+   {
+    "check": "upgraded connector metrics complete",
+    "ok": true,
+    "detail": "4/4"
+   },
+   {
+    "check": "upgraded area blends complete",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "upgraded connector blends complete",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "area FBX exports complete",
+    "ok": true,
+    "detail": "24 files"
+   },
+   {
+    "check": "connector FBX exports complete",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "50 modular assets in manifest",
+    "ok": true,
+    "detail": "50 assets"
+   },
+   {
+    "check": "all asset LOD0/LOD1/LOD2 FBX files exist",
+    "ok": true,
+    "detail": "all present"
+   },
+   {
+    "check": "PZ01 requirements present in A03",
+    "ok": true,
+    "detail": "2 objects found"
+   },
+   {
+    "check": "PZ02 requirements present in A05",
+    "ok": true,
+    "detail": "3 objects found"
+   },
+   {
+    "check": "PZ03 requirements present in A07",
+    "ok": true,
+    "detail": "2 objects found"
+   },
+   {
+    "check": "PZ04 requirements present in A08",
+    "ok": true,
+    "detail": "4 objects found"
+   },
+   {
+    "check": "PZ05 requirements present in A09",
+    "ok": true,
+    "detail": "5 objects found"
+   },
+   {
+    "check": "PZ06 requirements present in A12",
+    "ok": true,
+    "detail": "3 objects found"
+   },
+   {
+    "check": "PZ07 requirements present in A13",
+    "ok": true,
+    "detail": "2 objects found"
+   },
+   {
+    "check": "PZ08 requirements present in A19",
+    "ok": true,
+    "detail": "5 objects found"
+   },
+   {
+    "check": "PZ08 requirements present in A22",
+    "ok": true,
+    "detail": "3 objects found"
+   },
+   {
+    "check": "all 8 puzzle setups present with required objects",
+    "ok": true,
+    "detail": "PZ01-PZ08 OK"
+   },
+   {
+    "check": "8 physical puzzle previews rendered",
+    "ok": true,
+    "detail": "10 puzzle PNGs (PZ08 has two panels)"
+   },
+   {
+    "check": "S01 hidden_document placed",
+    "ok": true,
+    "detail": "1 present"
+   },
+   {
+    "check": "S02 hidden_document placed",
+    "ok": true,
+    "detail": "1 present"
+   },
+   {
+    "check": "S03 hidden_document placed",
+    "ok": true,
+    "detail": "1 present"
+   },
+   {
+    "check": "S04 hidden_document placed",
+    "ok": true,
+    "detail": "1 present"
+   },
+   {
+    "check": "S05 hidden_document placed",
+    "ok": true,
+    "detail": "1 present"
+   },
+   {
+    "check": "S06 hidden_document placed",
+    "ok": true,
+    "detail": "1 present"
+   },
+   {
+    "check": "point light budget <= 8 per area",
+    "ok": true,
+    "detail": "all areas <= 8"
+   },
+   {
+    "check": "optional decor skips accounted for (no puzzle props skipped)",
+    "ok": true,
+    "detail": "area skips 2, corridor skips 5"
+   }
+  ],
+  "all_passed": true,
+  "puzzle_requirement_pass": {
+   "PZ01": true,
+   "PZ02": true,
+   "PZ03": true,
+   "PZ04": true,
+   "PZ05": true,
+   "PZ06": true,
+   "PZ07": true,
+   "PZ08": true
+  },
+  "areas_over_8_point_lights": [],
+  "optional_skips": {
+   "areas": [
+    [
+     "A01",
+     2
+    ]
+   ],
+   "corridors": [
+    [
+     "C01",
+     1
+    ],
+    [
+     "C06",
+     1
+    ],
+    [
+     "C13",
+     1
+    ],
+    [
+     "C19",
+     1
+    ],
+    [
+     "C23",
+     1
+    ]
+   ],
+   "log": [
+    "[warn] A01 skipped fire_extinguisher anchor=E a=0.3 b=0.9",
+    "[warn] C01 skipped warning_board",
+    "[warn] C06 skipped broken_chair",
+    "[warn] C13 skipped warning_board",
+    "[warn] C19 skipped glass_partition",
+    "[warn] C23 skipped warning_board"
+   ]
+  },
+  "preview_counts": {
+   "areas": 24,
+   "corridors": 24,
+   "secrets": 6,
+   "puzzles": 10,
+   "world": 6,
+   "contact_sheets": 9
+  },
+  "preserved_original_gallery_zips": [
+   {
+    "file": "exports/final_previews/THE_FORGOTTEN_VISUAL_GALLERY_part1_areas_contact.zip",
+    "bytes": 21802447,
+    "sha256": "c7930a59739f82907cd578303e7c7fa0af7395883d306bbea0dd596c87b85c60"
+   },
+   {
+    "file": "exports/final_previews/THE_FORGOTTEN_VISUAL_GALLERY_part2_world_corridors_secrets.zip",
+    "bytes": 13217318,
+    "sha256": "c1a4502764a514c785d0297c9a0ce75e49ae9b2c245bfc52659c8bc39138c81a"
+   }
+  ],
+  "untested": [
+   "Unreal Engine 5.9 import / asset audit",
+   "UE baked lighting build",
+   "Android ARM64 build and device FPS"
+  ]
+ }
+}

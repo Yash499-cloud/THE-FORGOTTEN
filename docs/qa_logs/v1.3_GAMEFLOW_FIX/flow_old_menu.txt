@@ -1,0 +1,14 @@
+[05:31:07.490] t=0.49 scene=none state=IDLE | APP_START | version=1.3.0 godot=4.3-stable (official) os=Linux model=GenericDevice renderer=unknown adapter= viewport=(1280, 1280) window=(0, 0) userdir=/root/.local/share/godot/app_userdata/THE FORGOTTEN/ args=["--qa-mode=menu"]
+[05:31:08.736] t=0.74 scene=MainMenu state=IDLE | MAIN_MENU_READY | save=false continue_enabled=false args=["--qa-mode=menu", "--no-capture", "--fresh-settings"]
+[05:31:08.848] t=0.85 scene=MainMenu state=IDLE | NEW_GAME_CLICK | New Game button pressed; busy=false has_save=false
+[05:31:08.849] t=0.85 scene=MainMenu state=IDLE | NEW_GAME_START | menu _start_new_game: awaiting Game.start_new_game
+[05:31:08.849] t=0.85 scene=MainMenu state=IDLE | NEW_GAME_CALLBACK | start_new_game entered
+[05:31:08.849] t=0.85 scene=MainMenu state=IDLE | SAVE_INIT_START | clearing previous save and resetting progress
+[05:31:08.849] t=0.85 scene=MainMenu state=IDLE | SAVE_INIT_DONE | save cleared; chapter=1 room=A01
+[05:31:08.849] t=0.85 scene=MainMenu state=STARTING | SCENE_LOAD_START | path=res://Scenes/Cinematic/OpeningCinematic.tscn target_state=OPENING fade=0.40s
+[05:31:08.956] t=0.96 scene=MainMenu state=STARTING | SCENE_LOAD_MS | res://Scenes/Cinematic/OpeningCinematic.tscn load=93 ms
+[05:31:08.956] t=0.96 scene=MainMenu state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Cinematic/OpeningCinematic.tscn in 107 ms
+[05:31:08.033] t=1.03 scene=none state=OPENING | OPENING_READY ok | duration=21.75 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 protag=true test=full_flow
+[05:31:08.033] t=1.03 scene=OpeningCinematic state=OPENING | SCENE_SWAPPED | old=MainMenu new=OpeningCinematic total=184 ms
+[05:31:08.047] t=1.05 scene=OpeningCinematic state=OPENING | OPENING_START ok | t=0.00 cam_current=true viewport_cam=CinematicCamera viewport=(1280, 1280) is_inside_tree=true
+[05:31:08.062] t=1.06 scene=OpeningCinematic state=OPENING | SCENE_CHANGE_DONE | scene=OpeningCinematic state=OPENING loading=107 ms total=213 ms

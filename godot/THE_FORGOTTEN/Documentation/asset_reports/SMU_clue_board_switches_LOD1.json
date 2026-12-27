@@ -1,0 +1,56 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_switches_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_clue_board_switches_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 102,
+ "vertices": 93,
+ "materials": [
+  "U_dark_grey",
+  "U_steel_dark",
+  "U_paper",
+  "U_toy_blue",
+  "U_steel",
+  "U_rust_orange",
+  "U_emergency_red",
+  "U_toy_green",
+  "U_em_amber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -0.85,
+  4.9159,
+  -0.0
+ ],
+ "bounds_max": [
+  0.85,
+  5.07,
+  1.9
+ ],
+ "nodes": [
+  {
+   "name": "SMU_clue_board_switches_LOD1",
+   "tris": 102,
+   "materials": [
+    "U_dark_grey",
+    "U_steel_dark",
+    "U_paper",
+    "U_toy_blue",
+    "U_steel",
+    "U_rust_orange",
+    "U_emergency_red",
+    "U_toy_green",
+    "U_em_amber"
+   ]
+  }
+ ],
+ "material_count": 9,
+ "size": [
+  1.7,
+  0.1541,
+  1.9
+ ],
+ "glb_bytes": 16672
+}

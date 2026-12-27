@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_filing_cabinet_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_filing_cabinet_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 60,
+ "vertices": 65,
+ "materials": [
+  "U_dark_grey",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_paper",
+  "U_steel_white"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.6,
+  9.6733,
+  0.005
+ ],
+ "bounds_max": [
+  4.4,
+  10.275,
+  1.755
+ ],
+ "nodes": [
+  {
+   "name": "SMU_filing_cabinet_LOD1",
+   "tris": 60,
+   "materials": [
+    "U_dark_grey",
+    "U_steel_blue",
+    "U_steel_dark",
+    "U_paper",
+    "U_steel_white"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.8,
+  0.6017,
+  1.75
+ ],
+ "glb_bytes": 9396
+}

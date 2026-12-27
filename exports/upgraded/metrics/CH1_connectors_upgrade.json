@@ -1,0 +1,231 @@
+{
+ "chapter": 1,
+ "rooms": [
+  {
+   "id": "C01",
+   "name": "Forest Gate Path",
+   "type": "corridor",
+   "theme": "Forest Gate Path - overgrown entrance",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "wet_floor",
+   "placed": 3,
+   "skipped": 1,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -3,
+    0,
+    3,
+    6
+   ],
+   "z_floor": 0,
+   "z_ceil": 5.0
+  },
+  {
+   "id": "C02",
+   "name": "Lot Service Passage",
+   "type": "corridor",
+   "theme": "Lot Service Passage - abandoned security route",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "concrete_dirty",
+   "placed": 3,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": false,
+   "rect": [
+    25,
+    42,
+    33,
+    46
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.0
+  },
+  {
+   "id": "C03",
+   "name": "Checkpoint Ramp Hall",
+   "type": "corridor",
+   "theme": "Checkpoint Ramp Hall - warning stripes and access control",
+   "band": "company_blue",
+   "stripe": "warning_yellow",
+   "floor": "dirty_teal",
+   "placed": 3,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    37,
+    52,
+    41,
+    60
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "C04",
+   "name": "Dock Access Tunnel",
+   "type": "corridor",
+   "theme": "Dock Access Tunnel - crates and hanging service cables",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "concrete_dirty",
+   "placed": 5,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    3,
+    72,
+    13,
+    76
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "C05",
+   "name": "Reception Back Hall",
+   "type": "corridor",
+   "theme": "Reception Back Hall - staff notices and filing",
+   "band": "company_blue",
+   "stripe": "cream",
+   "floor": "cream",
+   "placed": 3,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 3,
+   "flicker": false,
+   "rect": [
+    -11,
+    86,
+    -7,
+    94
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "C06",
+   "name": "Office Link Bridge",
+   "type": "corridor",
+   "theme": "Office Link Bridge - stained carpet and dead lights",
+   "band": "company_blue",
+   "stripe": "cream",
+   "floor": "dark_grey",
+   "placed": 2,
+   "skipped": 1,
+   "signs": 2,
+   "lights": 3,
+   "flicker": true,
+   "rect": [
+    -47,
+    106,
+    -37,
+    110
+   ],
+   "z_floor": 0,
+   "z_ceil": 4.5
+  },
+  {
+   "id": "S01",
+   "name": "Office Storage Room",
+   "type": "secret",
+   "theme": "Whistleblower's filing cache",
+   "reason": "An office worker hid duplicate personnel files and a memo here before the evacuation.",
+   "story": "A dusty filing cache with a hidden memo and shift evidence under a single cold inspection lamp.",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "floor": "dark_grey",
+   "placed": 8,
+   "skipped": 0,
+   "signs": 2,
+   "lights": 2,
+   "flicker": false,
+   "rect": [
+    -37,
+    120,
+    -29,
+    128
+   ],
+   "z_floor": 0,
+   "z_ceil": 3.5,
+   "focal": [
+    -33.0,
+    124.0,
+    0.25
+   ],
+   "parent_area": "A06",
+   "portal": {
+    "id": "P48",
+    "kind": "hidden",
+    "from": "A06",
+    "to": "S01",
+    "axis": "y",
+    "plane_m": 120,
+    "center_m": -33,
+    "gap_m": [
+     -33,
+     120
+    ],
+    "z_m": 0,
+    "width_m": 1.6,
+    "height_m": 2.4,
+    "ue_cm": {
+     "gap": [
+      -3300,
+      12000,
+      0
+     ],
+     "size": [
+      160,
+      240
+     ]
+    }
+   }
+  }
+ ],
+ "upgrade_objects": 143,
+ "upgrade_tris": 2988,
+ "total_tris": 5476,
+ "colliders_added": 13,
+ "collision_tris_added": 156,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_cold",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water"
+ ],
+ "fbx": "fbx/connectors/CH1_Connectors_upgraded.fbx",
+ "blend": "blend/connectors/CH1_Connectors_upgraded.blend",
+ "collision_fbx": "fbx/collision/COL_CH1_upgrade.fbx",
+ "build_s": 0.5
+}

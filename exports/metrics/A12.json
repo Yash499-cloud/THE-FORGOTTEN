@@ -1,0 +1,24 @@
+{
+ "id": "A12",
+ "name": "Maintenance Workshop",
+ "chapter": 2,
+ "style": "workshop",
+ "tris": 5180,
+ "collision_tris": 660,
+ "collision_boxes": 55,
+ "objects": 87,
+ "pillars": 7,
+ "props": 38,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 278828,
+ "collision_fbx_bytes": 16636,
+ "blend_bytes": 1258316,
+ "render_ms": 34193,
+ "render_exists": true,
+ "build_s": 34.3
+}

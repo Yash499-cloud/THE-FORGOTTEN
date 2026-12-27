@@ -1,0 +1,52 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_employee_board_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_employee_board_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 24,
+ "vertices": 56,
+ "materials": [
+  "U_wood",
+  "U_steel_dark",
+  "U_emergency_red",
+  "U_paper",
+  "U_toy_red",
+  "U_cream",
+  "U_toy_yellow"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  19.15,
+  4.951,
+  -0.0
+ ],
+ "bounds_max": [
+  20.85,
+  5.065,
+  1.9
+ ],
+ "nodes": [
+  {
+   "name": "SMU_employee_board_LOD2",
+   "tris": 24,
+   "materials": [
+    "U_wood",
+    "U_steel_dark",
+    "U_emergency_red",
+    "U_paper",
+    "U_toy_red",
+    "U_cream",
+    "U_toy_yellow"
+   ]
+  }
+ ],
+ "material_count": 7,
+ "size": [
+  1.7,
+  0.114,
+  1.9
+ ],
+ "glb_bytes": 8504
+}

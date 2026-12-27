@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_concrete_D.png" id="1_s5n7b"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_concrete_N.png" id="2_y76h8"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_concrete_R.png" id="3_nkjvn"]
+
+[resource]
+resource_name = "U_company_blue"
+albedo_color = Color(0.34, 0.53, 0.7, 1)
+albedo_texture = ExtResource("1_s5n7b")
+metallic = 0.15
+roughness = 0.4
+roughness_texture = ExtResource("3_nkjvn")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_scale = 1.15
+normal_texture = ExtResource("2_y76h8")
+texture_filter = 5

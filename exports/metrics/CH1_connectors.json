@@ -1,0 +1,19 @@
+{
+ "chapter": 1,
+ "connectors": [
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C06",
+  "S01"
+ ],
+ "tris": 2488,
+ "collision_tris": 852,
+ "collision_boxes": 71,
+ "objects": 122,
+ "fbx_bytes": 462716,
+ "collision_fbx_bytes": 17628,
+ "blend_bytes": 1523396
+}

@@ -1,0 +1,24 @@
+{
+ "id": "A08",
+ "name": "Assembly Hall",
+ "chapter": 2,
+ "style": "assembly",
+ "tris": 3384,
+ "collision_tris": 648,
+ "collision_boxes": 54,
+ "objects": 96,
+ "pillars": 6,
+ "props": 38,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 303708,
+ "collision_fbx_bytes": 16636,
+ "blend_bytes": 1286264,
+ "render_ms": 33145,
+ "render_exists": true,
+ "build_s": 33.3
+}

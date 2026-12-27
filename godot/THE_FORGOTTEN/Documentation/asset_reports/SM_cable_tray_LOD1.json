@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx_lod/LOD1/SM_cable_tray_LOD1.fbx",
+ "output": "/content/tf_out/glb/SM_cable_tray_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 28,
+ "vertices": 30,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  18.0,
+  -0.25,
+  -0.03
+ ],
+ "bounds_max": [
+  22.0,
+  0.25,
+  0.18
+ ],
+ "nodes": [
+  {
+   "name": "SM_cable_tray",
+   "tris": 28,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  4.0,
+  0.5,
+  0.21
+ ],
+ "glb_bytes": 3136
+}

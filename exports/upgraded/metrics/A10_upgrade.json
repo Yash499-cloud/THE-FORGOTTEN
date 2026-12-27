@@ -1,0 +1,83 @@
+{
+ "id": "A10",
+ "name": "Main Warehouse",
+ "chapter": 2,
+ "style": "warehouse",
+ "theme": "Main Warehouse - racking, lost stock and the hidden vault door",
+ "story": "Rows of racking hold toys that were never shipped. Cartons are torn open, a child's toy sits alone in the aisle, and the south wall hides a vault.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "faded_yellow",
+  "floor": "concrete_dirty"
+ },
+ "upgrade_objects": 57,
+ "upgrade_tris": 2952,
+ "base_tris": 9028,
+ "total_tris": 11980,
+ "base_objects": 151,
+ "colliders_added": 10,
+ "collision_tris_added": 120,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water",
+  "U_wood"
+ ],
+ "material_count": 26,
+ "signs": 4,
+ "placed_count": 26,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 22,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A10_0",
+  "flicker": true,
+  "mood": "Main Warehouse - racking, lost stock and the hidden vault door",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -163.5,
+   98.7,
+   3.9
+  ],
+  "target": [
+   -131.0,
+   76.0,
+   1.8
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A10_Warehouse_upgraded.fbx",
+ "blend": "blend/areas/A10_Warehouse.blend",
+ "preview": "previews/areas/A10_Warehouse_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A10_upgrade.fbx",
+ "build_s": 0.2
+}

@@ -1,0 +1,25 @@
+{
+ "id": "A11",
+ "name": "Toy Testing Arena",
+ "chapter": 2,
+ "style": "arena",
+ "tris": 3152,
+ "collision_tris": 576,
+ "collision_boxes": 48,
+ "objects": 72,
+ "pillars": 7,
+ "props": 31,
+ "lights": 6,
+ "materials": [
+  "concrete",
+  "metal",
+  "rubber"
+ ],
+ "material_count": 3,
+ "fbx_bytes": 236796,
+ "collision_fbx_bytes": 15996,
+ "blend_bytes": 1179584,
+ "render_ms": 37317,
+ "render_exists": true,
+ "build_s": 37.5
+}

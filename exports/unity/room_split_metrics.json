@@ -1,0 +1,758 @@
+{
+ "meta": {
+  "source": "exports/upgraded/blend/connectors/CHn_Connectors_upgraded.blend",
+  "method": "objects grouped by room id prefix or bounding-box centre; same FBX settings as upgraded export"
+ },
+ "rooms": {
+  "C05": {
+   "id": "C05",
+   "chapter": 1,
+   "file": "exports/unity/fbx/corridors/C05_Reception_Back_Hall_upgraded.fbx",
+   "objects": 37,
+   "tris": 694,
+   "bounds_min": [
+    -11.12,
+    85.83,
+    -0.3
+   ],
+   "bounds_max": [
+    -6.84,
+    94.17,
+    4.97
+   ],
+   "name": "Reception Back Hall",
+   "type": "corridor",
+   "rect": [
+    -11,
+    86,
+    -7,
+    94
+   ]
+  },
+  "S01": {
+   "id": "S01",
+   "chapter": 1,
+   "file": "exports/unity/fbx/secrets/S01_Office_Storage_Room_upgraded.fbx",
+   "objects": 46,
+   "tris": 1330,
+   "bounds_min": [
+    -37.12,
+    119.83,
+    -0.3
+   ],
+   "bounds_max": [
+    -28.88,
+    128.12,
+    3.74
+   ],
+   "name": "Office Storage Room",
+   "type": "secret",
+   "rect": [
+    -37,
+    120,
+    -29,
+    128
+   ]
+  },
+  "C03": {
+   "id": "C03",
+   "chapter": 1,
+   "file": "exports/unity/fbx/corridors/C03_Checkpoint_Ramp_Hall_upgraded.fbx",
+   "objects": 35,
+   "tris": 586,
+   "bounds_min": [
+    36.86,
+    51.83,
+    -0.3
+   ],
+   "bounds_max": [
+    41.12,
+    60.17,
+    4.97
+   ],
+   "name": "Checkpoint Ramp Hall",
+   "type": "corridor",
+   "rect": [
+    37,
+    52,
+    41,
+    60
+   ]
+  },
+  "C01": {
+   "id": "C01",
+   "chapter": 1,
+   "file": "exports/unity/fbx/corridors/C01_Forest_Gate_Path_upgraded.fbx",
+   "objects": 35,
+   "tris": 640,
+   "bounds_min": [
+    -3.12,
+    -0.17,
+    -0.3
+   ],
+   "bounds_max": [
+    3.12,
+    6.17,
+    5.47
+   ],
+   "name": "Forest Gate Path",
+   "type": "corridor",
+   "rect": [
+    -3,
+    0,
+    3,
+    6
+   ]
+  },
+  "C06": {
+   "id": "C06",
+   "chapter": 1,
+   "file": "exports/unity/fbx/corridors/C06_Office_Link_Bridge_upgraded.fbx",
+   "objects": 36,
+   "tris": 670,
+   "bounds_min": [
+    -47.17,
+    105.88,
+    -0.3
+   ],
+   "bounds_max": [
+    -36.83,
+    110.12,
+    4.97
+   ],
+   "name": "Office Link Bridge",
+   "type": "corridor",
+   "rect": [
+    -47,
+    106,
+    -37,
+    110
+   ]
+  },
+  "C02": {
+   "id": "C02",
+   "chapter": 1,
+   "file": "exports/unity/fbx/corridors/C02_Lot_Service_Passage_upgraded.fbx",
+   "objects": 37,
+   "tris": 598,
+   "bounds_min": [
+    24.83,
+    41.88,
+    -0.3
+   ],
+   "bounds_max": [
+    33.17,
+    46.25,
+    4.47
+   ],
+   "name": "Lot Service Passage",
+   "type": "corridor",
+   "rect": [
+    25,
+    42,
+    33,
+    46
+   ]
+  },
+  "C04": {
+   "id": "C04",
+   "chapter": 1,
+   "file": "exports/unity/fbx/corridors/C04_Dock_Access_Tunnel_upgraded.fbx",
+   "objects": 39,
+   "tris": 958,
+   "bounds_min": [
+    2.83,
+    71.78,
+    -0.85
+   ],
+   "bounds_max": [
+    13.17,
+    76.12,
+    4.97
+   ],
+   "name": "Dock Access Tunnel",
+   "type": "corridor",
+   "rect": [
+    3,
+    72,
+    13,
+    76
+   ]
+  },
+  "S02": {
+   "id": "S02",
+   "chapter": 2,
+   "file": "exports/unity/fbx/secrets/S02_Warehouse_Vault_upgraded.fbx",
+   "objects": 48,
+   "tris": 1504,
+   "bounds_min": [
+    -137.12,
+    37.88,
+    -0.3
+   ],
+   "bounds_max": [
+    -120.88,
+    52.17,
+    4.74
+   ],
+   "name": "Warehouse Vault",
+   "type": "secret",
+   "rect": [
+    -137,
+    38,
+    -121,
+    52
+   ]
+  },
+  "C10": {
+   "id": "C10",
+   "chapter": 2,
+   "file": "exports/unity/fbx/corridors/C10_Warehouse_Transfer_Hall_upgraded.fbx",
+   "objects": 38,
+   "tris": 754,
+   "bounds_min": [
+    -173.17,
+    73.88,
+    -0.3
+   ],
+   "bounds_max": [
+    -164.83,
+    78.12,
+    5.47
+   ],
+   "name": "Warehouse Transfer Hall",
+   "type": "corridor",
+   "rect": [
+    -173,
+    74,
+    -165,
+    78
+   ]
+  },
+  "C08": {
+   "id": "C08",
+   "chapter": 2,
+   "file": "exports/unity/fbx/corridors/C08_Assembly_Service_Corridor_upgraded.fbx",
+   "objects": 38,
+   "tris": 950,
+   "bounds_min": [
+    -113.17,
+    147.84,
+    -0.85
+   ],
+   "bounds_max": [
+    -104.83,
+    152.17,
+    5.47
+   ],
+   "name": "Assembly Service Corridor",
+   "type": "corridor",
+   "rect": [
+    -113,
+    148,
+    -105,
+    152
+   ]
+  },
+  "C11": {
+   "id": "C11",
+   "chapter": 2,
+   "file": "exports/unity/fbx/corridors/C11_Testing_Wing_Corridor_upgraded.fbx",
+   "objects": 36,
+   "tris": 826,
+   "bounds_min": [
+    -191.12,
+    93.83,
+    -0.3
+   ],
+   "bounds_max": [
+    -186.79,
+    102.17,
+    4.97
+   ],
+   "name": "Testing Wing Corridor",
+   "type": "corridor",
+   "rect": [
+    -191,
+    94,
+    -187,
+    102
+   ]
+  },
+  "C07": {
+   "id": "C07",
+   "chapter": 2,
+   "file": "exports/unity/fbx/corridors/C07_Showroom_Corridor_upgraded.fbx",
+   "objects": 35,
+   "tris": 838,
+   "bounds_min": [
+    -67.12,
+    123.83,
+    -0.3
+   ],
+   "bounds_max": [
+    -62.88,
+    130.17,
+    4.97
+   ],
+   "name": "Showroom Corridor",
+   "type": "corridor",
+   "rect": [
+    -67,
+    124,
+    -63,
+    130
+   ]
+  },
+  "C09": {
+   "id": "C09",
+   "chapter": 2,
+   "file": "exports/unity/fbx/corridors/C09_Packaging_Ramp_upgraded.fbx",
+   "objects": 38,
+   "tris": 818,
+   "bounds_min": [
+    -127.12,
+    99.83,
+    -0.3
+   ],
+   "bounds_max": [
+    -122.88,
+    108.17,
+    5.47
+   ],
+   "name": "Packaging Ramp",
+   "type": "corridor",
+   "rect": [
+    -127,
+    100,
+    -123,
+    108
+   ]
+  },
+  "C16": {
+   "id": "C16",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/C16_Flooded_Passage_upgraded.fbx",
+   "objects": 39,
+   "tris": 1518,
+   "bounds_min": [
+    -383.17,
+    115.7,
+    -9.3
+   ],
+   "bounds_max": [
+    -374.83,
+    120.18,
+    4.67
+   ],
+   "name": "Flooded Passage",
+   "type": "corridor",
+   "rect": [
+    -383,
+    116,
+    -375,
+    120
+   ]
+  },
+  "C12": {
+   "id": "C12",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/C12_Descent_Stairwell_upgraded.fbx",
+   "objects": 69,
+   "tris": 912,
+   "bounds_min": [
+    -245.17,
+    106.88,
+    -120.63
+   ],
+   "bounds_max": [
+    -194.65,
+    127.12,
+    3.74
+   ],
+   "name": "Descent Stairwell",
+   "type": "corridor",
+   "rect": [
+    -245,
+    107,
+    -221,
+    127
+   ]
+  },
+  "ELEV": {
+   "id": "ELEV",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/ELEV_Cargo_Elevator_Shaft_upgraded.fbx",
+   "objects": 33,
+   "tris": 656,
+   "bounds_min": [
+    -395.17,
+    113.88,
+    -21.3
+   ],
+   "bounds_max": [
+    -388.88,
+    122.12,
+    -5.56
+   ],
+   "name": "Cargo Elevator Shaft",
+   "type": "corridor",
+   "rect": [
+    -395,
+    114,
+    -389,
+    122
+   ]
+  },
+  "C18": {
+   "id": "C18",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/C18_Storage_Exit_Passage_upgraded.fbx",
+   "objects": 37,
+   "tris": 682,
+   "bounds_min": [
+    -457.17,
+    117.88,
+    -21.3
+   ],
+   "bounds_max": [
+    -446.83,
+    122.12,
+    -16.03
+   ],
+   "name": "Storage Exit Passage",
+   "type": "corridor",
+   "rect": [
+    -457,
+    118,
+    -447,
+    122
+   ]
+  },
+  "S03": {
+   "id": "S03",
+   "chapter": 3,
+   "file": "exports/unity/fbx/secrets/S03_Tunnel_Shrine_upgraded.fbx",
+   "objects": 50,
+   "tris": 1716,
+   "bounds_min": [
+    -359.12,
+    85.88,
+    -9.3
+   ],
+   "bounds_max": [
+    -344.88,
+    104.17,
+    -4.76
+   ],
+   "name": "Tunnel Shrine",
+   "type": "secret",
+   "rect": [
+    -359,
+    86,
+    -345,
+    104
+   ]
+  },
+  "C15": {
+   "id": "C15",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/C15_Treatment_Access_upgraded.fbx",
+   "objects": 39,
+   "tris": 998,
+   "bounds_min": [
+    -335.12,
+    131.83,
+    -9.3
+   ],
+   "bounds_max": [
+    -330.88,
+    144.17,
+    4.97
+   ],
+   "name": "Treatment Access",
+   "type": "corridor",
+   "rect": [
+    -335,
+    132,
+    -331,
+    144
+   ]
+  },
+  "C13": {
+   "id": "C13",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/C13_Power_Station_Corridor_upgraded.fbx",
+   "objects": 35,
+   "tris": 866,
+   "bounds_min": [
+    -269.12,
+    135.83,
+    -9.85
+   ],
+   "bounds_max": [
+    -264.82,
+    144.17,
+    4.97
+   ],
+   "name": "Power Station Corridor",
+   "type": "corridor",
+   "rect": [
+    -269,
+    136,
+    -265,
+    144
+   ]
+  },
+  "C14": {
+   "id": "C14",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/C14_Pipe_Junction_upgraded.fbx",
+   "objects": 38,
+   "tris": 1710,
+   "bounds_min": [
+    -311.17,
+    159.77,
+    -9.3
+   ],
+   "bounds_max": [
+    -302.83,
+    164.12,
+    4.67
+   ],
+   "name": "Pipe Junction",
+   "type": "corridor",
+   "rect": [
+    -311,
+    160,
+    -303,
+    164
+   ]
+  },
+  "PELEV": {
+   "id": "PELEV",
+   "chapter": 3,
+   "file": "exports/unity/fbx/corridors/PELEV_Elevator_Bottom_Passage_upgraded.fbx",
+   "objects": 48,
+   "tris": 574,
+   "bounds_min": [
+    -399.17,
+    113.88,
+    -21.3
+   ],
+   "bounds_max": [
+    -394.77,
+    122.12,
+    -17.56
+   ],
+   "name": "Elevator Bottom Passage",
+   "type": "corridor",
+   "rect": [
+    -399,
+    114,
+    -395,
+    122
+   ]
+  },
+  "C22": {
+   "id": "C22",
+   "chapter": 4,
+   "file": "exports/unity/fbx/corridors/C22_Archive_Corridor_upgraded.fbx",
+   "objects": 38,
+   "tris": 874,
+   "bounds_min": [
+    -578.17,
+    123.7,
+    -21.3
+   ],
+   "bounds_max": [
+    -569.83,
+    128.12,
+    -16.03
+   ],
+   "name": "Archive Corridor",
+   "type": "corridor",
+   "rect": [
+    -578,
+    124,
+    -570,
+    128
+   ]
+  },
+  "C20": {
+   "id": "C20",
+   "chapter": 4,
+   "file": "exports/unity/fbx/corridors/C20_Chamber_Access_upgraded.fbx",
+   "objects": 38,
+   "tris": 830,
+   "bounds_min": [
+    -520.17,
+    162.84,
+    -21.3
+   ],
+   "bounds_max": [
+    -511.83,
+    167.17,
+    -16.03
+   ],
+   "name": "Chamber Access",
+   "type": "corridor",
+   "rect": [
+    -520,
+    163,
+    -512,
+    167
+   ]
+  },
+  "C23": {
+   "id": "C23",
+   "chapter": 4,
+   "file": "exports/unity/fbx/corridors/C23_Core_Antechamber_upgraded.fbx",
+   "objects": 36,
+   "tris": 1142,
+   "bounds_min": [
+    -597.12,
+    139.83,
+    -21.85
+   ],
+   "bounds_max": [
+    -592.88,
+    152.17,
+    -16.03
+   ],
+   "name": "Core Antechamber",
+   "type": "corridor",
+   "rect": [
+    -597,
+    140,
+    -593,
+    152
+   ]
+  },
+  "S04": {
+   "id": "S04",
+   "chapter": 4,
+   "file": "exports/unity/fbx/secrets/S04_Research_File_Room_upgraded.fbx",
+   "objects": 50,
+   "tris": 2092,
+   "bounds_min": [
+    -507.12,
+    87.88,
+    -21.3
+   ],
+   "bounds_max": [
+    -494.88,
+    106.17,
+    -17.26
+   ],
+   "name": "Research File Room",
+   "type": "secret",
+   "rect": [
+    -507,
+    88,
+    -495,
+    106
+   ]
+  },
+  "C21": {
+   "id": "C21",
+   "chapter": 4,
+   "file": "exports/unity/fbx/corridors/C21_Medical_Corridor_upgraded.fbx",
+   "objects": 38,
+   "tris": 846,
+   "bounds_min": [
+    -540.12,
+    141.83,
+    -21.3
+   ],
+   "bounds_max": [
+    -535.88,
+    152.17,
+    -16.03
+   ],
+   "name": "Medical Corridor",
+   "type": "corridor",
+   "rect": [
+    -540,
+    142,
+    -536,
+    152
+   ]
+  },
+  "S06": {
+   "id": "S06",
+   "chapter": 4,
+   "file": "exports/unity/fbx/secrets/S06_Core_Alcove_upgraded.fbx",
+   "objects": 48,
+   "tris": 1604,
+   "bounds_min": [
+    -578.12,
+    141.88,
+    -21.3
+   ],
+   "bounds_max": [
+    -565.88,
+    152.17,
+    -16.76
+   ],
+   "name": "Core Alcove",
+   "type": "secret",
+   "rect": [
+    -578,
+    142,
+    -566,
+    152
+   ]
+  },
+  "S05": {
+   "id": "S05",
+   "chapter": 4,
+   "file": "exports/unity/fbx/secrets/S05_Archive_Vault_upgraded.fbx",
+   "objects": 51,
+   "tris": 1944,
+   "bounds_min": [
+    -570.12,
+    83.88,
+    -21.3
+   ],
+   "bounds_max": [
+    -553.88,
+    110.17,
+    -16.76
+   ],
+   "name": "Archive Vault",
+   "type": "secret",
+   "rect": [
+    -570,
+    84,
+    -554,
+    110
+   ]
+  },
+  "C19": {
+   "id": "C19",
+   "chapter": 4,
+   "file": "exports/unity/fbx/corridors/C19_Research_Hallway_upgraded.fbx",
+   "objects": 35,
+   "tris": 798,
+   "bounds_min": [
+    -492.12,
+    139.83,
+    -21.85
+   ],
+   "bounds_max": [
+    -487.82,
+    146.17,
+    -16.03
+   ],
+   "name": "Research Hallway",
+   "type": "corridor",
+   "rect": [
+    -492,
+    140,
+    -488,
+    146
+   ]
+  }
+ }
+}

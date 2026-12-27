@@ -1,0 +1,4983 @@
+{
+ "project": "THE FORGOTTEN",
+ "engine": "Unity 6 LTS",
+ "unity_version": "6000.3.10f1",
+ "pipeline": "URP",
+ "target": "Android ARM64",
+ "generated": "2026-12-22",
+ "source": "layout/world_layout.json + exports/placement + exports/upgraded (unchanged geometry)",
+ "coordinate_conversion": {
+  "source": "Z-up metres (Blender / UE layout)",
+  "unity": "Y-up left-handed metres",
+  "position": "unity_pos = [-x, z, -y]",
+  "yaw": "unity_rot_y = -rot_z_deg",
+  "note": "Unity FBX importer flips X for handedness, so imported FBX bounds already follow this rule."
+ },
+ "counts": {
+  "areas": 24,
+  "corridors": 24,
+  "secret_rooms": 6,
+  "portals": 53,
+  "puzzles": 8,
+  "scenes": 67
+ },
+ "scene_names": {
+  "boot": "Boot",
+  "chapters": {
+   "1": "Chapter01_TheArrival",
+   "2": "Chapter02_ThePlayground",
+   "3": "Chapter03_TheDescent",
+   "4": "Chapter04_TheForgottenTruth"
+  },
+  "areas": {
+   "A01": "Area_A01_Forgotten_Forest_Road",
+   "A02": "Area_A02_Abandoned_Parking_Lot",
+   "A03": "Area_A03_Security_Checkpoint",
+   "A04": "Area_A04_Loading_Dock",
+   "A05": "Area_A05_Main_Reception",
+   "A06": "Area_A06_Office_Wing",
+   "A07": "Area_A07_Toy_Showroom",
+   "A08": "Area_A08_Assembly_Hall",
+   "A09": "Area_A09_Packaging_Hall",
+   "A10": "Area_A10_Main_Warehouse",
+   "A11": "Area_A11_Toy_Testing_Arena",
+   "A12": "Area_A12_Maintenance_Workshop",
+   "A13": "Area_A13_Power_Station",
+   "A14": "Area_A14_Pipe_Network",
+   "A15": "Area_A15_Water_Treatment_Facility",
+   "A16": "Area_A16_Flooded_Tunnels",
+   "A17": "Area_A17_Cargo_Elevator",
+   "A18": "Area_A18_Underground_Storage",
+   "A19": "Area_A19_Research_Wing",
+   "A20": "Area_A20_Experiment_Chambers",
+   "A21": "Area_A21_Medical_Section",
+   "A22": "Area_A22_Memory_Archive",
+   "A23": "Area_A23_Security_Control_Center",
+   "A24": "Area_A24_The_Core"
+  },
+  "corridors": {
+   "C01": "Corridor_C01_Forest_Gate_Path",
+   "C02": "Corridor_C02_Lot_Service_Passage",
+   "C03": "Corridor_C03_Checkpoint_Ramp_Hall",
+   "C04": "Corridor_C04_Dock_Access_Tunnel",
+   "C05": "Corridor_C05_Reception_Back_Hall",
+   "C06": "Corridor_C06_Office_Link_Bridge",
+   "C07": "Corridor_C07_Showroom_Corridor",
+   "C08": "Corridor_C08_Assembly_Service_Corridor",
+   "C09": "Corridor_C09_Packaging_Ramp",
+   "C10": "Corridor_C10_Warehouse_Transfer_Hall",
+   "C11": "Corridor_C11_Testing_Wing_Corridor",
+   "C12": "Corridor_C12_Descent_Stairwell",
+   "C13": "Corridor_C13_Power_Station_Corridor",
+   "C14": "Corridor_C14_Pipe_Junction",
+   "C15": "Corridor_C15_Treatment_Access",
+   "C16": "Corridor_C16_Flooded_Passage",
+   "ELEV": "Corridor_ELEV_Cargo_Elevator_Shaft",
+   "PELEV": "Corridor_PELEV_Elevator_Bottom_Passage",
+   "C18": "Corridor_C18_Storage_Exit_Passage",
+   "C19": "Corridor_C19_Research_Hallway",
+   "C20": "Corridor_C20_Chamber_Access",
+   "C21": "Corridor_C21_Medical_Corridor",
+   "C22": "Corridor_C22_Archive_Corridor",
+   "C23": "Corridor_C23_Core_Antechamber"
+  },
+  "secret_rooms": {
+   "S01": "Secret_S01_Office_Storage_Room",
+   "S02": "Secret_S02_Warehouse_Vault",
+   "S03": "Secret_S03_Tunnel_Shrine",
+   "S04": "Secret_S04_Research_File_Room",
+   "S05": "Secret_S05_Archive_Vault",
+   "S06": "Secret_S06_Core_Alcove"
+  },
+  "puzzles": {
+   "PZ01": "Puzzle_PZ01_Colour_Coded_Security_Access",
+   "PZ02": "Puzzle_PZ02_Missing_Fuse_Reception_Bus",
+   "PZ03": "Puzzle_PZ03_Toy_Display_Sequence",
+   "PZ04": "Puzzle_PZ04_Assembly_Machine_Sequence",
+   "PZ05": "Puzzle_PZ05_Symbol_and_Box_Matching",
+   "PZ06": "Puzzle_PZ06_Valve_and_Pressure_Gauge",
+   "PZ07": "Puzzle_PZ07_Power_Switch_Arrangement",
+   "PZ08": "Puzzle_PZ08_Experiment_ID_and_Archive_Access"
+  }
+ },
+ "scenes": [
+  {
+   "name": "Boot",
+   "type": "persistent",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Boot.unity",
+   "chapter": 0,
+   "role": "Global scene: lighting settings, post volume, streaming controller, audio listener placeholders"
+  },
+  {
+   "name": "Chapter01_TheArrival",
+   "type": "chapter",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter01_TheArrival.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH1_upgrade.fbx",
+   "areas": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+   ],
+   "corridors": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+   ],
+   "secrets": [
+    "S01"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH1 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Chapter02_ThePlayground",
+   "type": "chapter",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter02_ThePlayground.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH2_upgrade.fbx",
+   "areas": [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12"
+   ],
+   "corridors": [
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+   ],
+   "secrets": [
+    "S02"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH2 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Chapter03_TheDescent",
+   "type": "chapter",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter03_TheDescent.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH3_upgrade.fbx",
+   "areas": [
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "corridors": [
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "ELEV",
+    "PELEV",
+    "C18"
+   ],
+   "secrets": [
+    "S03"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH3 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Chapter04_TheForgottenTruth",
+   "type": "chapter",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Chapter04_TheForgottenTruth.unity",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_CH4_upgrade.fbx",
+   "areas": [
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24"
+   ],
+   "corridors": [
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23"
+   ],
+   "secrets": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "role": "Chapter root; holds corridor collision mesh CH4 and chapter atmosphere anchors"
+  },
+  {
+   "name": "Area_A01_Forgotten_Forest_Road",
+   "type": "area",
+   "id": "A01",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A01_Forgotten_Forest_Road.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A01_Forest_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A01_upgrade.fbx",
+   "lights_key": "A01",
+   "additive": true,
+   "connected": [
+    "C01"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A02_Abandoned_Parking_Lot",
+   "type": "area",
+   "id": "A02",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A02_Abandoned_Parking_Lot.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A02_Parking_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A02_upgrade.fbx",
+   "lights_key": "A02",
+   "additive": true,
+   "connected": [
+    "C01",
+    "C02"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A03_Security_Checkpoint",
+   "type": "area",
+   "id": "A03",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A03_Security_Checkpoint.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A03_Checkpoint_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A03_upgrade.fbx",
+   "lights_key": "A03",
+   "additive": true,
+   "connected": [
+    "C02",
+    "C03"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A04_Loading_Dock",
+   "type": "area",
+   "id": "A04",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A04_Loading_Dock.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A04_Dock_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A04_upgrade.fbx",
+   "lights_key": "A04",
+   "additive": true,
+   "connected": [
+    "C03",
+    "C04"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A05_Main_Reception",
+   "type": "area",
+   "id": "A05",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A05_Main_Reception.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A05_Reception_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A05_upgrade.fbx",
+   "lights_key": "A05",
+   "additive": true,
+   "connected": [
+    "C04",
+    "C05"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A06_Office_Wing",
+   "type": "area",
+   "id": "A06",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A06_Office_Wing.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A06_Office_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A06_upgrade.fbx",
+   "lights_key": "A06",
+   "additive": true,
+   "connected": [
+    "C05",
+    "C06",
+    "S01"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "name": "Area_A07_Toy_Showroom",
+   "type": "area",
+   "id": "A07",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A07_Toy_Showroom.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A07_Showroom_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A07_upgrade.fbx",
+   "lights_key": "A07",
+   "additive": true,
+   "connected": [
+    "C06",
+    "C07"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A08_Assembly_Hall",
+   "type": "area",
+   "id": "A08",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A08_Assembly_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A08_Assembly_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A08_upgrade.fbx",
+   "lights_key": "A08",
+   "additive": true,
+   "connected": [
+    "C07",
+    "C08"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A09_Packaging_Hall",
+   "type": "area",
+   "id": "A09",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A09_Packaging_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A09_Packaging_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A09_upgrade.fbx",
+   "lights_key": "A09",
+   "additive": true,
+   "connected": [
+    "C08",
+    "C09"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A10_Main_Warehouse",
+   "type": "area",
+   "id": "A10",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A10_Main_Warehouse.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A10_Warehouse_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A10_upgrade.fbx",
+   "lights_key": "A10",
+   "additive": true,
+   "connected": [
+    "C09",
+    "C10",
+    "S02"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A11_Toy_Testing_Arena",
+   "type": "area",
+   "id": "A11",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A11_Toy_Testing_Arena.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A11_Arena_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A11_upgrade.fbx",
+   "lights_key": "A11",
+   "additive": true,
+   "connected": [
+    "C10",
+    "C11"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A12_Maintenance_Workshop",
+   "type": "area",
+   "id": "A12",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A12_Maintenance_Workshop.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A12_Workshop_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A12_upgrade.fbx",
+   "lights_key": "A12",
+   "additive": true,
+   "connected": [
+    "C11",
+    "C12"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "name": "Area_A13_Power_Station",
+   "type": "area",
+   "id": "A13",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A13_Power_Station.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A13_Power_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A13_upgrade.fbx",
+   "lights_key": "A13",
+   "additive": true,
+   "connected": [
+    "C12",
+    "C13"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A14_Pipe_Network",
+   "type": "area",
+   "id": "A14",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A14_Pipe_Network.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A14_Pipes_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A14_upgrade.fbx",
+   "lights_key": "A14",
+   "additive": true,
+   "connected": [
+    "C13",
+    "C14"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A15_Water_Treatment_Facility",
+   "type": "area",
+   "id": "A15",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A15_Water_Treatment_Facility.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A15_Water_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A15_upgrade.fbx",
+   "lights_key": "A15",
+   "additive": true,
+   "connected": [
+    "C14",
+    "C15"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A16_Flooded_Tunnels",
+   "type": "area",
+   "id": "A16",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A16_Flooded_Tunnels.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A16_Flooded_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A16_upgrade.fbx",
+   "lights_key": "A16",
+   "additive": true,
+   "connected": [
+    "C15",
+    "C16",
+    "S03"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A17_Cargo_Elevator",
+   "type": "area",
+   "id": "A17",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A17_Cargo_Elevator.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A17_Elevator_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A17_upgrade.fbx",
+   "lights_key": "A17",
+   "additive": true,
+   "connected": [
+    "C16",
+    "ELEV"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A18_Underground_Storage",
+   "type": "area",
+   "id": "A18",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A18_Underground_Storage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A18_Storage_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A18_upgrade.fbx",
+   "lights_key": "A18",
+   "additive": true,
+   "connected": [
+    "C18",
+    "PELEV"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "name": "Area_A19_Research_Wing",
+   "type": "area",
+   "id": "A19",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A19_Research_Wing.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A19_Research_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A19_upgrade.fbx",
+   "lights_key": "A19",
+   "additive": true,
+   "connected": [
+    "C18",
+    "C19",
+    "S04"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A20_Experiment_Chambers",
+   "type": "area",
+   "id": "A20",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A20_Experiment_Chambers.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A20_Chambers_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A20_upgrade.fbx",
+   "lights_key": "A20",
+   "additive": true,
+   "connected": [
+    "C19",
+    "C20"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A21_Medical_Section",
+   "type": "area",
+   "id": "A21",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A21_Medical_Section.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A21_Medical_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A21_upgrade.fbx",
+   "lights_key": "A21",
+   "additive": true,
+   "connected": [
+    "C20",
+    "C21"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A22_Memory_Archive",
+   "type": "area",
+   "id": "A22",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A22_Memory_Archive.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A22_Archive_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A22_upgrade.fbx",
+   "lights_key": "A22",
+   "additive": true,
+   "connected": [
+    "C21",
+    "C22",
+    "S05"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A23_Security_Control_Center",
+   "type": "area",
+   "id": "A23",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A23_Security_Control_Center.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A23_Control_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A23_upgrade.fbx",
+   "lights_key": "A23",
+   "additive": true,
+   "connected": [
+    "C22",
+    "C23"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Area_A24_The_Core",
+   "type": "area",
+   "id": "A24",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Area_A24_The_Core.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A24_Core_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A24_upgrade.fbx",
+   "lights_key": "A24",
+   "additive": true,
+   "connected": [
+    "C23",
+    "S06"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "name": "Corridor_C01_Forest_Gate_Path",
+   "type": "corridor",
+   "id": "C01",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C01_Forest_Gate_Path.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C01_Forest_Gate_Path_upgraded.fbx",
+   "lights_key": "C01",
+   "additive": true,
+   "connected": [
+    "A01",
+    "A02"
+   ]
+  },
+  {
+   "name": "Corridor_C02_Lot_Service_Passage",
+   "type": "corridor",
+   "id": "C02",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C02_Lot_Service_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C02_Lot_Service_Passage_upgraded.fbx",
+   "lights_key": "C02",
+   "additive": true,
+   "connected": [
+    "A02",
+    "A03"
+   ]
+  },
+  {
+   "name": "Corridor_C03_Checkpoint_Ramp_Hall",
+   "type": "corridor",
+   "id": "C03",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C03_Checkpoint_Ramp_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C03_Checkpoint_Ramp_Hall_upgraded.fbx",
+   "lights_key": "C03",
+   "additive": true,
+   "connected": [
+    "A03",
+    "A04"
+   ]
+  },
+  {
+   "name": "Corridor_C04_Dock_Access_Tunnel",
+   "type": "corridor",
+   "id": "C04",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C04_Dock_Access_Tunnel.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C04_Dock_Access_Tunnel_upgraded.fbx",
+   "lights_key": "C04",
+   "additive": true,
+   "connected": [
+    "A04",
+    "A05"
+   ]
+  },
+  {
+   "name": "Corridor_C05_Reception_Back_Hall",
+   "type": "corridor",
+   "id": "C05",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C05_Reception_Back_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C05_Reception_Back_Hall_upgraded.fbx",
+   "lights_key": "C05",
+   "additive": true,
+   "connected": [
+    "A05",
+    "A06"
+   ]
+  },
+  {
+   "name": "Corridor_C06_Office_Link_Bridge",
+   "type": "corridor",
+   "id": "C06",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C06_Office_Link_Bridge.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C06_Office_Link_Bridge_upgraded.fbx",
+   "lights_key": "C06",
+   "additive": true,
+   "connected": [
+    "A06",
+    "A07"
+   ]
+  },
+  {
+   "name": "Corridor_C07_Showroom_Corridor",
+   "type": "corridor",
+   "id": "C07",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C07_Showroom_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C07_Showroom_Corridor_upgraded.fbx",
+   "lights_key": "C07",
+   "additive": true,
+   "connected": [
+    "A07",
+    "A08"
+   ]
+  },
+  {
+   "name": "Corridor_C08_Assembly_Service_Corridor",
+   "type": "corridor",
+   "id": "C08",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C08_Assembly_Service_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C08_Assembly_Service_Corridor_upgraded.fbx",
+   "lights_key": "C08",
+   "additive": true,
+   "connected": [
+    "A08",
+    "A09"
+   ]
+  },
+  {
+   "name": "Corridor_C09_Packaging_Ramp",
+   "type": "corridor",
+   "id": "C09",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C09_Packaging_Ramp.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C09_Packaging_Ramp_upgraded.fbx",
+   "lights_key": "C09",
+   "additive": true,
+   "connected": [
+    "A09",
+    "A10"
+   ]
+  },
+  {
+   "name": "Corridor_C10_Warehouse_Transfer_Hall",
+   "type": "corridor",
+   "id": "C10",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C10_Warehouse_Transfer_Hall.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C10_Warehouse_Transfer_Hall_upgraded.fbx",
+   "lights_key": "C10",
+   "additive": true,
+   "connected": [
+    "A10",
+    "A11"
+   ]
+  },
+  {
+   "name": "Corridor_C11_Testing_Wing_Corridor",
+   "type": "corridor",
+   "id": "C11",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C11_Testing_Wing_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C11_Testing_Wing_Corridor_upgraded.fbx",
+   "lights_key": "C11",
+   "additive": true,
+   "connected": [
+    "A11",
+    "A12"
+   ]
+  },
+  {
+   "name": "Corridor_C12_Descent_Stairwell",
+   "type": "corridor",
+   "id": "C12",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C12_Descent_Stairwell.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C12_Descent_Stairwell_upgraded.fbx",
+   "lights_key": "C12",
+   "additive": true,
+   "connected": [
+    "A12",
+    "A13"
+   ]
+  },
+  {
+   "name": "Corridor_C13_Power_Station_Corridor",
+   "type": "corridor",
+   "id": "C13",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C13_Power_Station_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C13_Power_Station_Corridor_upgraded.fbx",
+   "lights_key": "C13",
+   "additive": true,
+   "connected": [
+    "A13",
+    "A14"
+   ]
+  },
+  {
+   "name": "Corridor_C14_Pipe_Junction",
+   "type": "corridor",
+   "id": "C14",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C14_Pipe_Junction.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C14_Pipe_Junction_upgraded.fbx",
+   "lights_key": "C14",
+   "additive": true,
+   "connected": [
+    "A14",
+    "A15"
+   ]
+  },
+  {
+   "name": "Corridor_C15_Treatment_Access",
+   "type": "corridor",
+   "id": "C15",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C15_Treatment_Access.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C15_Treatment_Access_upgraded.fbx",
+   "lights_key": "C15",
+   "additive": true,
+   "connected": [
+    "A15",
+    "A16"
+   ]
+  },
+  {
+   "name": "Corridor_C16_Flooded_Passage",
+   "type": "corridor",
+   "id": "C16",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C16_Flooded_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C16_Flooded_Passage_upgraded.fbx",
+   "lights_key": "C16",
+   "additive": true,
+   "connected": [
+    "A16",
+    "A17"
+   ]
+  },
+  {
+   "name": "Corridor_ELEV_Cargo_Elevator_Shaft",
+   "type": "corridor",
+   "id": "ELEV",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_ELEV_Cargo_Elevator_Shaft.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/ELEV_Cargo_Elevator_Shaft_upgraded.fbx",
+   "lights_key": "ELEV",
+   "additive": true,
+   "connected": [
+    "A17",
+    "PELEV"
+   ]
+  },
+  {
+   "name": "Corridor_PELEV_Elevator_Bottom_Passage",
+   "type": "corridor",
+   "id": "PELEV",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_PELEV_Elevator_Bottom_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/PELEV_Elevator_Bottom_Passage_upgraded.fbx",
+   "lights_key": "PELEV",
+   "additive": true,
+   "connected": [
+    "A18",
+    "ELEV"
+   ]
+  },
+  {
+   "name": "Corridor_C18_Storage_Exit_Passage",
+   "type": "corridor",
+   "id": "C18",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C18_Storage_Exit_Passage.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C18_Storage_Exit_Passage_upgraded.fbx",
+   "lights_key": "C18",
+   "additive": true,
+   "connected": [
+    "A18",
+    "A19"
+   ]
+  },
+  {
+   "name": "Corridor_C19_Research_Hallway",
+   "type": "corridor",
+   "id": "C19",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C19_Research_Hallway.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C19_Research_Hallway_upgraded.fbx",
+   "lights_key": "C19",
+   "additive": true,
+   "connected": [
+    "A19",
+    "A20"
+   ]
+  },
+  {
+   "name": "Corridor_C20_Chamber_Access",
+   "type": "corridor",
+   "id": "C20",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C20_Chamber_Access.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C20_Chamber_Access_upgraded.fbx",
+   "lights_key": "C20",
+   "additive": true,
+   "connected": [
+    "A20",
+    "A21"
+   ]
+  },
+  {
+   "name": "Corridor_C21_Medical_Corridor",
+   "type": "corridor",
+   "id": "C21",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C21_Medical_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C21_Medical_Corridor_upgraded.fbx",
+   "lights_key": "C21",
+   "additive": true,
+   "connected": [
+    "A21",
+    "A22"
+   ]
+  },
+  {
+   "name": "Corridor_C22_Archive_Corridor",
+   "type": "corridor",
+   "id": "C22",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C22_Archive_Corridor.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C22_Archive_Corridor_upgraded.fbx",
+   "lights_key": "C22",
+   "additive": true,
+   "connected": [
+    "A22",
+    "A23"
+   ]
+  },
+  {
+   "name": "Corridor_C23_Core_Antechamber",
+   "type": "corridor",
+   "id": "C23",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Corridor_C23_Core_Antechamber.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C23_Core_Antechamber_upgraded.fbx",
+   "lights_key": "C23",
+   "additive": true,
+   "connected": [
+    "A23",
+    "A24"
+   ]
+  },
+  {
+   "name": "Secret_S01_Office_Storage_Room",
+   "type": "secret_room",
+   "id": "S01",
+   "chapter": 1,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S01_Office_Storage_Room.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S01_Office_Storage_Room_upgraded.fbx",
+   "lights_key": "S01",
+   "additive": true,
+   "connected": [
+    "A06"
+   ],
+   "parent_area": "A06"
+  },
+  {
+   "name": "Secret_S02_Warehouse_Vault",
+   "type": "secret_room",
+   "id": "S02",
+   "chapter": 2,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S02_Warehouse_Vault.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S02_Warehouse_Vault_upgraded.fbx",
+   "lights_key": "S02",
+   "additive": true,
+   "connected": [
+    "A10"
+   ],
+   "parent_area": "A10"
+  },
+  {
+   "name": "Secret_S03_Tunnel_Shrine",
+   "type": "secret_room",
+   "id": "S03",
+   "chapter": 3,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S03_Tunnel_Shrine.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S03_Tunnel_Shrine_upgraded.fbx",
+   "lights_key": "S03",
+   "additive": true,
+   "connected": [
+    "A16"
+   ],
+   "parent_area": "A16"
+  },
+  {
+   "name": "Secret_S04_Research_File_Room",
+   "type": "secret_room",
+   "id": "S04",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S04_Research_File_Room.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S04_Research_File_Room_upgraded.fbx",
+   "lights_key": "S04",
+   "additive": true,
+   "connected": [
+    "A19"
+   ],
+   "parent_area": "A19"
+  },
+  {
+   "name": "Secret_S05_Archive_Vault",
+   "type": "secret_room",
+   "id": "S05",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S05_Archive_Vault.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S05_Archive_Vault_upgraded.fbx",
+   "lights_key": "S05",
+   "additive": true,
+   "connected": [
+    "A22"
+   ],
+   "parent_area": "A22"
+  },
+  {
+   "name": "Secret_S06_Core_Alcove",
+   "type": "secret_room",
+   "id": "S06",
+   "chapter": 4,
+   "path": "Assets/THE_FORGOTTEN/Scenes/Secret_S06_Core_Alcove.unity",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S06_Core_Alcove_upgraded.fbx",
+   "lights_key": "S06",
+   "additive": true,
+   "connected": [
+    "A24"
+   ],
+   "parent_area": "A24"
+  },
+  {
+   "name": "Puzzle_PZ01_Colour_Coded_Security_Access",
+   "type": "puzzle",
+   "id": "PZ01",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ01_Colour_Coded_Security_Access.unity",
+   "areas": [
+    "A03"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ02_Missing_Fuse_Reception_Bus",
+   "type": "puzzle",
+   "id": "PZ02",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ02_Missing_Fuse_Reception_Bus.unity",
+   "areas": [
+    "A05"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ03_Toy_Display_Sequence",
+   "type": "puzzle",
+   "id": "PZ03",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ03_Toy_Display_Sequence.unity",
+   "areas": [
+    "A07"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ04_Assembly_Machine_Sequence",
+   "type": "puzzle",
+   "id": "PZ04",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ04_Assembly_Machine_Sequence.unity",
+   "areas": [
+    "A08"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ05_Symbol_and_Box_Matching",
+   "type": "puzzle",
+   "id": "PZ05",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ05_Symbol_and_Box_Matching.unity",
+   "areas": [
+    "A09"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ06_Valve_and_Pressure_Gauge",
+   "type": "puzzle",
+   "id": "PZ06",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ06_Valve_and_Pressure_Gauge.unity",
+   "areas": [
+    "A12"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ07_Power_Switch_Arrangement",
+   "type": "puzzle",
+   "id": "PZ07",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ07_Power_Switch_Arrangement.unity",
+   "areas": [
+    "A13"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  },
+  {
+   "name": "Puzzle_PZ08_Experiment_ID_and_Archive_Access",
+   "type": "puzzle",
+   "id": "PZ08",
+   "path": "Assets/THE_FORGOTTEN/Scenes/Puzzle_PZ08_Experiment_ID_and_Archive_Access.unity",
+   "areas": [
+    "A19",
+    "A22"
+   ],
+   "additive": true,
+   "role": "Puzzle marker scene; props are already in the area meshes, markers show setup/clue points"
+  }
+ ],
+ "chapters": {
+  "1": {
+   "chapter": 1,
+   "name": "The Arrival",
+   "identity": "faded company blue, dirty concrete, rust, dark green overgrowth",
+   "band": "company_blue",
+   "stripe": "rust_orange",
+   "upper": "concrete_dirty",
+   "ceil": "concrete_dirty",
+   "warm": [
+    1.0,
+    0.72,
+    0.44
+   ],
+   "cool": [
+    0.48,
+    0.62,
+    0.86
+   ],
+   "ambient": [
+    0.075,
+    0.09,
+    0.11
+   ],
+   "areas": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+   ],
+   "corridors": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+   ],
+   "secret_rooms": [
+    "S01"
+   ],
+   "area_upgrade_tris": 10320,
+   "area_total_tris": 42136,
+   "connector_total_tris": 5476,
+   "puzzles": [
+    "PZ01",
+    "PZ02"
+   ]
+  },
+  "2": {
+   "chapter": 2,
+   "name": "The Playground",
+   "identity": "faded toy yellow, red, blue and green on dirty walls and concrete",
+   "band": "faded_yellow",
+   "stripe": "toy_red",
+   "upper": "cream",
+   "ceil": "concrete_dirty",
+   "warm": [
+    1.0,
+    0.82,
+    0.56
+   ],
+   "cool": [
+    0.6,
+    0.72,
+    0.95
+   ],
+   "ambient": [
+    0.085,
+    0.08,
+    0.085
+   ],
+   "areas": [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12"
+   ],
+   "corridors": [
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+   ],
+   "secret_rooms": [
+    "S02"
+   ],
+   "area_upgrade_tris": 17070,
+   "area_total_tris": 46354,
+   "connector_total_tris": 5690,
+   "puzzles": [
+    "PZ03",
+    "PZ04",
+    "PZ05",
+    "PZ06"
+   ]
+  },
+  "3": {
+   "chapter": 3,
+   "name": "The Descent",
+   "identity": "dark industrial blue, dirty teal, rusty orange, wet corroded metal",
+   "band": "dirty_teal",
+   "stripe": "rust_orange",
+   "upper": "dark_grey",
+   "ceil": "dark_grey",
+   "warm": [
+    1.0,
+    0.62,
+    0.34
+   ],
+   "cool": [
+    0.4,
+    0.66,
+    0.8
+   ],
+   "ambient": [
+    0.055,
+    0.075,
+    0.095
+   ],
+   "areas": [
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "corridors": [
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "ELEV",
+    "PELEV",
+    "C18"
+   ],
+   "secret_rooms": [
+    "S03"
+   ],
+   "area_upgrade_tris": 15384,
+   "area_total_tris": 43060,
+   "connector_total_tris": 9632,
+   "puzzles": [
+    "PZ07"
+   ]
+  },
+  "4": {
+   "chapter": 4,
+   "name": "The Forgotten Truth",
+   "identity": "cold white, faded hospital green, dark grey, selective red emergency light",
+   "band": "hospital_green",
+   "stripe": "emergency_red",
+   "upper": "cold_white",
+   "ceil": "cold_white",
+   "warm": [
+    0.86,
+    0.92,
+    0.96
+   ],
+   "cool": [
+    0.48,
+    0.68,
+    0.96
+   ],
+   "ambient": [
+    0.065,
+    0.078,
+    0.09
+   ],
+   "areas": [
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24"
+   ],
+   "corridors": [
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23"
+   ],
+   "secret_rooms": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "area_upgrade_tris": 19116,
+   "area_total_tris": 46692,
+   "connector_total_tris": 10130,
+   "puzzles": [
+    "PZ08"
+   ]
+  }
+ },
+ "areas": [
+  {
+   "id": "A01",
+   "name": "Forgotten Forest Road",
+   "chapter": 1,
+   "style": "forest",
+   "scene": "Area_A01_Forgotten_Forest_Road",
+   "bounds_source_m": [
+    -7,
+    -60,
+    7,
+    0
+   ],
+   "bounds_unity_min": [
+    7,
+    0,
+    60
+   ],
+   "bounds_unity_max": [
+    -7,
+    18,
+    0
+   ],
+   "center_unity": [
+    -0.0,
+    0,
+    30.0
+   ],
+   "floor_y": 0,
+   "height_m": 18,
+   "open_sky": true,
+   "ambient_rgb": [
+    0.05,
+    0.07,
+    0.08
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.035
+   },
+   "connected": [
+    "C01"
+   ],
+   "stream_group": "CH1",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A01_Forest_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A01_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A02",
+   "name": "Abandoned Parking Lot",
+   "chapter": 1,
+   "style": "parking",
+   "scene": "Area_A02_Abandoned_Parking_Lot",
+   "bounds_source_m": [
+    -25,
+    6,
+    25,
+    50
+   ],
+   "bounds_unity_min": [
+    25,
+    0,
+    -6
+   ],
+   "bounds_unity_max": [
+    -25,
+    10,
+    -50
+   ],
+   "center_unity": [
+    -0.0,
+    0,
+    -28.0
+   ],
+   "floor_y": 0,
+   "height_m": 10,
+   "open_sky": true,
+   "ambient_rgb": [
+    0.06,
+    0.07,
+    0.09
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.018
+   },
+   "connected": [
+    "C01",
+    "C02"
+   ],
+   "stream_group": "CH1",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A02_Parking_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A02_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A03",
+   "name": "Security Checkpoint",
+   "chapter": 1,
+   "style": "checkpoint",
+   "scene": "Area_A03_Security_Checkpoint",
+   "bounds_source_m": [
+    33,
+    36,
+    45,
+    52
+   ],
+   "bounds_unity_min": [
+    -33,
+    0,
+    -36
+   ],
+   "bounds_unity_max": [
+    -45,
+    4.5,
+    -52
+   ],
+   "center_unity": [
+    -39.0,
+    0,
+    -44.0
+   ],
+   "floor_y": 0,
+   "height_m": 4.5,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.05,
+    0.06,
+    0.07
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.012
+   },
+   "connected": [
+    "C02",
+    "C03"
+   ],
+   "stream_group": "CH1",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A03_Checkpoint_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A03_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A04",
+   "name": "Loading Dock",
+   "chapter": 1,
+   "style": "dock",
+   "scene": "Area_A04_Loading_Dock",
+   "bounds_source_m": [
+    13,
+    60,
+    57,
+    88
+   ],
+   "bounds_unity_min": [
+    -13,
+    0,
+    -60
+   ],
+   "bounds_unity_max": [
+    -57,
+    11,
+    -88
+   ],
+   "center_unity": [
+    -35.0,
+    0,
+    -74.0
+   ],
+   "floor_y": 0,
+   "height_m": 11,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.016
+   },
+   "connected": [
+    "C03",
+    "C04"
+   ],
+   "stream_group": "CH1",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A04_Dock_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A04_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A05",
+   "name": "Main Reception",
+   "chapter": 1,
+   "style": "reception",
+   "scene": "Area_A05_Main_Reception",
+   "bounds_source_m": [
+    -21,
+    64,
+    3,
+    86
+   ],
+   "bounds_unity_min": [
+    21,
+    0,
+    -64
+   ],
+   "bounds_unity_max": [
+    -3,
+    5.5,
+    -86
+   ],
+   "center_unity": [
+    9.0,
+    0,
+    -75.0
+   ],
+   "floor_y": 0,
+   "height_m": 5.5,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.07,
+    0.07,
+    0.08
+   ],
+   "fog": {
+    "enabled": false,
+    "density": 0.014
+   },
+   "connected": [
+    "C04",
+    "C05"
+   ],
+   "stream_group": "CH1",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A05_Reception_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A05_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A06",
+   "name": "Office Wing",
+   "chapter": 1,
+   "style": "office",
+   "scene": "Area_A06_Office_Wing",
+   "bounds_source_m": [
+    -37,
+    94,
+    -1,
+    120
+   ],
+   "bounds_unity_min": [
+    37,
+    0,
+    -94
+   ],
+   "bounds_unity_max": [
+    1,
+    4.2,
+    -120
+   ],
+   "center_unity": [
+    19.0,
+    0,
+    -107.0
+   ],
+   "floor_y": 0,
+   "height_m": 4.2,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "fog": {
+    "enabled": false,
+    "density": 0.012
+   },
+   "connected": [
+    "C05",
+    "C06",
+    "S01"
+   ],
+   "stream_group": "CH1",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A06_Office_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A06_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A07",
+   "name": "Toy Showroom",
+   "chapter": 2,
+   "style": "showroom",
+   "scene": "Area_A07_Toy_Showroom",
+   "bounds_source_m": [
+    -83,
+    92,
+    -47,
+    124
+   ],
+   "bounds_unity_min": [
+    83,
+    0,
+    -92
+   ],
+   "bounds_unity_max": [
+    47,
+    6.5,
+    -124
+   ],
+   "center_unity": [
+    65.0,
+    0,
+    -108.0
+   ],
+   "floor_y": 0,
+   "height_m": 6.5,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.08,
+    0.07,
+    0.07
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.014
+   },
+   "connected": [
+    "C06",
+    "C07"
+   ],
+   "stream_group": "CH2",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A07_Showroom_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A07_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A08",
+   "name": "Assembly Hall",
+   "chapter": 2,
+   "style": "assembly",
+   "scene": "Area_A08_Assembly_Hall",
+   "bounds_source_m": [
+    -105,
+    130,
+    -41,
+    172
+   ],
+   "bounds_unity_min": [
+    105,
+    0,
+    -130
+   ],
+   "bounds_unity_max": [
+    41,
+    12,
+    -172
+   ],
+   "center_unity": [
+    73.0,
+    0,
+    -151.0
+   ],
+   "floor_y": 0,
+   "height_m": 12,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.07,
+    0.07,
+    0.07
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.018
+   },
+   "connected": [
+    "C07",
+    "C08"
+   ],
+   "stream_group": "CH2",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A08_Assembly_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A08_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A09",
+   "name": "Packaging Hall",
+   "chapter": 2,
+   "style": "packaging",
+   "scene": "Area_A09_Packaging_Hall",
+   "bounds_source_m": [
+    -137,
+    108,
+    -113,
+    164
+   ],
+   "bounds_unity_min": [
+    137,
+    0,
+    -108
+   ],
+   "bounds_unity_max": [
+    113,
+    9,
+    -164
+   ],
+   "center_unity": [
+    125.0,
+    0,
+    -136.0
+   ],
+   "floor_y": 0,
+   "height_m": 9,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.07,
+    0.07,
+    0.07
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.017
+   },
+   "connected": [
+    "C08",
+    "C09"
+   ],
+   "stream_group": "CH2",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A09_Packaging_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A09_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A10",
+   "name": "Main Warehouse",
+   "chapter": 2,
+   "style": "warehouse",
+   "scene": "Area_A10_Main_Warehouse",
+   "bounds_source_m": [
+    -165,
+    52,
+    -97,
+    100
+   ],
+   "bounds_unity_min": [
+    165,
+    0,
+    -52
+   ],
+   "bounds_unity_max": [
+    97,
+    13,
+    -100
+   ],
+   "center_unity": [
+    131.0,
+    0,
+    -76.0
+   ],
+   "floor_y": 0,
+   "height_m": 13,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.06,
+    0.065,
+    0.075
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   },
+   "connected": [
+    "C09",
+    "C10",
+    "S02"
+   ],
+   "stream_group": "CH2",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A10_Warehouse_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A10_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A11",
+   "name": "Toy Testing Arena",
+   "chapter": 2,
+   "style": "arena",
+   "scene": "Area_A11_Toy_Testing_Arena",
+   "bounds_source_m": [
+    -197,
+    60,
+    -173,
+    94
+   ],
+   "bounds_unity_min": [
+    197,
+    0,
+    -60
+   ],
+   "bounds_unity_max": [
+    173,
+    8,
+    -94
+   ],
+   "center_unity": [
+    185.0,
+    0,
+    -77.0
+   ],
+   "floor_y": 0,
+   "height_m": 8,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.07,
+    0.065,
+    0.075
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.014
+   },
+   "connected": [
+    "C10",
+    "C11"
+   ],
+   "stream_group": "CH2",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A11_Arena_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A11_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A12",
+   "name": "Maintenance Workshop",
+   "chapter": 2,
+   "style": "workshop",
+   "scene": "Area_A12_Maintenance_Workshop",
+   "bounds_source_m": [
+    -221,
+    102,
+    -187,
+    130
+   ],
+   "bounds_unity_min": [
+    221,
+    0,
+    -102
+   ],
+   "bounds_unity_max": [
+    187,
+    7,
+    -130
+   ],
+   "center_unity": [
+    204.0,
+    0,
+    -116.0
+   ],
+   "floor_y": 0,
+   "height_m": 7,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.06,
+    0.065,
+    0.065
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.016
+   },
+   "connected": [
+    "C11",
+    "C12"
+   ],
+   "stream_group": "CH2",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A12_Workshop_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A12_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A13",
+   "name": "Power Station",
+   "chapter": 3,
+   "style": "power",
+   "scene": "Area_A13_Power_Station",
+   "bounds_source_m": [
+    -289,
+    98,
+    -245,
+    136
+   ],
+   "bounds_unity_min": [
+    289,
+    -9,
+    -98
+   ],
+   "bounds_unity_max": [
+    245,
+    1,
+    -136
+   ],
+   "center_unity": [
+    267.0,
+    -9,
+    -117.0
+   ],
+   "floor_y": -9,
+   "height_m": 10,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.07,
+    0.06,
+    0.055
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   },
+   "connected": [
+    "C12",
+    "C13"
+   ],
+   "stream_group": "CH3",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A13_Power_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A13_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A14",
+   "name": "Pipe Network",
+   "chapter": 3,
+   "style": "pipes",
+   "scene": "Area_A14_Pipe_Network",
+   "bounds_source_m": [
+    -303,
+    144,
+    -243,
+    180
+   ],
+   "bounds_unity_min": [
+    303,
+    -9,
+    -144
+   ],
+   "bounds_unity_max": [
+    243,
+    -4.5,
+    -180
+   ],
+   "center_unity": [
+    273.0,
+    -9,
+    -162.0
+   ],
+   "floor_y": -9,
+   "height_m": 4.5,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.05,
+    0.065,
+    0.065
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.022
+   },
+   "connected": [
+    "C13",
+    "C14"
+   ],
+   "stream_group": "CH3",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A14_Pipes_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A14_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A15",
+   "name": "Water Treatment Facility",
+   "chapter": 3,
+   "style": "water",
+   "scene": "Area_A15_Water_Treatment_Facility",
+   "bounds_source_m": [
+    -355,
+    144,
+    -311,
+    188
+   ],
+   "bounds_unity_min": [
+    355,
+    -9,
+    -144
+   ],
+   "bounds_unity_max": [
+    311,
+    1,
+    -188
+   ],
+   "center_unity": [
+    333.0,
+    -9,
+    -166.0
+   ],
+   "floor_y": -9,
+   "height_m": 10,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.045,
+    0.065,
+    0.065
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.024
+   },
+   "connected": [
+    "C14",
+    "C15"
+   ],
+   "stream_group": "CH3",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A15_Water_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A15_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A16",
+   "name": "Flooded Tunnels",
+   "chapter": 3,
+   "style": "flooded",
+   "scene": "Area_A16_Flooded_Tunnels",
+   "bounds_source_m": [
+    -375,
+    104,
+    -305,
+    132
+   ],
+   "bounds_unity_min": [
+    375,
+    -9,
+    -104
+   ],
+   "bounds_unity_max": [
+    305,
+    -4,
+    -132
+   ],
+   "center_unity": [
+    340.0,
+    -9,
+    -118.0
+   ],
+   "floor_y": -9,
+   "height_m": 5,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.035,
+    0.055,
+    0.055
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.03
+   },
+   "connected": [
+    "C15",
+    "C16",
+    "S03"
+   ],
+   "stream_group": "CH3",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A16_Flooded_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A16_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A17",
+   "name": "Cargo Elevator",
+   "chapter": 3,
+   "style": "elevator",
+   "scene": "Area_A17_Cargo_Elevator",
+   "bounds_source_m": [
+    -399,
+    108,
+    -383,
+    128
+   ],
+   "bounds_unity_min": [
+    399,
+    -9,
+    -108
+   ],
+   "bounds_unity_max": [
+    383,
+    -2,
+    -128
+   ],
+   "center_unity": [
+    391.0,
+    -9,
+    -118.0
+   ],
+   "floor_y": -9,
+   "height_m": 7,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.016
+   },
+   "connected": [
+    "C16",
+    "ELEV"
+   ],
+   "stream_group": "CH3",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A17_Elevator_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A17_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A18",
+   "name": "Underground Storage",
+   "chapter": 3,
+   "style": "storage",
+   "scene": "Area_A18_Underground_Storage",
+   "bounds_source_m": [
+    -447,
+    96,
+    -399,
+    144
+   ],
+   "bounds_unity_min": [
+    447,
+    -21,
+    -96
+   ],
+   "bounds_unity_max": [
+    399,
+    -13,
+    -144
+   ],
+   "center_unity": [
+    423.0,
+    -21,
+    -120.0
+   ],
+   "floor_y": -21,
+   "height_m": 8,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.022
+   },
+   "connected": [
+    "C18",
+    "PELEV"
+   ],
+   "stream_group": "CH3",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A18_Storage_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A18_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A19",
+   "name": "Research Wing",
+   "chapter": 4,
+   "style": "research",
+   "scene": "Area_A19_Research_Wing",
+   "bounds_source_m": [
+    -507,
+    106,
+    -457,
+    140
+   ],
+   "bounds_unity_min": [
+    507,
+    -21,
+    -106
+   ],
+   "bounds_unity_max": [
+    457,
+    -15,
+    -140
+   ],
+   "center_unity": [
+    482.0,
+    -21,
+    -123.0
+   ],
+   "floor_y": -21,
+   "height_m": 6,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.05,
+    0.065,
+    0.07
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.016
+   },
+   "connected": [
+    "C18",
+    "C19",
+    "S04"
+   ],
+   "stream_group": "CH4",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A19_Research_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A19_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A20",
+   "name": "Experiment Chambers",
+   "chapter": 4,
+   "style": "chambers",
+   "scene": "Area_A20_Experiment_Chambers",
+   "bounds_source_m": [
+    -512,
+    146,
+    -460,
+    184
+   ],
+   "bounds_unity_min": [
+    512,
+    -21,
+    -146
+   ],
+   "bounds_unity_max": [
+    460,
+    -14,
+    -184
+   ],
+   "center_unity": [
+    486.0,
+    -21,
+    -165.0
+   ],
+   "floor_y": -21,
+   "height_m": 7,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.05,
+    0.065,
+    0.075
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   },
+   "connected": [
+    "C19",
+    "C20"
+   ],
+   "stream_group": "CH4",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A20_Chambers_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A20_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A21",
+   "name": "Medical Section",
+   "chapter": 4,
+   "style": "medical",
+   "scene": "Area_A21_Medical_Section",
+   "bounds_source_m": [
+    -556,
+    152,
+    -520,
+    180
+   ],
+   "bounds_unity_min": [
+    556,
+    -21,
+    -152
+   ],
+   "bounds_unity_max": [
+    520,
+    -16,
+    -180
+   ],
+   "center_unity": [
+    538.0,
+    -21,
+    -166.0
+   ],
+   "floor_y": -21,
+   "height_m": 5,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.06,
+    0.07,
+    0.075
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.016
+   },
+   "connected": [
+    "C20",
+    "C21"
+   ],
+   "stream_group": "CH4",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A21_Medical_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A21_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A22",
+   "name": "Memory Archive",
+   "chapter": 4,
+   "style": "archive",
+   "scene": "Area_A22_Memory_Archive",
+   "bounds_source_m": [
+    -570,
+    110,
+    -526,
+    142
+   ],
+   "bounds_unity_min": [
+    570,
+    -21,
+    -110
+   ],
+   "bounds_unity_max": [
+    526,
+    -15,
+    -142
+   ],
+   "center_unity": [
+    548.0,
+    -21,
+    -126.0
+   ],
+   "floor_y": -21,
+   "height_m": 6,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.045,
+    0.055,
+    0.065
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.018
+   },
+   "connected": [
+    "C21",
+    "C22",
+    "S05"
+   ],
+   "stream_group": "CH4",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A22_Archive_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A22_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A23",
+   "name": "Security Control Center",
+   "chapter": 4,
+   "style": "control",
+   "scene": "Area_A23_Security_Control_Center",
+   "bounds_source_m": [
+    -612,
+    112,
+    -578,
+    140
+   ],
+   "bounds_unity_min": [
+    612,
+    -21,
+    -112
+   ],
+   "bounds_unity_max": [
+    578,
+    -15.5,
+    -140
+   ],
+   "center_unity": [
+    595.0,
+    -21,
+    -126.0
+   ],
+   "floor_y": -21,
+   "height_m": 5.5,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.045,
+    0.06,
+    0.065
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.016
+   },
+   "connected": [
+    "C22",
+    "C23"
+   ],
+   "stream_group": "CH4",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A23_Control_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A23_upgrade.fbx",
+   "placed_props": 0
+  },
+  {
+   "id": "A24",
+   "name": "The Core",
+   "chapter": 4,
+   "style": "core",
+   "scene": "Area_A24_The_Core",
+   "bounds_source_m": [
+    -625,
+    152,
+    -565,
+    196
+   ],
+   "bounds_unity_min": [
+    625,
+    -21,
+    -152
+   ],
+   "bounds_unity_max": [
+    565,
+    -7,
+    -196
+   ],
+   "center_unity": [
+    595.0,
+    -21,
+    -174.0
+   ],
+   "floor_y": -21,
+   "height_m": 14,
+   "open_sky": false,
+   "ambient_rgb": [
+    0.055,
+    0.05,
+    0.07
+   ],
+   "fog": {
+    "enabled": true,
+    "density": 0.026
+   },
+   "connected": [
+    "C23",
+    "S06"
+   ],
+   "stream_group": "CH4",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A24_Core_upgraded.fbx",
+   "collision_fbx": "Assets/THE_FORGOTTEN/Environment/Collision/COL_A24_upgrade.fbx",
+   "placed_props": 0
+  }
+ ],
+ "corridors": [
+  {
+   "id": "C01",
+   "name": "Forest Gate Path",
+   "kind": "corridor",
+   "chapter": 1,
+   "scene": "Corridor_C01_Forest_Gate_Path",
+   "bounds_source_m": [
+    -3,
+    0,
+    3,
+    6
+   ],
+   "bounds_unity_min": [
+    3,
+    0,
+    0
+   ],
+   "bounds_unity_max": [
+    -3,
+    5.0,
+    -6
+   ],
+   "center_unity": [
+    -0.0,
+    0,
+    -3.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 5.0,
+   "connected": [
+    "A01",
+    "A02"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C01_Forest_Gate_Path_upgraded.fbx"
+  },
+  {
+   "id": "C02",
+   "name": "Lot Service Passage",
+   "kind": "corridor",
+   "chapter": 1,
+   "scene": "Corridor_C02_Lot_Service_Passage",
+   "bounds_source_m": [
+    25,
+    42,
+    33,
+    46
+   ],
+   "bounds_unity_min": [
+    -25,
+    0,
+    -42
+   ],
+   "bounds_unity_max": [
+    -33,
+    4.0,
+    -46
+   ],
+   "center_unity": [
+    -29.0,
+    0,
+    -44.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 4.0,
+   "connected": [
+    "A02",
+    "A03"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C02_Lot_Service_Passage_upgraded.fbx"
+  },
+  {
+   "id": "C03",
+   "name": "Checkpoint Ramp Hall",
+   "kind": "corridor",
+   "chapter": 1,
+   "scene": "Corridor_C03_Checkpoint_Ramp_Hall",
+   "bounds_source_m": [
+    37,
+    52,
+    41,
+    60
+   ],
+   "bounds_unity_min": [
+    -37,
+    0,
+    -52
+   ],
+   "bounds_unity_max": [
+    -41,
+    4.5,
+    -60
+   ],
+   "center_unity": [
+    -39.0,
+    0,
+    -56.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 4.5,
+   "connected": [
+    "A03",
+    "A04"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C03_Checkpoint_Ramp_Hall_upgraded.fbx"
+  },
+  {
+   "id": "C04",
+   "name": "Dock Access Tunnel",
+   "kind": "corridor",
+   "chapter": 1,
+   "scene": "Corridor_C04_Dock_Access_Tunnel",
+   "bounds_source_m": [
+    3,
+    72,
+    13,
+    76
+   ],
+   "bounds_unity_min": [
+    -3,
+    0,
+    -72
+   ],
+   "bounds_unity_max": [
+    -13,
+    4.5,
+    -76
+   ],
+   "center_unity": [
+    -8.0,
+    0,
+    -74.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 4.5,
+   "connected": [
+    "A04",
+    "A05"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C04_Dock_Access_Tunnel_upgraded.fbx"
+  },
+  {
+   "id": "C05",
+   "name": "Reception Back Hall",
+   "kind": "corridor",
+   "chapter": 1,
+   "scene": "Corridor_C05_Reception_Back_Hall",
+   "bounds_source_m": [
+    -11,
+    86,
+    -7,
+    94
+   ],
+   "bounds_unity_min": [
+    11,
+    0,
+    -86
+   ],
+   "bounds_unity_max": [
+    7,
+    4.5,
+    -94
+   ],
+   "center_unity": [
+    9.0,
+    0,
+    -90.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 4.5,
+   "connected": [
+    "A05",
+    "A06"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C05_Reception_Back_Hall_upgraded.fbx"
+  },
+  {
+   "id": "C06",
+   "name": "Office Link Bridge",
+   "kind": "corridor",
+   "chapter": 1,
+   "scene": "Corridor_C06_Office_Link_Bridge",
+   "bounds_source_m": [
+    -47,
+    106,
+    -37,
+    110
+   ],
+   "bounds_unity_min": [
+    47,
+    0,
+    -106
+   ],
+   "bounds_unity_max": [
+    37,
+    4.5,
+    -110
+   ],
+   "center_unity": [
+    42.0,
+    0,
+    -108.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 4.5,
+   "connected": [
+    "A06",
+    "A07"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C06_Office_Link_Bridge_upgraded.fbx"
+  },
+  {
+   "id": "C07",
+   "name": "Showroom Corridor",
+   "kind": "corridor",
+   "chapter": 2,
+   "scene": "Corridor_C07_Showroom_Corridor",
+   "bounds_source_m": [
+    -67,
+    124,
+    -63,
+    130
+   ],
+   "bounds_unity_min": [
+    67,
+    0,
+    -124
+   ],
+   "bounds_unity_max": [
+    63,
+    4.5,
+    -130
+   ],
+   "center_unity": [
+    65.0,
+    0,
+    -127.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 4.5,
+   "connected": [
+    "A07",
+    "A08"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C07_Showroom_Corridor_upgraded.fbx"
+  },
+  {
+   "id": "C08",
+   "name": "Assembly Service Corridor",
+   "kind": "corridor",
+   "chapter": 2,
+   "scene": "Corridor_C08_Assembly_Service_Corridor",
+   "bounds_source_m": [
+    -113,
+    148,
+    -105,
+    152
+   ],
+   "bounds_unity_min": [
+    113,
+    0,
+    -148
+   ],
+   "bounds_unity_max": [
+    105,
+    5.0,
+    -152
+   ],
+   "center_unity": [
+    109.0,
+    0,
+    -150.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 5.0,
+   "connected": [
+    "A08",
+    "A09"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C08_Assembly_Service_Corridor_upgraded.fbx"
+  },
+  {
+   "id": "C09",
+   "name": "Packaging Ramp",
+   "kind": "corridor",
+   "chapter": 2,
+   "scene": "Corridor_C09_Packaging_Ramp",
+   "bounds_source_m": [
+    -127,
+    100,
+    -123,
+    108
+   ],
+   "bounds_unity_min": [
+    127,
+    0,
+    -100
+   ],
+   "bounds_unity_max": [
+    123,
+    5.0,
+    -108
+   ],
+   "center_unity": [
+    125.0,
+    0,
+    -104.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 5.0,
+   "connected": [
+    "A09",
+    "A10"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C09_Packaging_Ramp_upgraded.fbx"
+  },
+  {
+   "id": "C10",
+   "name": "Warehouse Transfer Hall",
+   "kind": "corridor",
+   "chapter": 2,
+   "scene": "Corridor_C10_Warehouse_Transfer_Hall",
+   "bounds_source_m": [
+    -173,
+    74,
+    -165,
+    78
+   ],
+   "bounds_unity_min": [
+    173,
+    0,
+    -74
+   ],
+   "bounds_unity_max": [
+    165,
+    5.0,
+    -78
+   ],
+   "center_unity": [
+    169.0,
+    0,
+    -76.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 5.0,
+   "connected": [
+    "A10",
+    "A11"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C10_Warehouse_Transfer_Hall_upgraded.fbx"
+  },
+  {
+   "id": "C11",
+   "name": "Testing Wing Corridor",
+   "kind": "corridor",
+   "chapter": 2,
+   "scene": "Corridor_C11_Testing_Wing_Corridor",
+   "bounds_source_m": [
+    -191,
+    94,
+    -187,
+    102
+   ],
+   "bounds_unity_min": [
+    191,
+    0,
+    -94
+   ],
+   "bounds_unity_max": [
+    187,
+    4.5,
+    -102
+   ],
+   "center_unity": [
+    189.0,
+    0,
+    -98.0
+   ],
+   "floor_y": 0,
+   "ceil_y": 4.5,
+   "connected": [
+    "A11",
+    "A12"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C11_Testing_Wing_Corridor_upgraded.fbx"
+  },
+  {
+   "id": "C12",
+   "name": "Descent Stairwell",
+   "kind": "stair",
+   "chapter": 3,
+   "scene": "Corridor_C12_Descent_Stairwell",
+   "bounds_source_m": [
+    -245,
+    107,
+    -221,
+    127
+   ],
+   "bounds_unity_min": [
+    245,
+    -9,
+    -107
+   ],
+   "bounds_unity_max": [
+    221,
+    3.5,
+    -127
+   ],
+   "center_unity": [
+    233.0,
+    -9,
+    -117.0
+   ],
+   "floor_y": -9,
+   "ceil_y": 3.5,
+   "connected": [
+    "A12",
+    "A13"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C12_Descent_Stairwell_upgraded.fbx"
+  },
+  {
+   "id": "C13",
+   "name": "Power Station Corridor",
+   "kind": "corridor",
+   "chapter": 3,
+   "scene": "Corridor_C13_Power_Station_Corridor",
+   "bounds_source_m": [
+    -269,
+    136,
+    -265,
+    144
+   ],
+   "bounds_unity_min": [
+    269,
+    -9,
+    -136
+   ],
+   "bounds_unity_max": [
+    265,
+    4.5,
+    -144
+   ],
+   "center_unity": [
+    267.0,
+    -9,
+    -140.0
+   ],
+   "floor_y": -9,
+   "ceil_y": 4.5,
+   "connected": [
+    "A13",
+    "A14"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C13_Power_Station_Corridor_upgraded.fbx"
+  },
+  {
+   "id": "C14",
+   "name": "Pipe Junction",
+   "kind": "corridor",
+   "chapter": 3,
+   "scene": "Corridor_C14_Pipe_Junction",
+   "bounds_source_m": [
+    -311,
+    160,
+    -303,
+    164
+   ],
+   "bounds_unity_min": [
+    311,
+    -9,
+    -160
+   ],
+   "bounds_unity_max": [
+    303,
+    4.2,
+    -164
+   ],
+   "center_unity": [
+    307.0,
+    -9,
+    -162.0
+   ],
+   "floor_y": -9,
+   "ceil_y": 4.2,
+   "connected": [
+    "A14",
+    "A15"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C14_Pipe_Junction_upgraded.fbx"
+  },
+  {
+   "id": "C15",
+   "name": "Treatment Access",
+   "kind": "corridor",
+   "chapter": 3,
+   "scene": "Corridor_C15_Treatment_Access",
+   "bounds_source_m": [
+    -335,
+    132,
+    -331,
+    144
+   ],
+   "bounds_unity_min": [
+    335,
+    -9,
+    -132
+   ],
+   "bounds_unity_max": [
+    331,
+    4.5,
+    -144
+   ],
+   "center_unity": [
+    333.0,
+    -9,
+    -138.0
+   ],
+   "floor_y": -9,
+   "ceil_y": 4.5,
+   "connected": [
+    "A15",
+    "A16"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C15_Treatment_Access_upgraded.fbx"
+  },
+  {
+   "id": "C16",
+   "name": "Flooded Passage",
+   "kind": "corridor",
+   "chapter": 3,
+   "scene": "Corridor_C16_Flooded_Passage",
+   "bounds_source_m": [
+    -383,
+    116,
+    -375,
+    120
+   ],
+   "bounds_unity_min": [
+    383,
+    -9,
+    -116
+   ],
+   "bounds_unity_max": [
+    375,
+    4.2,
+    -120
+   ],
+   "center_unity": [
+    379.0,
+    -9,
+    -118.0
+   ],
+   "floor_y": -9,
+   "ceil_y": 4.2,
+   "connected": [
+    "A16",
+    "A17"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C16_Flooded_Passage_upgraded.fbx"
+  },
+  {
+   "id": "ELEV",
+   "name": "Cargo Elevator Shaft",
+   "kind": "shaft",
+   "chapter": 3,
+   "scene": "Corridor_ELEV_Cargo_Elevator_Shaft",
+   "bounds_source_m": [
+    -395,
+    114,
+    -389,
+    122
+   ],
+   "bounds_unity_min": [
+    395,
+    -21,
+    -114
+   ],
+   "bounds_unity_max": [
+    389,
+    -5.8,
+    -122
+   ],
+   "center_unity": [
+    392.0,
+    -21,
+    -118.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -5.8,
+   "connected": [
+    "A17",
+    "PELEV"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/ELEV_Cargo_Elevator_Shaft_upgraded.fbx"
+  },
+  {
+   "id": "PELEV",
+   "name": "Elevator Bottom Passage",
+   "kind": "passage",
+   "chapter": 3,
+   "scene": "Corridor_PELEV_Elevator_Bottom_Passage",
+   "bounds_source_m": [
+    -399,
+    114,
+    -395,
+    122
+   ],
+   "bounds_unity_min": [
+    399,
+    -21,
+    -114
+   ],
+   "bounds_unity_max": [
+    395,
+    -17.8,
+    -122
+   ],
+   "center_unity": [
+    397.0,
+    -21,
+    -118.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -17.8,
+   "connected": [
+    "A18",
+    "ELEV"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/PELEV_Elevator_Bottom_Passage_upgraded.fbx"
+  },
+  {
+   "id": "C18",
+   "name": "Storage Exit Passage",
+   "kind": "corridor",
+   "chapter": 3,
+   "scene": "Corridor_C18_Storage_Exit_Passage",
+   "bounds_source_m": [
+    -457,
+    118,
+    -447,
+    122
+   ],
+   "bounds_unity_min": [
+    457,
+    -21,
+    -118
+   ],
+   "bounds_unity_max": [
+    447,
+    -16.5,
+    -122
+   ],
+   "center_unity": [
+    452.0,
+    -21,
+    -120.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -16.5,
+   "connected": [
+    "A18",
+    "A19"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C18_Storage_Exit_Passage_upgraded.fbx"
+  },
+  {
+   "id": "C19",
+   "name": "Research Hallway",
+   "kind": "corridor",
+   "chapter": 4,
+   "scene": "Corridor_C19_Research_Hallway",
+   "bounds_source_m": [
+    -492,
+    140,
+    -488,
+    146
+   ],
+   "bounds_unity_min": [
+    492,
+    -21,
+    -140
+   ],
+   "bounds_unity_max": [
+    488,
+    -16.5,
+    -146
+   ],
+   "center_unity": [
+    490.0,
+    -21,
+    -143.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -16.5,
+   "connected": [
+    "A19",
+    "A20"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C19_Research_Hallway_upgraded.fbx"
+  },
+  {
+   "id": "C20",
+   "name": "Chamber Access",
+   "kind": "corridor",
+   "chapter": 4,
+   "scene": "Corridor_C20_Chamber_Access",
+   "bounds_source_m": [
+    -520,
+    163,
+    -512,
+    167
+   ],
+   "bounds_unity_min": [
+    520,
+    -21,
+    -163
+   ],
+   "bounds_unity_max": [
+    512,
+    -16.5,
+    -167
+   ],
+   "center_unity": [
+    516.0,
+    -21,
+    -165.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -16.5,
+   "connected": [
+    "A20",
+    "A21"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C20_Chamber_Access_upgraded.fbx"
+  },
+  {
+   "id": "C21",
+   "name": "Medical Corridor",
+   "kind": "corridor",
+   "chapter": 4,
+   "scene": "Corridor_C21_Medical_Corridor",
+   "bounds_source_m": [
+    -540,
+    142,
+    -536,
+    152
+   ],
+   "bounds_unity_min": [
+    540,
+    -21,
+    -142
+   ],
+   "bounds_unity_max": [
+    536,
+    -16.5,
+    -152
+   ],
+   "center_unity": [
+    538.0,
+    -21,
+    -147.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -16.5,
+   "connected": [
+    "A21",
+    "A22"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C21_Medical_Corridor_upgraded.fbx"
+  },
+  {
+   "id": "C22",
+   "name": "Archive Corridor",
+   "kind": "corridor",
+   "chapter": 4,
+   "scene": "Corridor_C22_Archive_Corridor",
+   "bounds_source_m": [
+    -578,
+    124,
+    -570,
+    128
+   ],
+   "bounds_unity_min": [
+    578,
+    -21,
+    -124
+   ],
+   "bounds_unity_max": [
+    570,
+    -16.5,
+    -128
+   ],
+   "center_unity": [
+    574.0,
+    -21,
+    -126.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -16.5,
+   "connected": [
+    "A22",
+    "A23"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C22_Archive_Corridor_upgraded.fbx"
+  },
+  {
+   "id": "C23",
+   "name": "Core Antechamber",
+   "kind": "corridor",
+   "chapter": 4,
+   "scene": "Corridor_C23_Core_Antechamber",
+   "bounds_source_m": [
+    -597,
+    140,
+    -593,
+    152
+   ],
+   "bounds_unity_min": [
+    597,
+    -21,
+    -140
+   ],
+   "bounds_unity_max": [
+    593,
+    -16.5,
+    -152
+   ],
+   "center_unity": [
+    595.0,
+    -21,
+    -146.0
+   ],
+   "floor_y": -21,
+   "ceil_y": -16.5,
+   "connected": [
+    "A23",
+    "A24"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/Corridors/C23_Core_Antechamber_upgraded.fbx"
+  }
+ ],
+ "secret_rooms": [
+  {
+   "id": "S01",
+   "name": "Office Storage Room",
+   "parent_area": "A06",
+   "chapter": 1,
+   "scene": "Secret_S01_Office_Storage_Room",
+   "bounds_source_m": [
+    -37,
+    120,
+    -29,
+    128
+   ],
+   "bounds_unity_min": [
+    37,
+    0,
+    -120
+   ],
+   "bounds_unity_max": [
+    29,
+    3.5,
+    -128
+   ],
+   "center_unity": [
+    33.0,
+    0,
+    -124.0
+   ],
+   "floor_y": 0,
+   "height_m": 3.5,
+   "connected": [
+    "A06"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S01_Office_Storage_Room_upgraded.fbx"
+  },
+  {
+   "id": "S02",
+   "name": "Warehouse Vault",
+   "parent_area": "A10",
+   "chapter": 2,
+   "scene": "Secret_S02_Warehouse_Vault",
+   "bounds_source_m": [
+    -137,
+    38,
+    -121,
+    52
+   ],
+   "bounds_unity_min": [
+    137,
+    0,
+    -38
+   ],
+   "bounds_unity_max": [
+    121,
+    4.5,
+    -52
+   ],
+   "center_unity": [
+    129.0,
+    0,
+    -45.0
+   ],
+   "floor_y": 0,
+   "height_m": 4.5,
+   "connected": [
+    "A10"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S02_Warehouse_Vault_upgraded.fbx"
+  },
+  {
+   "id": "S03",
+   "name": "Tunnel Shrine",
+   "parent_area": "A16",
+   "chapter": 3,
+   "scene": "Secret_S03_Tunnel_Shrine",
+   "bounds_source_m": [
+    -359,
+    86,
+    -345,
+    104
+   ],
+   "bounds_unity_min": [
+    359,
+    -9,
+    -86
+   ],
+   "bounds_unity_max": [
+    345,
+    -5.0,
+    -104
+   ],
+   "center_unity": [
+    352.0,
+    -9,
+    -95.0
+   ],
+   "floor_y": -9,
+   "height_m": 4.0,
+   "connected": [
+    "A16"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S03_Tunnel_Shrine_upgraded.fbx"
+  },
+  {
+   "id": "S04",
+   "name": "Research File Room",
+   "parent_area": "A19",
+   "chapter": 4,
+   "scene": "Secret_S04_Research_File_Room",
+   "bounds_source_m": [
+    -507,
+    88,
+    -495,
+    106
+   ],
+   "bounds_unity_min": [
+    507,
+    -21,
+    -88
+   ],
+   "bounds_unity_max": [
+    495,
+    -17.5,
+    -106
+   ],
+   "center_unity": [
+    501.0,
+    -21,
+    -97.0
+   ],
+   "floor_y": -21,
+   "height_m": 3.5,
+   "connected": [
+    "A19"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S04_Research_File_Room_upgraded.fbx"
+  },
+  {
+   "id": "S05",
+   "name": "Archive Vault",
+   "parent_area": "A22",
+   "chapter": 4,
+   "scene": "Secret_S05_Archive_Vault",
+   "bounds_source_m": [
+    -570,
+    84,
+    -554,
+    110
+   ],
+   "bounds_unity_min": [
+    570,
+    -21,
+    -84
+   ],
+   "bounds_unity_max": [
+    554,
+    -17.0,
+    -110
+   ],
+   "center_unity": [
+    562.0,
+    -21,
+    -97.0
+   ],
+   "floor_y": -21,
+   "height_m": 4.0,
+   "connected": [
+    "A22"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S05_Archive_Vault_upgraded.fbx"
+  },
+  {
+   "id": "S06",
+   "name": "Core Alcove",
+   "parent_area": "A24",
+   "chapter": 4,
+   "scene": "Secret_S06_Core_Alcove",
+   "bounds_source_m": [
+    -578,
+    142,
+    -566,
+    152
+   ],
+   "bounds_unity_min": [
+    578,
+    -21,
+    -142
+   ],
+   "bounds_unity_max": [
+    566,
+    -17.0,
+    -152
+   ],
+   "center_unity": [
+    572.0,
+    -21,
+    -147.0
+   ],
+   "floor_y": -21,
+   "height_m": 4.0,
+   "connected": [
+    "A24"
+   ],
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S06_Core_Alcove_upgraded.fbx"
+  }
+ ],
+ "portals": [
+  {
+   "id": "P01",
+   "kind": "walk",
+   "from": "A01",
+   "to": "C01",
+   "axis": "y",
+   "plane_m": 0,
+   "center_m": 0,
+   "gap_m": [
+    0,
+    0
+   ],
+   "z_m": 0,
+   "width_m": 5.0,
+   "height_m": 4.5,
+   "unity_center": [
+    0,
+    0,
+    0
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P02",
+   "kind": "walk",
+   "from": "C01",
+   "to": "A02",
+   "axis": "y",
+   "plane_m": 6,
+   "center_m": 0,
+   "gap_m": [
+    0,
+    6
+   ],
+   "z_m": 0,
+   "width_m": 5.0,
+   "height_m": 4.5,
+   "unity_center": [
+    0,
+    0,
+    0
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P03",
+   "kind": "walk",
+   "from": "A02",
+   "to": "C02",
+   "axis": "x",
+   "plane_m": 25,
+   "center_m": 44,
+   "gap_m": [
+    25,
+    44
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -44,
+    0,
+    -25
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P04",
+   "kind": "walk",
+   "from": "C02",
+   "to": "A03",
+   "axis": "x",
+   "plane_m": 33,
+   "center_m": 44,
+   "gap_m": [
+    33,
+    44
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -44,
+    0,
+    -33
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P05",
+   "kind": "walk",
+   "from": "A03",
+   "to": "C03",
+   "axis": "y",
+   "plane_m": 52,
+   "center_m": 39,
+   "gap_m": [
+    39,
+    52
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -39,
+    0,
+    -39
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P06",
+   "kind": "walk",
+   "from": "C03",
+   "to": "A04",
+   "axis": "y",
+   "plane_m": 60,
+   "center_m": 39,
+   "gap_m": [
+    39,
+    60
+   ],
+   "z_m": 0,
+   "width_m": 4.0,
+   "height_m": 4.0,
+   "unity_center": [
+    -39,
+    0,
+    -39
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P07",
+   "kind": "walk",
+   "from": "A04",
+   "to": "C04",
+   "axis": "x",
+   "plane_m": 13,
+   "center_m": 74,
+   "gap_m": [
+    13,
+    74
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -74,
+    0,
+    -13
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P08",
+   "kind": "walk",
+   "from": "C04",
+   "to": "A05",
+   "axis": "x",
+   "plane_m": 3,
+   "center_m": 74,
+   "gap_m": [
+    3,
+    74
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -74,
+    0,
+    -3
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P09",
+   "kind": "walk",
+   "from": "A05",
+   "to": "C05",
+   "axis": "y",
+   "plane_m": 86,
+   "center_m": -9,
+   "gap_m": [
+    -9,
+    86
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    9,
+    0,
+    9
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P10",
+   "kind": "walk",
+   "from": "C05",
+   "to": "A06",
+   "axis": "y",
+   "plane_m": 94,
+   "center_m": -9,
+   "gap_m": [
+    -9,
+    94
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    9,
+    0,
+    9
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P11",
+   "kind": "walk",
+   "from": "A06",
+   "to": "C06",
+   "axis": "x",
+   "plane_m": -37,
+   "center_m": 108,
+   "gap_m": [
+    -37,
+    108
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -108,
+    0,
+    37
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P12",
+   "kind": "walk",
+   "from": "C06",
+   "to": "A07",
+   "axis": "x",
+   "plane_m": -47,
+   "center_m": 108,
+   "gap_m": [
+    -47,
+    108
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -108,
+    0,
+    47
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P13",
+   "kind": "walk",
+   "from": "A07",
+   "to": "C07",
+   "axis": "y",
+   "plane_m": 124,
+   "center_m": -65,
+   "gap_m": [
+    -65,
+    124
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    65,
+    0,
+    65
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P14",
+   "kind": "walk",
+   "from": "C07",
+   "to": "A08",
+   "axis": "y",
+   "plane_m": 130,
+   "center_m": -65,
+   "gap_m": [
+    -65,
+    130
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    65,
+    0,
+    65
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P15",
+   "kind": "walk",
+   "from": "A08",
+   "to": "C08",
+   "axis": "x",
+   "plane_m": -105,
+   "center_m": 150,
+   "gap_m": [
+    -105,
+    150
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -150,
+    0,
+    105
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P16",
+   "kind": "walk",
+   "from": "C08",
+   "to": "A09",
+   "axis": "x",
+   "plane_m": -113,
+   "center_m": 150,
+   "gap_m": [
+    -113,
+    150
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -150,
+    0,
+    113
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P17",
+   "kind": "walk",
+   "from": "A09",
+   "to": "C09",
+   "axis": "y",
+   "plane_m": 108,
+   "center_m": -125,
+   "gap_m": [
+    -125,
+    108
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    125,
+    0,
+    125
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P18",
+   "kind": "walk",
+   "from": "C09",
+   "to": "A10",
+   "axis": "y",
+   "plane_m": 100,
+   "center_m": -125,
+   "gap_m": [
+    -125,
+    100
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    125,
+    0,
+    125
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P19",
+   "kind": "walk",
+   "from": "A10",
+   "to": "C10",
+   "axis": "x",
+   "plane_m": -165,
+   "center_m": 76,
+   "gap_m": [
+    -165,
+    76
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -76,
+    0,
+    165
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P20",
+   "kind": "walk",
+   "from": "C10",
+   "to": "A11",
+   "axis": "x",
+   "plane_m": -173,
+   "center_m": 76,
+   "gap_m": [
+    -173,
+    76
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -76,
+    0,
+    173
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P21",
+   "kind": "walk",
+   "from": "A11",
+   "to": "C11",
+   "axis": "y",
+   "plane_m": 94,
+   "center_m": -189,
+   "gap_m": [
+    -189,
+    94
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    189,
+    0,
+    189
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P22",
+   "kind": "walk",
+   "from": "C11",
+   "to": "A12",
+   "axis": "y",
+   "plane_m": 102,
+   "center_m": -189,
+   "gap_m": [
+    -189,
+    102
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    189,
+    0,
+    189
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P23",
+   "kind": "walk",
+   "from": "A12",
+   "to": "C12",
+   "axis": "x",
+   "plane_m": -221,
+   "center_m": 116,
+   "gap_m": [
+    -221,
+    116
+   ],
+   "z_m": 0,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -116,
+    0,
+    221
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P24",
+   "kind": "walk",
+   "from": "C12",
+   "to": "A13",
+   "axis": "x",
+   "plane_m": -245,
+   "center_m": 116,
+   "gap_m": [
+    -245,
+    116
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -116,
+    -9,
+    245
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P25",
+   "kind": "walk",
+   "from": "A13",
+   "to": "C13",
+   "axis": "y",
+   "plane_m": 136,
+   "center_m": -267,
+   "gap_m": [
+    -267,
+    136
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    267,
+    -9,
+    267
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P26",
+   "kind": "walk",
+   "from": "C13",
+   "to": "A14",
+   "axis": "y",
+   "plane_m": 144,
+   "center_m": -267,
+   "gap_m": [
+    -267,
+    144
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    267,
+    -9,
+    267
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P27",
+   "kind": "walk",
+   "from": "A14",
+   "to": "C14",
+   "axis": "x",
+   "plane_m": -303,
+   "center_m": 162,
+   "gap_m": [
+    -303,
+    162
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -162,
+    -9,
+    303
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P28",
+   "kind": "walk",
+   "from": "C14",
+   "to": "A15",
+   "axis": "x",
+   "plane_m": -311,
+   "center_m": 162,
+   "gap_m": [
+    -311,
+    162
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -162,
+    -9,
+    311
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P29",
+   "kind": "walk",
+   "from": "A15",
+   "to": "C15",
+   "axis": "y",
+   "plane_m": 144,
+   "center_m": -333,
+   "gap_m": [
+    -333,
+    144
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    333,
+    -9,
+    333
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P30",
+   "kind": "walk",
+   "from": "C15",
+   "to": "A16",
+   "axis": "y",
+   "plane_m": 132,
+   "center_m": -333,
+   "gap_m": [
+    -333,
+    132
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    333,
+    -9,
+    333
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P31",
+   "kind": "walk",
+   "from": "A16",
+   "to": "C16",
+   "axis": "x",
+   "plane_m": -375,
+   "center_m": 118,
+   "gap_m": [
+    -375,
+    118
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -118,
+    -9,
+    375
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P32",
+   "kind": "walk",
+   "from": "C16",
+   "to": "A17",
+   "axis": "x",
+   "plane_m": -383,
+   "center_m": 118,
+   "gap_m": [
+    -383,
+    118
+   ],
+   "z_m": -9,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -118,
+    -9,
+    383
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P33",
+   "kind": "elevator",
+   "from": "A17",
+   "to": "ELEV",
+   "axis": "z",
+   "plane_m": -9,
+   "center_m": 118,
+   "gap_m": [
+    118,
+    -9
+   ],
+   "z_m": -9,
+   "width_m": 3.0,
+   "height_m": 3.0,
+   "unity_center": [
+    -118,
+    -9,
+    -118
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P34",
+   "kind": "elevator",
+   "from": "ELEV",
+   "to": "PELEV",
+   "axis": "x",
+   "plane_m": -395,
+   "center_m": 118,
+   "gap_m": [
+    -395,
+    118
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -118,
+    -21,
+    395
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P35",
+   "kind": "walk",
+   "from": "PELEV",
+   "to": "A18",
+   "axis": "x",
+   "plane_m": -399,
+   "center_m": 118,
+   "gap_m": [
+    -399,
+    118
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -118,
+    -21,
+    399
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P36",
+   "kind": "walk",
+   "from": "A18",
+   "to": "C18",
+   "axis": "x",
+   "plane_m": -447,
+   "center_m": 120,
+   "gap_m": [
+    -447,
+    120
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -120,
+    -21,
+    447
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P37",
+   "kind": "walk",
+   "from": "C18",
+   "to": "A19",
+   "axis": "x",
+   "plane_m": -457,
+   "center_m": 120,
+   "gap_m": [
+    -457,
+    120
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -120,
+    -21,
+    457
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P38",
+   "kind": "walk",
+   "from": "A19",
+   "to": "C19",
+   "axis": "y",
+   "plane_m": 140,
+   "center_m": -490,
+   "gap_m": [
+    -490,
+    140
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    490,
+    -21,
+    490
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P39",
+   "kind": "walk",
+   "from": "C19",
+   "to": "A20",
+   "axis": "y",
+   "plane_m": 146,
+   "center_m": -490,
+   "gap_m": [
+    -490,
+    146
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    490,
+    -21,
+    490
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P40",
+   "kind": "walk",
+   "from": "A20",
+   "to": "C20",
+   "axis": "x",
+   "plane_m": -512,
+   "center_m": 165,
+   "gap_m": [
+    -512,
+    165
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -165,
+    -21,
+    512
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P41",
+   "kind": "walk",
+   "from": "C20",
+   "to": "A21",
+   "axis": "x",
+   "plane_m": -520,
+   "center_m": 165,
+   "gap_m": [
+    -520,
+    165
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -165,
+    -21,
+    520
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P42",
+   "kind": "walk",
+   "from": "A21",
+   "to": "C21",
+   "axis": "y",
+   "plane_m": 152,
+   "center_m": -538,
+   "gap_m": [
+    -538,
+    152
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    538,
+    -21,
+    538
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P43",
+   "kind": "walk",
+   "from": "C21",
+   "to": "A22",
+   "axis": "y",
+   "plane_m": 142,
+   "center_m": -538,
+   "gap_m": [
+    -538,
+    142
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    538,
+    -21,
+    538
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P44",
+   "kind": "walk",
+   "from": "A22",
+   "to": "C22",
+   "axis": "x",
+   "plane_m": -570,
+   "center_m": 126,
+   "gap_m": [
+    -570,
+    126
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -126,
+    -21,
+    570
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P45",
+   "kind": "walk",
+   "from": "C22",
+   "to": "A23",
+   "axis": "x",
+   "plane_m": -578,
+   "center_m": 126,
+   "gap_m": [
+    -578,
+    126
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    -126,
+    -21,
+    578
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P46",
+   "kind": "walk",
+   "from": "A23",
+   "to": "C23",
+   "axis": "y",
+   "plane_m": 140,
+   "center_m": -595,
+   "gap_m": [
+    -595,
+    140
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    595,
+    -21,
+    595
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P47",
+   "kind": "walk",
+   "from": "C23",
+   "to": "A24",
+   "axis": "y",
+   "plane_m": 152,
+   "center_m": -595,
+   "gap_m": [
+    -595,
+    152
+   ],
+   "z_m": -21,
+   "width_m": 2.4,
+   "height_m": 3.0,
+   "unity_center": [
+    595,
+    -21,
+    595
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P48",
+   "kind": "hidden",
+   "from": "A06",
+   "to": "S01",
+   "axis": "y",
+   "plane_m": 120,
+   "center_m": -33,
+   "gap_m": [
+    -33,
+    120
+   ],
+   "z_m": 0,
+   "width_m": 1.6,
+   "height_m": 2.4,
+   "unity_center": [
+    33,
+    0,
+    33
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P49",
+   "kind": "hidden",
+   "from": "A10",
+   "to": "S02",
+   "axis": "y",
+   "plane_m": 52,
+   "center_m": -129,
+   "gap_m": [
+    -129,
+    52
+   ],
+   "z_m": 0,
+   "width_m": 1.6,
+   "height_m": 2.4,
+   "unity_center": [
+    129,
+    0,
+    129
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P50",
+   "kind": "hidden",
+   "from": "A16",
+   "to": "S03",
+   "axis": "y",
+   "plane_m": 104,
+   "center_m": -352,
+   "gap_m": [
+    -352,
+    104
+   ],
+   "z_m": -9,
+   "width_m": 1.6,
+   "height_m": 2.4,
+   "unity_center": [
+    352,
+    -9,
+    352
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P51",
+   "kind": "hidden",
+   "from": "A19",
+   "to": "S04",
+   "axis": "y",
+   "plane_m": 106,
+   "center_m": -501,
+   "gap_m": [
+    -501,
+    106
+   ],
+   "z_m": -21,
+   "width_m": 1.6,
+   "height_m": 2.4,
+   "unity_center": [
+    501,
+    -21,
+    501
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P52",
+   "kind": "hidden",
+   "from": "A22",
+   "to": "S05",
+   "axis": "y",
+   "plane_m": 110,
+   "center_m": -562,
+   "gap_m": [
+    -562,
+    110
+   ],
+   "z_m": -21,
+   "width_m": 1.6,
+   "height_m": 2.4,
+   "unity_center": [
+    562,
+    -21,
+    562
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  },
+  {
+   "id": "P53",
+   "kind": "hidden",
+   "from": "A24",
+   "to": "S06",
+   "axis": "y",
+   "plane_m": 152,
+   "center_m": -572,
+   "gap_m": [
+    -572,
+    152
+   ],
+   "z_m": -21,
+   "width_m": 1.6,
+   "height_m": 2.4,
+   "unity_center": [
+    572,
+    -21,
+    572
+   ],
+   "note": "axis/plane/center stay in source layout metres for validation; unity_center is the door midpoint."
+  }
+ ],
+ "streaming": {
+  "strategy": "Additive scene loading. Keep the current area + connected corridor/secret scenes + next area loaded. Unload at distance.",
+  "load_distance_m": 25,
+  "unload_distance_m": 45,
+  "chapter_groups": [
+   {
+    "group": "CH1",
+    "areas": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A05",
+     "A06"
+    ],
+    "stream_strategy": "chapter + adjacent portals"
+   },
+   {
+    "group": "CH2",
+    "areas": [
+     "A07",
+     "A08",
+     "A09",
+     "A10",
+     "A11",
+     "A12"
+    ],
+    "stream_strategy": "chapter + adjacent portals"
+   },
+   {
+    "group": "CH3",
+    "areas": [
+     "A13",
+     "A14",
+     "A15",
+     "A16",
+     "A17",
+     "A18"
+    ],
+    "stream_strategy": "chapter + adjacent portals"
+   },
+   {
+    "group": "CH4",
+    "areas": [
+     "A19",
+     "A20",
+     "A21",
+     "A22",
+     "A23",
+     "A24"
+    ],
+    "stream_strategy": "chapter + adjacent portals"
+   }
+  ],
+  "addressables": {
+   "recommended": true,
+   "groups": [
+    "Boot (built-in)",
+    "Chapter01..04 (built-in)",
+    "Area scenes (Addressable: Areas/<chapter>)",
+    "Corridor/secret scenes (Addressable: Corridors/<chapter>)",
+    "Props (Addressable: Props, shared dependency)",
+    "Textures (Addressable: Shared/Textures, shared dependency)"
+   ],
+   "labels": [
+    "area:A01..A24",
+    "chapter:1..4",
+    "corridor",
+    "secret",
+    "puzzle"
+   ],
+   "note": "Additive SceneManager loading works without Addressables. Use Addressables for future Android memory control (per-chapter bundles, shared texture bundle). See docs/10_UNITY_WORLD_SCENES.md."
+  }
+ },
+ "puzzles": [
+  {
+   "id": "PZ01",
+   "name": "Colour-Coded Security Access",
+   "concept": "Security checkpoint access panel",
+   "clue": "clue_board_sequence",
+   "clue_text": "Four colour tiles in order: blue, red, yellow, green. Paper pips count 1-4.",
+   "interaction": "Four large colour buttons on the access panel, left to right: blue, red, yellow, green.",
+   "solution": "Press blue, red, yellow, green.",
+   "scene": "Puzzle_PZ01_Colour_Coded_Security_Access",
+   "locations": [
+    {
+     "area": "A03",
+     "area_name": "Security Checkpoint",
+     "role": "Puzzle setup",
+     "required": [
+      "access_panel",
+      "clue_board_sequence"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ01_Colour_Coded_Security_Access.png"
+   ]
+  },
+  {
+   "id": "PZ02",
+   "name": "Missing Fuse / Reception Bus",
+   "concept": "Reception fuse and electrical panel",
+   "clue": "fuse_panel + fuse_item",
+   "clue_text": "Fuse panel has six sockets; two are visibly empty. One spare fuse lies on the floor.",
+   "interaction": "Six fuse sockets on the panel and the loose fuse item on the floor in front.",
+   "solution": "Fit the fuse into the empty socket that matches the unlit bus indicator.",
+   "scene": "Puzzle_PZ02_Missing_Fuse_Reception_Bus",
+   "locations": [
+    {
+     "area": "A05",
+     "area_name": "Main Reception",
+     "role": "Puzzle setup",
+     "required": [
+      "fuse_panel",
+      "fuse_item",
+      "clue_board_sequence"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ02_Missing_Fuse___Reception_Bus.png"
+   ]
+  },
+  {
+   "id": "PZ03",
+   "name": "Toy Display Sequence",
+   "concept": "Toy showroom display order",
+   "clue": "clue_board_sequence",
+   "clue_text": "Four numbered colour tiles: blue, red, yellow, green. The display repeats the same four colours out of order.",
+   "interaction": "Four toy positions on the central display pedestal.",
+   "solution": "Rearrange the toys to blue, red, yellow, green.",
+   "scene": "Puzzle_PZ03_Toy_Display_Sequence",
+   "locations": [
+    {
+     "area": "A07",
+     "area_name": "Toy Showroom",
+     "role": "Puzzle setup",
+     "required": [
+      "toy_display",
+      "clue_board_sequence"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ03_Toy_Display_Sequence.png"
+   ]
+  },
+  {
+   "id": "PZ04",
+   "name": "Assembly Machine Sequence",
+   "concept": "Assembly hall machine control order",
+   "clue": "clue_board_sequence",
+   "clue_text": "Numbered colour sequence board next to the control pedestal. Console has four matching buttons.",
+   "interaction": "Four colour buttons and lever on the machine console.",
+   "solution": "Start the line in order blue, red, yellow, green.",
+   "scene": "Puzzle_PZ04_Assembly_Machine_Sequence",
+   "locations": [
+    {
+     "area": "A08",
+     "area_name": "Assembly Hall",
+     "role": "Puzzle setup",
+     "required": [
+      "machine_console",
+      "clue_board_sequence"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ04_Assembly_Machine_Sequence.png"
+   ]
+  },
+  {
+   "id": "PZ05",
+   "name": "Symbol and Box Matching",
+   "concept": "Packaging hall symbol/box match",
+   "clue": "clue_board_symbols",
+   "clue_text": "Board shows red square, blue circle, yellow triangle, green cross with order pips 1-4. Four boxes carry the same emblems.",
+   "interaction": "Four symbol boxes and the matching board at the packing station.",
+   "solution": "Place boxes in order red (square), blue (circle), yellow (triangle), green (cross).",
+   "scene": "Puzzle_PZ05_Symbol_and_Box_Matching",
+   "locations": [
+    {
+     "area": "A09",
+     "area_name": "Packaging Hall",
+     "role": "Puzzle setup",
+     "required": [
+      "clue_board_symbols",
+      "symbol_box_red",
+      "symbol_box_blue",
+      "symbol_box_yellow",
+      "symbol_box_green"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ05_Symbol_and_Box_Matching.png"
+   ]
+  },
+  {
+   "id": "PZ06",
+   "name": "Valve and Pressure Gauge",
+   "concept": "Maintenance workshop valve/pressure setup",
+   "clue": "clue_board_gauges",
+   "clue_text": "Three dials with coloured rims and needle angles: orange 30 deg, teal 0 deg, red 60 deg. Manifold wheels use the same colours.",
+   "interaction": "Three colour valve wheels and three gauges on the manifold, plus the large pressure gauge.",
+   "solution": "Set each valve until its gauge needle matches the clue board angle.",
+   "scene": "Puzzle_PZ06_Valve_and_Pressure_Gauge",
+   "locations": [
+    {
+     "area": "A12",
+     "area_name": "Maintenance Workshop",
+     "role": "Puzzle setup",
+     "required": [
+      "valve_manifold",
+      "pressure_gauge",
+      "clue_board_gauges"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ06_Valve_and_Pressure_Gauge.png"
+   ]
+  },
+  {
+   "id": "PZ07",
+   "name": "Power Switch Arrangement",
+   "concept": "Power station electrical switch order",
+   "clue": "clue_board_switches",
+   "clue_text": "Four coloured switch tiles with alternating lever direction and order pips 1-4: blue, orange, red, green.",
+   "interaction": "Four large lever switches on the switchboard, left to right blue, orange, red, green.",
+   "solution": "Throw the levers up/down in the order shown on the board.",
+   "scene": "Puzzle_PZ07_Power_Switch_Arrangement",
+   "locations": [
+    {
+     "area": "A13",
+     "area_name": "Power Station",
+     "role": "Puzzle setup",
+     "required": [
+      "switchboard",
+      "clue_board_switches"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ07_Power_Switch_Arrangement.png"
+   ]
+  },
+  {
+   "id": "PZ08",
+   "name": "Experiment ID and Archive Access",
+   "concept": "Research wing experiment identification and memory archive access",
+   "clue": "clue_board_experiment",
+   "clue_text": "Three specimen tubes: green, blue, red; blue is highlighted.",
+   "interaction": "Research lab console, three specimen containers, then the memory archive terminal in A22.",
+   "solution": "Identify blue in A19, then confirm blue at the A22 memory archive terminal.",
+   "scene": "Puzzle_PZ08_Experiment_ID_and_Archive_Access",
+   "locations": [
+    {
+     "area": "A19",
+     "area_name": "Research Wing",
+     "role": "Experiment identification",
+     "required": [
+      "lab_console",
+      "clue_board_experiment",
+      "experiment_container",
+      "experiment_container_blue",
+      "experiment_container_red"
+     ]
+    },
+    {
+     "area": "A22",
+     "area_name": "Memory Archive",
+     "role": "Memory archive access",
+     "required": [
+      "memory_archive",
+      "lab_console",
+      "clue_board_experiment"
+     ]
+    }
+   ],
+   "preview": [
+    "PZ08_A19_Experiment_identification.png"
+   ]
+  }
+ ]
+}

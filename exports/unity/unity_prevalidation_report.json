@@ -1,0 +1,70 @@
+{
+ "project": "THE FORGOTTEN",
+ "unity_version": "6000.3.10f1",
+ "unity_run": false,
+ "note": "Static pre-import validation only. Unity Editor import itself was NOT run (no valid Unity license).",
+ "errors": [],
+ "warnings": [
+  "Editor MatDef: JSON key(s) not present at top level: ['render_queue']",
+  "Editor MatDef: JSON object lacks field(s) ['render_queue'] (JsonUtility default; check if used)",
+  "Editor SceneDef: JSON object lacks field(s) ['areas', 'parent_area'] (JsonUtility default; check if used)",
+  "Editor LightDef: JSON object lacks field(s) ['size_m'] (JsonUtility default; check if used)"
+ ],
+ "checks": [
+  {
+   "check": "manifest copies",
+   "ok": true,
+   "items": 5,
+   "new_errors": 0
+  },
+  {
+   "check": "67-scene structure and 5 main scenes",
+   "ok": true,
+   "items": 67,
+   "new_errors": 0
+  },
+  {
+   "check": "scene references (FBX, collision, lights, adjacency)",
+   "ok": true,
+   "items": 54,
+   "new_errors": 0
+  },
+  {
+   "check": "world manifest consistency",
+   "ok": true,
+   "items": 54,
+   "new_errors": 0
+  },
+  {
+   "check": "asset manifest (FBX, LOD, colliders, materials)",
+   "ok": true,
+   "items": 50,
+   "new_errors": 0
+  },
+  {
+   "check": "material map and texture settings",
+   "ok": true,
+   "items": 53,
+   "new_errors": 0
+  },
+  {
+   "check": "Editor script and project settings",
+   "ok": true,
+   "items": 18,
+   "new_errors": 0
+  },
+  {
+   "check": "corrected FBX in Unity project",
+   "ok": true,
+   "items": 28,
+   "new_errors": 0
+  },
+  {
+   "check": "preparation counts",
+   "ok": true,
+   "items": 9,
+   "new_errors": 0
+  }
+ ],
+ "result": "PASS"
+}

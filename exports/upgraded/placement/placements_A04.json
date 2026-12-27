@@ -1,0 +1,255 @@
+{
+ "id": "A04",
+ "theme": "Loading Dock - stalled NOVA TOYS shipment",
+ "placed": [
+  {
+   "kind": "pallet_stack",
+   "x": 24.0,
+   "y": 76.0,
+   "z": 0.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "pallet_stack",
+   "x": 24.8,
+   "y": 79.8,
+   "z": 0.0,
+   "rot": 10,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": 29.0,
+   "y": 68.0,
+   "z": 0.0,
+   "rot": 25,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": 55.8,
+   "y": 66.16,
+   "z": 0,
+   "rot": 270,
+   "scale": 0.95,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": 14.75,
+   "y": 76.5,
+   "z": 0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "warning_board",
+   "x": 41.35,
+   "y": 79.85,
+   "z": 0.0,
+   "rot": 180,
+   "scale": 1.1,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": 24.0,
+   "y": 60.19,
+   "z": 1.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": 46.0,
+   "y": 86.8,
+   "z": 0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": 40.28,
+   "y": 87.81,
+   "z": 2.2,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": 56.81,
+   "y": 71.76,
+   "z": 4.4,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "security_camera",
+   "x": 42.92,
+   "y": 60.19,
+   "z": 4.6,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": 35.0,
+   "y": 76.0,
+   "z": 10.92,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": 39.0,
+   "y": 69.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 2.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": 47.0,
+   "y": 77.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.5,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "toy_parts",
+   "x": 32.0,
+   "y": 67.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "toy_doll",
+   "x": 29.5,
+   "y": 67.2,
+   "z": 0.0,
+   "rot": 40,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "teddy_bear",
+   "x": 44.0,
+   "y": 69.0,
+   "z": 0.0,
+   "rot": 110,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": 34.0,
+   "y": 76.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 0,
+   "edge": "N",
+   "t": 0.18,
+   "z": 4.2,
+   "size": [
+    2.2,
+    2.2
+   ]
+  },
+  {
+   "cell": 7,
+   "edge": "W",
+   "t": 0.439,
+   "z": 3.2,
+   "size": [
+    1.3,
+    1.0
+   ]
+  },
+  {
+   "cell": 2,
+   "edge": "E",
+   "t": 0.2,
+   "z": 3.4,
+   "size": [
+    1.2,
+    1.2
+   ]
+  },
+  {
+   "cell": 15,
+   "edge": "S",
+   "t": 0.15,
+   "z": 3.2,
+   "size": [
+    1.1,
+    1.5
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A04_Upper_N_0",
+  "UPG_A04_Band_N_0",
+  "UPG_A04_Stripe_N_0",
+  "UPG_A04_Upper_E_0",
+  "UPG_A04_Band_E_0",
+  "UPG_A04_Stripe_E_0",
+  "UPG_A04_Upper_S_0",
+  "UPG_A04_Band_S_0",
+  "UPG_A04_Stripe_S_0",
+  "UPG_A04_Upper_S_1",
+  "UPG_A04_Band_S_1",
+  "UPG_A04_Stripe_S_1",
+  "UPG_A04_Upper_W_0",
+  "UPG_A04_Band_W_0",
+  "UPG_A04_Stripe_W_0",
+  "UPG_A04_Upper_W_1",
+  "UPG_A04_Band_W_1",
+  "UPG_A04_Stripe_W_1",
+  "UPG_A04_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A04_Stain_0",
+  "UPG_A04_Stain_1",
+  "UPG_A04_Stain_2"
+ ]
+}

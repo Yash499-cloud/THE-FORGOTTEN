@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_archive_box_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_archive_box_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 18,
+ "vertices": 20,
+ "materials": [
+  "U_cardboard",
+  "U_paper",
+  "U_cream"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.735,
+  -0.215,
+  -0.0
+ ],
+ "bounds_max": [
+  4.265,
+  0.215,
+  0.4075
+ ],
+ "nodes": [
+  {
+   "name": "SMU_archive_box_LOD1",
+   "tris": 18,
+   "materials": [
+    "U_cardboard",
+    "U_paper",
+    "U_cream"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.53,
+  0.43,
+  0.4075
+ ],
+ "glb_bytes": 4356
+}

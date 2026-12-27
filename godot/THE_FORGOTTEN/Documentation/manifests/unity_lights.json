@@ -1,0 +1,6877 @@
+{
+ "meta": {
+  "source": "exports/upgraded/blend/areas + connectors (lights only)",
+  "units": "pos_m in Blender metres Z-up; unity_pos = [-x, z, -y]",
+  "intensity_note": "power_w is Blender watt value; tune Unity light intensity in editor. Not a photometric conversion."
+ },
+ "counts": {
+  "rooms": 54,
+  "lights": 268
+ },
+ "rooms": {
+  "A01": {
+   "id": "A01",
+   "type": "area",
+   "chapter": 1,
+   "name": "Forgotten Forest Road",
+   "lights": [
+    {
+     "name": "L_A01_0",
+     "type": "POINT",
+     "room": "A01",
+     "chapter": 1,
+     "pos_m": [
+      -5.6,
+      -40.5,
+      11.16
+     ],
+     "unity_pos": [
+      5.6,
+      11.16,
+      40.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 846.4,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A01_1",
+     "type": "POINT",
+     "room": "A01",
+     "chapter": 1,
+     "pos_m": [
+      -2.8,
+      -19.5,
+      11.16
+     ],
+     "unity_pos": [
+      2.8,
+      11.16,
+      19.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 956.8,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A01_2",
+     "type": "POINT",
+     "room": "A01",
+     "chapter": 1,
+     "pos_m": [
+      0.0,
+      -40.5,
+      11.16
+     ],
+     "unity_pos": [
+      -0.0,
+      11.16,
+      40.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 846.4,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A01_3",
+     "type": "POINT",
+     "room": "A01",
+     "chapter": 1,
+     "pos_m": [
+      2.8,
+      -19.5,
+      11.16
+     ],
+     "unity_pos": [
+      -2.8,
+      11.16,
+      19.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 956.8,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A01_4",
+     "type": "POINT",
+     "room": "A01",
+     "chapter": 1,
+     "pos_m": [
+      5.6,
+      -40.5,
+      11.16
+     ],
+     "unity_pos": [
+      -5.6,
+      11.16,
+      40.5
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 846.4,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A01_Moon",
+     "type": "SUN",
+     "room": "A01",
+     "chapter": 1,
+     "pos_m": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "unity_pos": [
+      -0.0,
+      0.0,
+      -0.0
+     ],
+     "color": [
+      0.45,
+      0.6,
+      0.9
+     ],
+     "power_w": 0.06,
+     "shadow": true,
+     "radius_m": 0.0
+    },
+    {
+     "name": "UPG_A01_Accent",
+     "type": "POINT",
+     "room": "A01",
+     "chapter": 1,
+     "pos_m": [
+      -2.5,
+      -38.0,
+      4.0
+     ],
+     "unity_pos": [
+      2.5,
+      4.0,
+      38.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 285.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A02": {
+   "id": "A02",
+   "type": "area",
+   "chapter": 1,
+   "name": "Abandoned Parking Lot",
+   "lights": [
+    {
+     "name": "L_A02_0",
+     "type": "POINT",
+     "room": "A02",
+     "chapter": 1,
+     "pos_m": [
+      -20.0,
+      20.3,
+      6.2
+     ],
+     "unity_pos": [
+      20.0,
+      6.2,
+      -20.3
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 846.4,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A02_1",
+     "type": "POINT",
+     "room": "A02",
+     "chapter": 1,
+     "pos_m": [
+      -10.0,
+      35.7,
+      6.2
+     ],
+     "unity_pos": [
+      10.0,
+      6.2,
+      -35.7
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 956.8,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A02_2",
+     "type": "POINT",
+     "room": "A02",
+     "chapter": 1,
+     "pos_m": [
+      0.0,
+      20.3,
+      6.2
+     ],
+     "unity_pos": [
+      -0.0,
+      6.2,
+      -20.3
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 846.4,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A02_3",
+     "type": "POINT",
+     "room": "A02",
+     "chapter": 1,
+     "pos_m": [
+      10.0,
+      35.7,
+      6.2
+     ],
+     "unity_pos": [
+      -10.0,
+      6.2,
+      -35.7
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 956.8,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A02_4",
+     "type": "POINT",
+     "room": "A02",
+     "chapter": 1,
+     "pos_m": [
+      20.0,
+      20.3,
+      6.2
+     ],
+     "unity_pos": [
+      -20.0,
+      6.2,
+      -20.3
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 846.4,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A02_Moon",
+     "type": "SUN",
+     "room": "A02",
+     "chapter": 1,
+     "pos_m": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "unity_pos": [
+      -0.0,
+      0.0,
+      -0.0
+     ],
+     "color": [
+      0.45,
+      0.6,
+      0.9
+     ],
+     "power_w": 0.06,
+     "shadow": true,
+     "radius_m": 0.0
+    },
+    {
+     "name": "UPG_A02_Accent",
+     "type": "POINT",
+     "room": "A02",
+     "chapter": 1,
+     "pos_m": [
+      7.0,
+      30.0,
+      4.5
+     ],
+     "unity_pos": [
+      -7.0,
+      4.5,
+      -30.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 315.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A03": {
+   "id": "A03",
+   "type": "area",
+   "chapter": 1,
+   "name": "Security Checkpoint",
+   "lights": [
+    {
+     "name": "L_A03_0",
+     "type": "POINT",
+     "room": "A03",
+     "chapter": 1,
+     "pos_m": [
+      34.5,
+      41.2,
+      3.9
+     ],
+     "unity_pos": [
+      -34.5,
+      3.9,
+      -41.2
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 276.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A03_1",
+     "type": "POINT",
+     "room": "A03",
+     "chapter": 1,
+     "pos_m": [
+      37.5,
+      46.8,
+      3.9
+     ],
+     "unity_pos": [
+      -37.5,
+      3.9,
+      -46.8
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 312.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A03_2",
+     "type": "POINT",
+     "room": "A03",
+     "chapter": 1,
+     "pos_m": [
+      40.5,
+      41.2,
+      3.9
+     ],
+     "unity_pos": [
+      -40.5,
+      3.9,
+      -41.2
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 276.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A03_3",
+     "type": "POINT",
+     "room": "A03",
+     "chapter": 1,
+     "pos_m": [
+      43.5,
+      46.8,
+      3.9
+     ],
+     "unity_pos": [
+      -43.5,
+      3.9,
+      -46.8
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 312.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "UPG_A03_Accent",
+     "type": "POINT",
+     "room": "A03",
+     "chapter": 1,
+     "pos_m": [
+      36.0,
+      45.0,
+      2.6
+     ],
+     "unity_pos": [
+      -36.0,
+      2.6,
+      -45.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 195.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A04": {
+   "id": "A04",
+   "type": "area",
+   "chapter": 1,
+   "name": "Loading Dock",
+   "lights": [
+    {
+     "name": "L_A04_0",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      15.75,
+      69.1,
+      6.82
+     ],
+     "unity_pos": [
+      -15.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A04_1",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      21.25,
+      78.9,
+      6.82
+     ],
+     "unity_pos": [
+      -21.25,
+      6.82,
+      -78.9
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A04_2",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      26.75,
+      69.1,
+      6.82
+     ],
+     "unity_pos": [
+      -26.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A04_3",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      32.25,
+      78.9,
+      6.82
+     ],
+     "unity_pos": [
+      -32.25,
+      6.82,
+      -78.9
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A04_4",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      37.75,
+      69.1,
+      6.82
+     ],
+     "unity_pos": [
+      -37.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A04_5",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      43.25,
+      78.9,
+      6.82
+     ],
+     "unity_pos": [
+      -43.25,
+      6.82,
+      -78.9
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A04_6",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      48.75,
+      69.1,
+      6.82
+     ],
+     "unity_pos": [
+      -48.75,
+      6.82,
+      -69.1
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A04_7",
+     "type": "POINT",
+     "room": "A04",
+     "chapter": 1,
+     "pos_m": [
+      25.0,
+      72.0,
+      5.2
+     ],
+     "unity_pos": [
+      -25.0,
+      5.2,
+      -72.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A05": {
+   "id": "A05",
+   "type": "area",
+   "chapter": 1,
+   "name": "Main Reception",
+   "lights": [
+    {
+     "name": "L_A05_0",
+     "type": "POINT",
+     "room": "A05",
+     "chapter": 1,
+     "pos_m": [
+      -19.0,
+      71.15,
+      4.2
+     ],
+     "unity_pos": [
+      19.0,
+      4.2,
+      -71.15
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 546.48,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A05_1",
+     "type": "POINT",
+     "room": "A05",
+     "chapter": 1,
+     "pos_m": [
+      -15.0,
+      78.85,
+      4.2
+     ],
+     "unity_pos": [
+      15.0,
+      4.2,
+      -78.85
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 617.76,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A05_2",
+     "type": "POINT",
+     "room": "A05",
+     "chapter": 1,
+     "pos_m": [
+      -11.0,
+      71.15,
+      4.2
+     ],
+     "unity_pos": [
+      11.0,
+      4.2,
+      -71.15
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 546.48,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A05_3",
+     "type": "POINT",
+     "room": "A05",
+     "chapter": 1,
+     "pos_m": [
+      -7.0,
+      78.85,
+      4.2
+     ],
+     "unity_pos": [
+      7.0,
+      4.2,
+      -78.85
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 617.76,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A05_4",
+     "type": "POINT",
+     "room": "A05",
+     "chapter": 1,
+     "pos_m": [
+      -3.0,
+      71.15,
+      4.2
+     ],
+     "unity_pos": [
+      3.0,
+      4.2,
+      -71.15
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 546.48,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A05_5",
+     "type": "POINT",
+     "room": "A05",
+     "chapter": 1,
+     "pos_m": [
+      1.0,
+      78.85,
+      4.2
+     ],
+     "unity_pos": [
+      -1.0,
+      4.2,
+      -78.85
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 617.76,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "UPG_A05_Accent",
+     "type": "POINT",
+     "room": "A05",
+     "chapter": 1,
+     "pos_m": [
+      -7.0,
+      76.0,
+      3.0
+     ],
+     "unity_pos": [
+      7.0,
+      3.0,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 210.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A06": {
+   "id": "A06",
+   "type": "area",
+   "chapter": 1,
+   "name": "Office Wing",
+   "lights": [
+    {
+     "name": "L_A06_0",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -15.0,
+      109.0,
+      2.8
+     ],
+     "unity_pos": [
+      15.0,
+      2.8,
+      -109.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A06_1",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -30.25,
+      111.55,
+      3.6
+     ],
+     "unity_pos": [
+      30.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A06_2",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -25.75,
+      102.45,
+      3.6
+     ],
+     "unity_pos": [
+      25.75,
+      3.6,
+      -102.45
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A06_3",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -21.25,
+      111.55,
+      3.6
+     ],
+     "unity_pos": [
+      21.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A06_4",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -16.75,
+      102.45,
+      3.6
+     ],
+     "unity_pos": [
+      16.75,
+      3.6,
+      -102.45
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A06_5",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -12.25,
+      111.55,
+      3.6
+     ],
+     "unity_pos": [
+      12.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A06_6",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -7.75,
+      102.45,
+      3.6
+     ],
+     "unity_pos": [
+      7.75,
+      3.6,
+      -102.45
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A06_7",
+     "type": "POINT",
+     "room": "A06",
+     "chapter": 1,
+     "pos_m": [
+      -3.25,
+      111.55,
+      3.6
+     ],
+     "unity_pos": [
+      3.25,
+      3.6,
+      -111.55
+     ],
+     "color": [
+      0.48,
+      0.62,
+      0.86
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A07": {
+   "id": "A07",
+   "type": "area",
+   "chapter": 2,
+   "name": "Toy Showroom",
+   "lights": [
+    {
+     "name": "L_A07_0",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -65.0,
+      110.0,
+      4.4
+     ],
+     "unity_pos": [
+      65.0,
+      4.4,
+      -110.0
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A07_1",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -76.25,
+      113.6,
+      4.2
+     ],
+     "unity_pos": [
+      76.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A07_2",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -71.75,
+      102.4,
+      4.2
+     ],
+     "unity_pos": [
+      71.75,
+      4.2,
+      -102.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A07_3",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -67.25,
+      113.6,
+      4.2
+     ],
+     "unity_pos": [
+      67.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A07_4",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -62.75,
+      102.4,
+      4.2
+     ],
+     "unity_pos": [
+      62.75,
+      4.2,
+      -102.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A07_5",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -58.25,
+      113.6,
+      4.2
+     ],
+     "unity_pos": [
+      58.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A07_6",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -53.75,
+      102.4,
+      4.2
+     ],
+     "unity_pos": [
+      53.75,
+      4.2,
+      -102.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A07_7",
+     "type": "POINT",
+     "room": "A07",
+     "chapter": 2,
+     "pos_m": [
+      -49.25,
+      113.6,
+      4.2
+     ],
+     "unity_pos": [
+      49.25,
+      4.2,
+      -113.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A08": {
+   "id": "A08",
+   "type": "area",
+   "chapter": 2,
+   "name": "Assembly Hall",
+   "lights": [
+    {
+     "name": "L_A08_0",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -67.0,
+      151.0,
+      5.4
+     ],
+     "unity_pos": [
+      67.0,
+      5.4,
+      -151.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A08_1",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -93.0,
+      158.35,
+      7.44
+     ],
+     "unity_pos": [
+      93.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A08_2",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -85.0,
+      143.65,
+      7.44
+     ],
+     "unity_pos": [
+      85.0,
+      7.44,
+      -143.65
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A08_3",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -77.0,
+      158.35,
+      7.44
+     ],
+     "unity_pos": [
+      77.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A08_4",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -69.0,
+      143.65,
+      7.44
+     ],
+     "unity_pos": [
+      69.0,
+      7.44,
+      -143.65
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A08_5",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -61.0,
+      158.35,
+      7.44
+     ],
+     "unity_pos": [
+      61.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A08_6",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -53.0,
+      143.65,
+      7.44
+     ],
+     "unity_pos": [
+      53.0,
+      7.44,
+      -143.65
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A08_7",
+     "type": "POINT",
+     "room": "A08",
+     "chapter": 2,
+     "pos_m": [
+      -45.0,
+      158.35,
+      7.44
+     ],
+     "unity_pos": [
+      45.0,
+      7.44,
+      -158.35
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A09": {
+   "id": "A09",
+   "type": "area",
+   "chapter": 2,
+   "name": "Packaging Hall",
+   "lights": [
+    {
+     "name": "L_A09_0",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -124.0,
+      142.0,
+      4.8
+     ],
+     "unity_pos": [
+      124.0,
+      4.8,
+      -142.0
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A09_1",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -132.5,
+      145.8,
+      5.58
+     ],
+     "unity_pos": [
+      132.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A09_2",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -129.5,
+      126.2,
+      5.58
+     ],
+     "unity_pos": [
+      129.5,
+      5.58,
+      -126.2
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A09_3",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -126.5,
+      145.8,
+      5.58
+     ],
+     "unity_pos": [
+      126.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A09_4",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -123.5,
+      126.2,
+      5.58
+     ],
+     "unity_pos": [
+      123.5,
+      5.58,
+      -126.2
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A09_5",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -120.5,
+      145.8,
+      5.58
+     ],
+     "unity_pos": [
+      120.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A09_6",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -117.5,
+      126.2,
+      5.58
+     ],
+     "unity_pos": [
+      117.5,
+      5.58,
+      -126.2
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A09_7",
+     "type": "POINT",
+     "room": "A09",
+     "chapter": 2,
+     "pos_m": [
+      -114.5,
+      145.8,
+      5.58
+     ],
+     "unity_pos": [
+      114.5,
+      5.58,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A10": {
+   "id": "A10",
+   "type": "area",
+   "chapter": 2,
+   "name": "Main Warehouse",
+   "lights": [
+    {
+     "name": "L_A10_0",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -131.0,
+      84.0,
+      5.6
+     ],
+     "unity_pos": [
+      131.0,
+      5.6,
+      -84.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A10_1",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -152.25,
+      84.4,
+      8.06
+     ],
+     "unity_pos": [
+      152.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A10_2",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -143.75,
+      67.6,
+      8.06
+     ],
+     "unity_pos": [
+      143.75,
+      8.06,
+      -67.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A10_3",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -135.25,
+      84.4,
+      8.06
+     ],
+     "unity_pos": [
+      135.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A10_4",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -126.75,
+      67.6,
+      8.06
+     ],
+     "unity_pos": [
+      126.75,
+      8.06,
+      -67.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A10_5",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -118.25,
+      84.4,
+      8.06
+     ],
+     "unity_pos": [
+      118.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A10_6",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -109.75,
+      67.6,
+      8.06
+     ],
+     "unity_pos": [
+      109.75,
+      8.06,
+      -67.6
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A10_7",
+     "type": "POINT",
+     "room": "A10",
+     "chapter": 2,
+     "pos_m": [
+      -101.25,
+      84.4,
+      8.06
+     ],
+     "unity_pos": [
+      101.25,
+      8.06,
+      -84.4
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A11": {
+   "id": "A11",
+   "type": "area",
+   "chapter": 2,
+   "name": "Toy Testing Arena",
+   "lights": [
+    {
+     "name": "L_A11_0",
+     "type": "POINT",
+     "room": "A11",
+     "chapter": 2,
+     "pos_m": [
+      -195.0,
+      71.05,
+      4.96
+     ],
+     "unity_pos": [
+      195.0,
+      4.96,
+      -71.05
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 766.67,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A11_1",
+     "type": "POINT",
+     "room": "A11",
+     "chapter": 2,
+     "pos_m": [
+      -191.0,
+      82.95,
+      4.96
+     ],
+     "unity_pos": [
+      191.0,
+      4.96,
+      -82.95
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 866.67,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A11_2",
+     "type": "POINT",
+     "room": "A11",
+     "chapter": 2,
+     "pos_m": [
+      -187.0,
+      71.05,
+      4.96
+     ],
+     "unity_pos": [
+      187.0,
+      4.96,
+      -71.05
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 766.67,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A11_3",
+     "type": "POINT",
+     "room": "A11",
+     "chapter": 2,
+     "pos_m": [
+      -183.0,
+      82.95,
+      4.96
+     ],
+     "unity_pos": [
+      183.0,
+      4.96,
+      -82.95
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 866.67,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A11_4",
+     "type": "POINT",
+     "room": "A11",
+     "chapter": 2,
+     "pos_m": [
+      -179.0,
+      71.05,
+      4.96
+     ],
+     "unity_pos": [
+      179.0,
+      4.96,
+      -71.05
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 766.67,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A11_5",
+     "type": "POINT",
+     "room": "A11",
+     "chapter": 2,
+     "pos_m": [
+      -175.0,
+      82.95,
+      4.96
+     ],
+     "unity_pos": [
+      175.0,
+      4.96,
+      -82.95
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 866.67,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "UPG_A11_Accent",
+     "type": "POINT",
+     "room": "A11",
+     "chapter": 2,
+     "pos_m": [
+      -185.0,
+      81.0,
+      4.2
+     ],
+     "unity_pos": [
+      185.0,
+      4.2,
+      -81.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 210.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A12": {
+   "id": "A12",
+   "type": "area",
+   "chapter": 2,
+   "name": "Maintenance Workshop",
+   "lights": [
+    {
+     "name": "L_A12_0",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -202.0,
+      115.0,
+      3.6
+     ],
+     "unity_pos": [
+      202.0,
+      3.6,
+      -115.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A12_1",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -214.62,
+      120.9,
+      4.2
+     ],
+     "unity_pos": [
+      214.62,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A12_2",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -210.38,
+      111.1,
+      4.2
+     ],
+     "unity_pos": [
+      210.38,
+      4.2,
+      -111.1
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A12_3",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -206.12,
+      120.9,
+      4.2
+     ],
+     "unity_pos": [
+      206.12,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A12_4",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -201.88,
+      111.1,
+      4.2
+     ],
+     "unity_pos": [
+      201.88,
+      4.2,
+      -111.1
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A12_5",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -197.62,
+      120.9,
+      4.2
+     ],
+     "unity_pos": [
+      197.62,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A12_6",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -193.38,
+      111.1,
+      4.2
+     ],
+     "unity_pos": [
+      193.38,
+      4.2,
+      -111.1
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A12_7",
+     "type": "POINT",
+     "room": "A12",
+     "chapter": 2,
+     "pos_m": [
+      -189.12,
+      120.9,
+      4.2
+     ],
+     "unity_pos": [
+      189.12,
+      4.2,
+      -120.9
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A13": {
+   "id": "A13",
+   "type": "area",
+   "chapter": 3,
+   "name": "Power Station",
+   "lights": [
+    {
+     "name": "L_A13_0",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -265.0,
+      120.0,
+      -5.0
+     ],
+     "unity_pos": [
+      265.0,
+      -5.0,
+      -120.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A13_1",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -280.75,
+      123.65,
+      -2.8
+     ],
+     "unity_pos": [
+      280.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A13_2",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -275.25,
+      110.35,
+      -2.8
+     ],
+     "unity_pos": [
+      275.25,
+      -2.8,
+      -110.35
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A13_3",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -269.75,
+      123.65,
+      -2.8
+     ],
+     "unity_pos": [
+      269.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A13_4",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -264.25,
+      110.35,
+      -2.8
+     ],
+     "unity_pos": [
+      264.25,
+      -2.8,
+      -110.35
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A13_5",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -258.75,
+      123.65,
+      -2.8
+     ],
+     "unity_pos": [
+      258.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A13_6",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -253.25,
+      110.35,
+      -2.8
+     ],
+     "unity_pos": [
+      253.25,
+      -2.8,
+      -110.35
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A13_7",
+     "type": "POINT",
+     "room": "A13",
+     "chapter": 3,
+     "pos_m": [
+      -247.75,
+      123.65,
+      -2.8
+     ],
+     "unity_pos": [
+      247.75,
+      -2.8,
+      -123.65
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A14": {
+   "id": "A14",
+   "type": "area",
+   "chapter": 3,
+   "name": "Pipe Network",
+   "lights": [
+    {
+     "name": "L_A14_0",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -299.25,
+      155.7,
+      -5.1
+     ],
+     "unity_pos": [
+      299.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A14_1",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -291.75,
+      168.3,
+      -5.1
+     ],
+     "unity_pos": [
+      291.75,
+      -5.1,
+      -168.3
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A14_2",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -284.25,
+      155.7,
+      -5.1
+     ],
+     "unity_pos": [
+      284.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A14_3",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -276.75,
+      168.3,
+      -5.1
+     ],
+     "unity_pos": [
+      276.75,
+      -5.1,
+      -168.3
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A14_4",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -269.25,
+      155.7,
+      -5.1
+     ],
+     "unity_pos": [
+      269.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A14_5",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -261.75,
+      168.3,
+      -5.1
+     ],
+     "unity_pos": [
+      261.75,
+      -5.1,
+      -168.3
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A14_6",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -254.25,
+      155.7,
+      -5.1
+     ],
+     "unity_pos": [
+      254.25,
+      -5.1,
+      -155.7
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A14_7",
+     "type": "POINT",
+     "room": "A14",
+     "chapter": 3,
+     "pos_m": [
+      -277.0,
+      162.0,
+      -6.2
+     ],
+     "unity_pos": [
+      277.0,
+      -6.2,
+      -162.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A15": {
+   "id": "A15",
+   "type": "area",
+   "chapter": 3,
+   "name": "Water Treatment Facility",
+   "lights": [
+    {
+     "name": "L_A15_0",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -333.0,
+      169.0,
+      -4.4
+     ],
+     "unity_pos": [
+      333.0,
+      -4.4,
+      -169.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A15_1",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -346.75,
+      173.7,
+      -2.8
+     ],
+     "unity_pos": [
+      346.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A15_2",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -341.25,
+      158.3,
+      -2.8
+     ],
+     "unity_pos": [
+      341.25,
+      -2.8,
+      -158.3
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A15_3",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -335.75,
+      173.7,
+      -2.8
+     ],
+     "unity_pos": [
+      335.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A15_4",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -330.25,
+      158.3,
+      -2.8
+     ],
+     "unity_pos": [
+      330.25,
+      -2.8,
+      -158.3
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A15_5",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -324.75,
+      173.7,
+      -2.8
+     ],
+     "unity_pos": [
+      324.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A15_6",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -319.25,
+      158.3,
+      -2.8
+     ],
+     "unity_pos": [
+      319.25,
+      -2.8,
+      -158.3
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A15_7",
+     "type": "POINT",
+     "room": "A15",
+     "chapter": 3,
+     "pos_m": [
+      -313.75,
+      173.7,
+      -2.8
+     ],
+     "unity_pos": [
+      313.75,
+      -2.8,
+      -173.7
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A16": {
+   "id": "A16",
+   "type": "area",
+   "chapter": 3,
+   "name": "Flooded Tunnels",
+   "lights": [
+    {
+     "name": "L_A16_0",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -370.62,
+      113.1,
+      -4.8
+     ],
+     "unity_pos": [
+      370.62,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A16_1",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -361.88,
+      122.9,
+      -4.8
+     ],
+     "unity_pos": [
+      361.88,
+      -4.8,
+      -122.9
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A16_2",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -353.12,
+      113.1,
+      -4.8
+     ],
+     "unity_pos": [
+      353.12,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A16_3",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -344.38,
+      122.9,
+      -4.8
+     ],
+     "unity_pos": [
+      344.38,
+      -4.8,
+      -122.9
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A16_4",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -335.62,
+      113.1,
+      -4.8
+     ],
+     "unity_pos": [
+      335.62,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A16_5",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -326.88,
+      122.9,
+      -4.8
+     ],
+     "unity_pos": [
+      326.88,
+      -4.8,
+      -122.9
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A16_6",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -318.12,
+      113.1,
+      -4.8
+     ],
+     "unity_pos": [
+      318.12,
+      -4.8,
+      -113.1
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A16_7",
+     "type": "POINT",
+     "room": "A16",
+     "chapter": 3,
+     "pos_m": [
+      -346.0,
+      118.0,
+      -6.8
+     ],
+     "unity_pos": [
+      346.0,
+      -6.8,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A17": {
+   "id": "A17",
+   "type": "area",
+   "chapter": 3,
+   "name": "Cargo Elevator",
+   "lights": [
+    {
+     "name": "L_A17_0",
+     "type": "POINT",
+     "room": "A17",
+     "chapter": 3,
+     "pos_m": [
+      -397.67,
+      114.5,
+      -4.8
+     ],
+     "unity_pos": [
+      397.67,
+      -4.8,
+      -114.5
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 368.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A17_1",
+     "type": "POINT",
+     "room": "A17",
+     "chapter": 3,
+     "pos_m": [
+      -395.0,
+      121.5,
+      -4.8
+     ],
+     "unity_pos": [
+      395.0,
+      -4.8,
+      -121.5
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 416.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A17_2",
+     "type": "POINT",
+     "room": "A17",
+     "chapter": 3,
+     "pos_m": [
+      -392.33,
+      114.5,
+      -4.8
+     ],
+     "unity_pos": [
+      392.33,
+      -4.8,
+      -114.5
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 368.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A17_3",
+     "type": "POINT",
+     "room": "A17",
+     "chapter": 3,
+     "pos_m": [
+      -389.67,
+      121.5,
+      -4.8
+     ],
+     "unity_pos": [
+      389.67,
+      -4.8,
+      -121.5
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 416.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A17_4",
+     "type": "POINT",
+     "room": "A17",
+     "chapter": 3,
+     "pos_m": [
+      -387.0,
+      114.5,
+      -4.8
+     ],
+     "unity_pos": [
+      387.0,
+      -4.8,
+      -114.5
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 368.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A17_5",
+     "type": "POINT",
+     "room": "A17",
+     "chapter": 3,
+     "pos_m": [
+      -384.33,
+      121.5,
+      -4.8
+     ],
+     "unity_pos": [
+      384.33,
+      -4.8,
+      -121.5
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 416.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "UPG_A17_Accent",
+     "type": "POINT",
+     "room": "A17",
+     "chapter": 3,
+     "pos_m": [
+      -391.0,
+      120.0,
+      -5.8
+     ],
+     "unity_pos": [
+      391.0,
+      -5.8,
+      -120.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 180.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A18": {
+   "id": "A18",
+   "type": "area",
+   "chapter": 3,
+   "name": "Underground Storage",
+   "lights": [
+    {
+     "name": "L_A18_0",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -423.0,
+      124.0,
+      -17.6
+     ],
+     "unity_pos": [
+      423.0,
+      -17.6,
+      -124.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A18_1",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -438.0,
+      128.4,
+      -16.04
+     ],
+     "unity_pos": [
+      438.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A18_2",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -432.0,
+      111.6,
+      -16.04
+     ],
+     "unity_pos": [
+      432.0,
+      -16.04,
+      -111.6
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A18_3",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -426.0,
+      128.4,
+      -16.04
+     ],
+     "unity_pos": [
+      426.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A18_4",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -420.0,
+      111.6,
+      -16.04
+     ],
+     "unity_pos": [
+      420.0,
+      -16.04,
+      -111.6
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A18_5",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -414.0,
+      128.4,
+      -16.04
+     ],
+     "unity_pos": [
+      414.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A18_6",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -408.0,
+      111.6,
+      -16.04
+     ],
+     "unity_pos": [
+      408.0,
+      -16.04,
+      -111.6
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A18_7",
+     "type": "POINT",
+     "room": "A18",
+     "chapter": 3,
+     "pos_m": [
+      -402.0,
+      128.4,
+      -16.04
+     ],
+     "unity_pos": [
+      402.0,
+      -16.04,
+      -128.4
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A19": {
+   "id": "A19",
+   "type": "area",
+   "chapter": 4,
+   "name": "Research Wing",
+   "lights": [
+    {
+     "name": "L_A19_0",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -482.0,
+      125.0,
+      -17.6
+     ],
+     "unity_pos": [
+      482.0,
+      -17.6,
+      -125.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A19_1",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -497.62,
+      128.95,
+      -16.8
+     ],
+     "unity_pos": [
+      497.62,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A19_2",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -491.38,
+      117.05,
+      -16.8
+     ],
+     "unity_pos": [
+      491.38,
+      -16.8,
+      -117.05
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A19_3",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -485.12,
+      128.95,
+      -16.8
+     ],
+     "unity_pos": [
+      485.12,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A19_4",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -478.88,
+      117.05,
+      -16.8
+     ],
+     "unity_pos": [
+      478.88,
+      -16.8,
+      -117.05
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A19_5",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -472.62,
+      128.95,
+      -16.8
+     ],
+     "unity_pos": [
+      472.62,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A19_6",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -466.38,
+      117.05,
+      -16.8
+     ],
+     "unity_pos": [
+      466.38,
+      -16.8,
+      -117.05
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A19_7",
+     "type": "POINT",
+     "room": "A19",
+     "chapter": 4,
+     "pos_m": [
+      -460.12,
+      128.95,
+      -16.8
+     ],
+     "unity_pos": [
+      460.12,
+      -16.8,
+      -128.95
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A20": {
+   "id": "A20",
+   "type": "area",
+   "chapter": 4,
+   "name": "Experiment Chambers",
+   "lights": [
+    {
+     "name": "L_A20_0",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -486.0,
+      169.0,
+      -17.4
+     ],
+     "unity_pos": [
+      486.0,
+      -17.4,
+      -169.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A20_1",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -502.25,
+      171.65,
+      -16.8
+     ],
+     "unity_pos": [
+      502.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A20_2",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -495.75,
+      158.35,
+      -16.8
+     ],
+     "unity_pos": [
+      495.75,
+      -16.8,
+      -158.35
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A20_3",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -489.25,
+      171.65,
+      -16.8
+     ],
+     "unity_pos": [
+      489.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A20_4",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -482.75,
+      158.35,
+      -16.8
+     ],
+     "unity_pos": [
+      482.75,
+      -16.8,
+      -158.35
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A20_5",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -476.25,
+      171.65,
+      -16.8
+     ],
+     "unity_pos": [
+      476.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A20_6",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -469.75,
+      158.35,
+      -16.8
+     ],
+     "unity_pos": [
+      469.75,
+      -16.8,
+      -158.35
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A20_7",
+     "type": "POINT",
+     "room": "A20",
+     "chapter": 4,
+     "pos_m": [
+      -463.25,
+      171.65,
+      -16.8
+     ],
+     "unity_pos": [
+      463.25,
+      -16.8,
+      -171.65
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A21": {
+   "id": "A21",
+   "type": "area",
+   "chapter": 4,
+   "name": "Medical Section",
+   "lights": [
+    {
+     "name": "L_A21_0",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -553.75,
+      161.1,
+      -16.8
+     ],
+     "unity_pos": [
+      553.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A21_1",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -549.25,
+      170.9,
+      -16.8
+     ],
+     "unity_pos": [
+      549.25,
+      -16.8,
+      -170.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A21_2",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -544.75,
+      161.1,
+      -16.8
+     ],
+     "unity_pos": [
+      544.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A21_3",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -540.25,
+      170.9,
+      -16.8
+     ],
+     "unity_pos": [
+      540.25,
+      -16.8,
+      -170.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A21_4",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -535.75,
+      161.1,
+      -16.8
+     ],
+     "unity_pos": [
+      535.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A21_5",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -531.25,
+      170.9,
+      -16.8
+     ],
+     "unity_pos": [
+      531.25,
+      -16.8,
+      -170.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A21_6",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -526.75,
+      161.1,
+      -16.8
+     ],
+     "unity_pos": [
+      526.75,
+      -16.8,
+      -161.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A21_7",
+     "type": "POINT",
+     "room": "A21",
+     "chapter": 4,
+     "pos_m": [
+      -540.0,
+      168.0,
+      -17.8
+     ],
+     "unity_pos": [
+      540.0,
+      -17.8,
+      -168.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.22
+    }
+   ]
+  },
+  "A22": {
+   "id": "A22",
+   "type": "area",
+   "chapter": 4,
+   "name": "Memory Archive",
+   "lights": [
+    {
+     "name": "L_A22_0",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -548.0,
+      129.0,
+      -17.2
+     ],
+     "unity_pos": [
+      548.0,
+      -17.2,
+      -129.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A22_1",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -561.75,
+      131.6,
+      -16.8
+     ],
+     "unity_pos": [
+      561.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A22_2",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -556.25,
+      120.4,
+      -16.8
+     ],
+     "unity_pos": [
+      556.25,
+      -16.8,
+      -120.4
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A22_3",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -550.75,
+      131.6,
+      -16.8
+     ],
+     "unity_pos": [
+      550.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A22_4",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -545.25,
+      120.4,
+      -16.8
+     ],
+     "unity_pos": [
+      545.25,
+      -16.8,
+      -120.4
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A22_5",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -539.75,
+      131.6,
+      -16.8
+     ],
+     "unity_pos": [
+      539.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A22_6",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -534.25,
+      120.4,
+      -16.8
+     ],
+     "unity_pos": [
+      534.25,
+      -16.8,
+      -120.4
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A22_7",
+     "type": "POINT",
+     "room": "A22",
+     "chapter": 4,
+     "pos_m": [
+      -528.75,
+      131.6,
+      -16.8
+     ],
+     "unity_pos": [
+      528.75,
+      -16.8,
+      -131.6
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A23": {
+   "id": "A23",
+   "type": "area",
+   "chapter": 4,
+   "name": "Security Control Center",
+   "lights": [
+    {
+     "name": "L_A23_0",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -595.0,
+      126.0,
+      -17.6
+     ],
+     "unity_pos": [
+      595.0,
+      -17.6,
+      -126.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A23_1",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -605.62,
+      130.9,
+      -16.8
+     ],
+     "unity_pos": [
+      605.62,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A23_2",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -601.38,
+      121.1,
+      -16.8
+     ],
+     "unity_pos": [
+      601.38,
+      -16.8,
+      -121.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A23_3",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -597.12,
+      130.9,
+      -16.8
+     ],
+     "unity_pos": [
+      597.12,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A23_4",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -592.88,
+      121.1,
+      -16.8
+     ],
+     "unity_pos": [
+      592.88,
+      -16.8,
+      -121.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A23_5",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -588.62,
+      130.9,
+      -16.8
+     ],
+     "unity_pos": [
+      588.62,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A23_6",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -584.38,
+      121.1,
+      -16.8
+     ],
+     "unity_pos": [
+      584.38,
+      -16.8,
+      -121.1
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A23_7",
+     "type": "POINT",
+     "room": "A23",
+     "chapter": 4,
+     "pos_m": [
+      -580.12,
+      130.9,
+      -16.8
+     ],
+     "unity_pos": [
+      580.12,
+      -16.8,
+      -130.9
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "A24": {
+   "id": "A24",
+   "type": "area",
+   "chapter": 4,
+   "name": "The Core",
+   "lights": [
+    {
+     "name": "L_A24_0",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -585.0,
+      184.0,
+      -13.5
+     ],
+     "unity_pos": [
+      585.0,
+      -13.5,
+      -184.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.22
+    },
+    {
+     "name": "L_A24_1",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -613.75,
+      181.7,
+      -12.32
+     ],
+     "unity_pos": [
+      613.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A24_2",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -606.25,
+      166.3,
+      -12.32
+     ],
+     "unity_pos": [
+      606.25,
+      -12.32,
+      -166.3
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A24_3",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -598.75,
+      181.7,
+      -12.32
+     ],
+     "unity_pos": [
+      598.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A24_4",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -591.25,
+      166.3,
+      -12.32
+     ],
+     "unity_pos": [
+      591.25,
+      -12.32,
+      -166.3
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A24_5",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -583.75,
+      181.7,
+      -12.32
+     ],
+     "unity_pos": [
+      583.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A24_6",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -576.25,
+      166.3,
+      -12.32
+     ],
+     "unity_pos": [
+      576.25,
+      -12.32,
+      -166.3
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 575.0,
+     "shadow": true,
+     "radius_m": 0.34
+    },
+    {
+     "name": "L_A24_7",
+     "type": "POINT",
+     "room": "A24",
+     "chapter": 4,
+     "pos_m": [
+      -568.75,
+      181.7,
+      -12.32
+     ],
+     "unity_pos": [
+      568.75,
+      -12.32,
+      -181.7
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 650.0,
+     "shadow": true,
+     "radius_m": 0.34
+    }
+   ]
+  },
+  "C01": {
+   "id": "C01",
+   "type": "corridor",
+   "chapter": 1,
+   "name": "Forest Gate Path",
+   "lights": [
+    {
+     "name": "UPG_L_C01_0",
+     "type": "POINT",
+     "room": "C01",
+     "chapter": 1,
+     "pos_m": [
+      -1.68,
+      3.0,
+      2.8
+     ],
+     "unity_pos": [
+      1.68,
+      2.8,
+      -3.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C01_1",
+     "type": "POINT",
+     "room": "C01",
+     "chapter": 1,
+     "pos_m": [
+      0.3,
+      3.0,
+      2.8
+     ],
+     "unity_pos": [
+      -0.3,
+      2.8,
+      -3.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C01_2",
+     "type": "POINT",
+     "room": "C01",
+     "chapter": 1,
+     "pos_m": [
+      1.92,
+      3.0,
+      2.6
+     ],
+     "unity_pos": [
+      -1.92,
+      2.6,
+      -3.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C02": {
+   "id": "C02",
+   "type": "corridor",
+   "chapter": 1,
+   "name": "Lot Service Passage",
+   "lights": [
+    {
+     "name": "UPG_L_C02_0",
+     "type": "POINT",
+     "room": "C02",
+     "chapter": 1,
+     "pos_m": [
+      26.76,
+      44.0,
+      2.8
+     ],
+     "unity_pos": [
+      -26.76,
+      2.8,
+      -44.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C02_1",
+     "type": "POINT",
+     "room": "C02",
+     "chapter": 1,
+     "pos_m": [
+      29.4,
+      44.0,
+      2.8
+     ],
+     "unity_pos": [
+      -29.4,
+      2.8,
+      -44.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C02_2",
+     "type": "POINT",
+     "room": "C02",
+     "chapter": 1,
+     "pos_m": [
+      31.56,
+      44.0,
+      2.6
+     ],
+     "unity_pos": [
+      -31.56,
+      2.6,
+      -44.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C03": {
+   "id": "C03",
+   "type": "corridor",
+   "chapter": 1,
+   "name": "Checkpoint Ramp Hall",
+   "lights": [
+    {
+     "name": "UPG_L_C03_0",
+     "type": "POINT",
+     "room": "C03",
+     "chapter": 1,
+     "pos_m": [
+      39.0,
+      53.76,
+      2.8
+     ],
+     "unity_pos": [
+      -39.0,
+      2.8,
+      -53.76
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C03_1",
+     "type": "POINT",
+     "room": "C03",
+     "chapter": 1,
+     "pos_m": [
+      39.0,
+      56.4,
+      2.8
+     ],
+     "unity_pos": [
+      -39.0,
+      2.8,
+      -56.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C03_2",
+     "type": "POINT",
+     "room": "C03",
+     "chapter": 1,
+     "pos_m": [
+      39.0,
+      58.56,
+      2.6
+     ],
+     "unity_pos": [
+      -39.0,
+      2.6,
+      -58.56
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C04": {
+   "id": "C04",
+   "type": "corridor",
+   "chapter": 1,
+   "name": "Dock Access Tunnel",
+   "lights": [
+    {
+     "name": "UPG_L_C04_0",
+     "type": "POINT",
+     "room": "C04",
+     "chapter": 1,
+     "pos_m": [
+      5.2,
+      74.0,
+      2.8
+     ],
+     "unity_pos": [
+      -5.2,
+      2.8,
+      -74.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C04_1",
+     "type": "POINT",
+     "room": "C04",
+     "chapter": 1,
+     "pos_m": [
+      8.5,
+      74.0,
+      2.8
+     ],
+     "unity_pos": [
+      -8.5,
+      2.8,
+      -74.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C04_2",
+     "type": "POINT",
+     "room": "C04",
+     "chapter": 1,
+     "pos_m": [
+      11.2,
+      74.0,
+      2.6
+     ],
+     "unity_pos": [
+      -11.2,
+      2.6,
+      -74.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C05": {
+   "id": "C05",
+   "type": "corridor",
+   "chapter": 1,
+   "name": "Reception Back Hall",
+   "lights": [
+    {
+     "name": "UPG_L_C05_0",
+     "type": "POINT",
+     "room": "C05",
+     "chapter": 1,
+     "pos_m": [
+      -9.0,
+      87.76,
+      2.8
+     ],
+     "unity_pos": [
+      9.0,
+      2.8,
+      -87.76
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C05_1",
+     "type": "POINT",
+     "room": "C05",
+     "chapter": 1,
+     "pos_m": [
+      -9.0,
+      90.4,
+      2.8
+     ],
+     "unity_pos": [
+      9.0,
+      2.8,
+      -90.4
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C05_2",
+     "type": "POINT",
+     "room": "C05",
+     "chapter": 1,
+     "pos_m": [
+      -9.0,
+      92.56,
+      2.6
+     ],
+     "unity_pos": [
+      9.0,
+      2.6,
+      -92.56
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C06": {
+   "id": "C06",
+   "type": "corridor",
+   "chapter": 1,
+   "name": "Office Link Bridge",
+   "lights": [
+    {
+     "name": "UPG_L_C06_0",
+     "type": "POINT",
+     "room": "C06",
+     "chapter": 1,
+     "pos_m": [
+      -44.8,
+      108.0,
+      2.8
+     ],
+     "unity_pos": [
+      44.8,
+      2.8,
+      -108.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C06_1",
+     "type": "POINT",
+     "room": "C06",
+     "chapter": 1,
+     "pos_m": [
+      -41.5,
+      108.0,
+      2.8
+     ],
+     "unity_pos": [
+      41.5,
+      2.8,
+      -108.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C06_2",
+     "type": "POINT",
+     "room": "C06",
+     "chapter": 1,
+     "pos_m": [
+      -38.8,
+      108.0,
+      2.6
+     ],
+     "unity_pos": [
+      38.8,
+      2.6,
+      -108.0
+     ],
+     "color": [
+      1.0,
+      0.72,
+      0.44
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "S01": {
+   "id": "S01",
+   "type": "secret",
+   "chapter": 1,
+   "name": "Office Storage Room",
+   "lights": [
+    {
+     "name": "UPG_L_S01_Key",
+     "type": "POINT",
+     "room": "S01",
+     "chapter": 1,
+     "pos_m": [
+      -33.0,
+      122.8,
+      2.65
+     ],
+     "unity_pos": [
+      33.0,
+      2.65,
+      -122.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power_w": 110.0,
+     "shadow": true,
+     "radius_m": 0.26
+    },
+    {
+     "name": "UPG_L_S01_Accent",
+     "type": "POINT",
+     "room": "S01",
+     "chapter": 1,
+     "pos_m": [
+      -33.0,
+      124.0,
+      2.1
+     ],
+     "unity_pos": [
+      33.0,
+      2.1,
+      -124.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power_w": 60.5,
+     "shadow": false,
+     "radius_m": 0.26
+    }
+   ]
+  },
+  "C07": {
+   "id": "C07",
+   "type": "corridor",
+   "chapter": 2,
+   "name": "Showroom Corridor",
+   "lights": [
+    {
+     "name": "UPG_L_C07_0",
+     "type": "POINT",
+     "room": "C07",
+     "chapter": 2,
+     "pos_m": [
+      -65.0,
+      125.32,
+      2.8
+     ],
+     "unity_pos": [
+      65.0,
+      2.8,
+      -125.32
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C07_1",
+     "type": "POINT",
+     "room": "C07",
+     "chapter": 2,
+     "pos_m": [
+      -65.0,
+      127.3,
+      2.8
+     ],
+     "unity_pos": [
+      65.0,
+      2.8,
+      -127.3
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C07_2",
+     "type": "POINT",
+     "room": "C07",
+     "chapter": 2,
+     "pos_m": [
+      -65.0,
+      128.92,
+      2.6
+     ],
+     "unity_pos": [
+      65.0,
+      2.6,
+      -128.92
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C08": {
+   "id": "C08",
+   "type": "corridor",
+   "chapter": 2,
+   "name": "Assembly Service Corridor",
+   "lights": [
+    {
+     "name": "UPG_L_C08_0",
+     "type": "POINT",
+     "room": "C08",
+     "chapter": 2,
+     "pos_m": [
+      -111.24,
+      150.0,
+      2.8
+     ],
+     "unity_pos": [
+      111.24,
+      2.8,
+      -150.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C08_1",
+     "type": "POINT",
+     "room": "C08",
+     "chapter": 2,
+     "pos_m": [
+      -108.6,
+      150.0,
+      2.8
+     ],
+     "unity_pos": [
+      108.6,
+      2.8,
+      -150.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C08_2",
+     "type": "POINT",
+     "room": "C08",
+     "chapter": 2,
+     "pos_m": [
+      -106.44,
+      150.0,
+      2.6
+     ],
+     "unity_pos": [
+      106.44,
+      2.6,
+      -150.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C09": {
+   "id": "C09",
+   "type": "corridor",
+   "chapter": 2,
+   "name": "Packaging Ramp",
+   "lights": [
+    {
+     "name": "UPG_L_C09_0",
+     "type": "POINT",
+     "room": "C09",
+     "chapter": 2,
+     "pos_m": [
+      -125.0,
+      101.76,
+      2.8
+     ],
+     "unity_pos": [
+      125.0,
+      2.8,
+      -101.76
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C09_1",
+     "type": "POINT",
+     "room": "C09",
+     "chapter": 2,
+     "pos_m": [
+      -125.0,
+      104.4,
+      2.8
+     ],
+     "unity_pos": [
+      125.0,
+      2.8,
+      -104.4
+     ],
+     "color": [
+      1.0,
+      0.74,
+      0.46
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C09_2",
+     "type": "POINT",
+     "room": "C09",
+     "chapter": 2,
+     "pos_m": [
+      -125.0,
+      106.56,
+      2.6
+     ],
+     "unity_pos": [
+      125.0,
+      2.6,
+      -106.56
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C10": {
+   "id": "C10",
+   "type": "corridor",
+   "chapter": 2,
+   "name": "Warehouse Transfer Hall",
+   "lights": [
+    {
+     "name": "UPG_L_C10_0",
+     "type": "POINT",
+     "room": "C10",
+     "chapter": 2,
+     "pos_m": [
+      -171.24,
+      76.0,
+      2.8
+     ],
+     "unity_pos": [
+      171.24,
+      2.8,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C10_1",
+     "type": "POINT",
+     "room": "C10",
+     "chapter": 2,
+     "pos_m": [
+      -168.6,
+      76.0,
+      2.8
+     ],
+     "unity_pos": [
+      168.6,
+      2.8,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C10_2",
+     "type": "POINT",
+     "room": "C10",
+     "chapter": 2,
+     "pos_m": [
+      -166.44,
+      76.0,
+      2.6
+     ],
+     "unity_pos": [
+      166.44,
+      2.6,
+      -76.0
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C11": {
+   "id": "C11",
+   "type": "corridor",
+   "chapter": 2,
+   "name": "Testing Wing Corridor",
+   "lights": [
+    {
+     "name": "UPG_L_C11_0",
+     "type": "POINT",
+     "room": "C11",
+     "chapter": 2,
+     "pos_m": [
+      -189.0,
+      95.76,
+      2.8
+     ],
+     "unity_pos": [
+      189.0,
+      2.8,
+      -95.76
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C11_1",
+     "type": "POINT",
+     "room": "C11",
+     "chapter": 2,
+     "pos_m": [
+      -189.0,
+      98.4,
+      2.8
+     ],
+     "unity_pos": [
+      189.0,
+      2.8,
+      -98.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C11_2",
+     "type": "POINT",
+     "room": "C11",
+     "chapter": 2,
+     "pos_m": [
+      -189.0,
+      100.56,
+      2.6
+     ],
+     "unity_pos": [
+      189.0,
+      2.6,
+      -100.56
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.56
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "S02": {
+   "id": "S02",
+   "type": "secret",
+   "chapter": 2,
+   "name": "Warehouse Vault",
+   "lights": [
+    {
+     "name": "UPG_L_S02_Key",
+     "type": "POINT",
+     "room": "S02",
+     "chapter": 2,
+     "pos_m": [
+      -129.0,
+      43.8,
+      2.65
+     ],
+     "unity_pos": [
+      129.0,
+      2.65,
+      -43.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power_w": 268.8,
+     "shadow": true,
+     "radius_m": 0.26
+    },
+    {
+     "name": "UPG_L_S02_Accent",
+     "type": "POINT",
+     "room": "S02",
+     "chapter": 2,
+     "pos_m": [
+      -129.0,
+      43.2,
+      2.1
+     ],
+     "unity_pos": [
+      129.0,
+      2.1,
+      -43.2
+     ],
+     "color": [
+      1.0,
+      0.56,
+      0.2
+     ],
+     "power_w": 147.84,
+     "shadow": false,
+     "radius_m": 0.26
+    }
+   ]
+  },
+  "C12": {
+   "id": "C12",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Descent Stairwell",
+   "lights": [
+    {
+     "name": "UPG_L_C12_0",
+     "type": "POINT",
+     "room": "C12",
+     "chapter": 3,
+     "pos_m": [
+      -240.0,
+      116.0,
+      -6.287
+     ],
+     "unity_pos": [
+      240.0,
+      -6.287,
+      -116.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 58.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C12_1",
+     "type": "POINT",
+     "room": "C12",
+     "chapter": 3,
+     "pos_m": [
+      -233.0,
+      116.0,
+      -2.35
+     ],
+     "unity_pos": [
+      233.0,
+      -2.35,
+      -116.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 36.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C12_2",
+     "type": "POINT",
+     "room": "C12",
+     "chapter": 3,
+     "pos_m": [
+      -226.0,
+      116.0,
+      1.587
+     ],
+     "unity_pos": [
+      226.0,
+      1.587,
+      -116.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 58.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C13": {
+   "id": "C13",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Power Station Corridor",
+   "lights": [
+    {
+     "name": "UPG_L_C13_0",
+     "type": "POINT",
+     "room": "C13",
+     "chapter": 3,
+     "pos_m": [
+      -267.0,
+      137.76,
+      -6.2
+     ],
+     "unity_pos": [
+      267.0,
+      -6.2,
+      -137.76
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C13_1",
+     "type": "POINT",
+     "room": "C13",
+     "chapter": 3,
+     "pos_m": [
+      -267.0,
+      140.4,
+      -6.2
+     ],
+     "unity_pos": [
+      267.0,
+      -6.2,
+      -140.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C13_2",
+     "type": "POINT",
+     "room": "C13",
+     "chapter": 3,
+     "pos_m": [
+      -267.0,
+      142.56,
+      -6.4
+     ],
+     "unity_pos": [
+      267.0,
+      -6.4,
+      -142.56
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C14": {
+   "id": "C14",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Pipe Junction",
+   "lights": [
+    {
+     "name": "UPG_L_C14_0",
+     "type": "POINT",
+     "room": "C14",
+     "chapter": 3,
+     "pos_m": [
+      -309.24,
+      162.0,
+      -6.2
+     ],
+     "unity_pos": [
+      309.24,
+      -6.2,
+      -162.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C14_1",
+     "type": "POINT",
+     "room": "C14",
+     "chapter": 3,
+     "pos_m": [
+      -306.6,
+      162.0,
+      -6.2
+     ],
+     "unity_pos": [
+      306.6,
+      -6.2,
+      -162.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C14_2",
+     "type": "POINT",
+     "room": "C14",
+     "chapter": 3,
+     "pos_m": [
+      -304.44,
+      162.0,
+      -6.4
+     ],
+     "unity_pos": [
+      304.44,
+      -6.4,
+      -162.0
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C15": {
+   "id": "C15",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Treatment Access",
+   "lights": [
+    {
+     "name": "UPG_L_C15_0",
+     "type": "POINT",
+     "room": "C15",
+     "chapter": 3,
+     "pos_m": [
+      -333.0,
+      134.64,
+      -6.2
+     ],
+     "unity_pos": [
+      333.0,
+      -6.2,
+      -134.64
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C15_1",
+     "type": "POINT",
+     "room": "C15",
+     "chapter": 3,
+     "pos_m": [
+      -333.0,
+      138.6,
+      -6.2
+     ],
+     "unity_pos": [
+      333.0,
+      -6.2,
+      -138.6
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C15_2",
+     "type": "POINT",
+     "room": "C15",
+     "chapter": 3,
+     "pos_m": [
+      -333.0,
+      141.84,
+      -6.4
+     ],
+     "unity_pos": [
+      333.0,
+      -6.4,
+      -141.84
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C16": {
+   "id": "C16",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Flooded Passage",
+   "lights": [
+    {
+     "name": "UPG_L_C16_0",
+     "type": "POINT",
+     "room": "C16",
+     "chapter": 3,
+     "pos_m": [
+      -381.24,
+      118.0,
+      -6.2
+     ],
+     "unity_pos": [
+      381.24,
+      -6.2,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C16_1",
+     "type": "POINT",
+     "room": "C16",
+     "chapter": 3,
+     "pos_m": [
+      -378.6,
+      118.0,
+      -6.2
+     ],
+     "unity_pos": [
+      378.6,
+      -6.2,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C16_2",
+     "type": "POINT",
+     "room": "C16",
+     "chapter": 3,
+     "pos_m": [
+      -376.44,
+      118.0,
+      -6.4
+     ],
+     "unity_pos": [
+      376.44,
+      -6.4,
+      -118.0
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "ELEV": {
+   "id": "ELEV",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Cargo Elevator Shaft",
+   "lights": [
+    {
+     "name": "UPG_L_ELEV_0",
+     "type": "POINT",
+     "room": "ELEV",
+     "chapter": 3,
+     "pos_m": [
+      -392.0,
+      118.0,
+      -19.0
+     ],
+     "unity_pos": [
+      392.0,
+      -19.0,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_ELEV_1",
+     "type": "POINT",
+     "room": "ELEV",
+     "chapter": 3,
+     "pos_m": [
+      -392.0,
+      118.0,
+      -13.0
+     ],
+     "unity_pos": [
+      392.0,
+      -13.0,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 28.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_ELEV_2",
+     "type": "POINT",
+     "room": "ELEV",
+     "chapter": 3,
+     "pos_m": [
+      -392.0,
+      118.0,
+      -8.0
+     ],
+     "unity_pos": [
+      392.0,
+      -8.0,
+      -118.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 28.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "PELEV": {
+   "id": "PELEV",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Elevator Bottom Passage",
+   "lights": [
+    {
+     "name": "UPG_L_PELEV_0",
+     "type": "POINT",
+     "room": "PELEV",
+     "chapter": 3,
+     "pos_m": [
+      -397.0,
+      115.76,
+      -18.2
+     ],
+     "unity_pos": [
+      397.0,
+      -18.2,
+      -115.76
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_PELEV_1",
+     "type": "POINT",
+     "room": "PELEV",
+     "chapter": 3,
+     "pos_m": [
+      -397.0,
+      118.4,
+      -18.2
+     ],
+     "unity_pos": [
+      397.0,
+      -18.2,
+      -118.4
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_PELEV_2",
+     "type": "POINT",
+     "room": "PELEV",
+     "chapter": 3,
+     "pos_m": [
+      -397.0,
+      120.56,
+      -18.4
+     ],
+     "unity_pos": [
+      397.0,
+      -18.4,
+      -120.56
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C18": {
+   "id": "C18",
+   "type": "corridor",
+   "chapter": 3,
+   "name": "Storage Exit Passage",
+   "lights": [
+    {
+     "name": "UPG_L_C18_0",
+     "type": "POINT",
+     "room": "C18",
+     "chapter": 3,
+     "pos_m": [
+      -454.8,
+      120.0,
+      -18.2
+     ],
+     "unity_pos": [
+      454.8,
+      -18.2,
+      -120.0
+     ],
+     "color": [
+      1.0,
+      0.62,
+      0.34
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C18_1",
+     "type": "POINT",
+     "room": "C18",
+     "chapter": 3,
+     "pos_m": [
+      -451.5,
+      120.0,
+      -18.2
+     ],
+     "unity_pos": [
+      451.5,
+      -18.2,
+      -120.0
+     ],
+     "color": [
+      0.82,
+      0.92,
+      1.0
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C18_2",
+     "type": "POINT",
+     "room": "C18",
+     "chapter": 3,
+     "pos_m": [
+      -448.8,
+      120.0,
+      -18.4
+     ],
+     "unity_pos": [
+      448.8,
+      -18.4,
+      -120.0
+     ],
+     "color": [
+      0.4,
+      0.66,
+      0.8
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "S03": {
+   "id": "S03",
+   "type": "secret",
+   "chapter": 3,
+   "name": "Tunnel Shrine",
+   "lights": [
+    {
+     "name": "UPG_L_S03_Key",
+     "type": "POINT",
+     "room": "S03",
+     "chapter": 3,
+     "pos_m": [
+      -352.0,
+      93.8,
+      -6.35
+     ],
+     "unity_pos": [
+      352.0,
+      -6.35,
+      -93.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power_w": 302.4,
+     "shadow": true,
+     "radius_m": 0.26
+    },
+    {
+     "name": "UPG_L_S03_Accent",
+     "type": "POINT",
+     "room": "S03",
+     "chapter": 3,
+     "pos_m": [
+      -352.0,
+      95.8,
+      -6.9
+     ],
+     "unity_pos": [
+      352.0,
+      -6.9,
+      -95.8
+     ],
+     "color": [
+      0.22,
+      0.95,
+      0.45
+     ],
+     "power_w": 166.32,
+     "shadow": false,
+     "radius_m": 0.26
+    }
+   ]
+  },
+  "C19": {
+   "id": "C19",
+   "type": "corridor",
+   "chapter": 4,
+   "name": "Research Hallway",
+   "lights": [
+    {
+     "name": "UPG_L_C19_0",
+     "type": "POINT",
+     "room": "C19",
+     "chapter": 4,
+     "pos_m": [
+      -490.0,
+      141.32,
+      -18.2
+     ],
+     "unity_pos": [
+      490.0,
+      -18.2,
+      -141.32
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C19_1",
+     "type": "POINT",
+     "room": "C19",
+     "chapter": 4,
+     "pos_m": [
+      -490.0,
+      143.3,
+      -18.2
+     ],
+     "unity_pos": [
+      490.0,
+      -18.2,
+      -143.3
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C19_2",
+     "type": "POINT",
+     "room": "C19",
+     "chapter": 4,
+     "pos_m": [
+      -490.0,
+      144.92,
+      -18.4
+     ],
+     "unity_pos": [
+      490.0,
+      -18.4,
+      -144.92
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C20": {
+   "id": "C20",
+   "type": "corridor",
+   "chapter": 4,
+   "name": "Chamber Access",
+   "lights": [
+    {
+     "name": "UPG_L_C20_0",
+     "type": "POINT",
+     "room": "C20",
+     "chapter": 4,
+     "pos_m": [
+      -518.24,
+      165.0,
+      -18.2
+     ],
+     "unity_pos": [
+      518.24,
+      -18.2,
+      -165.0
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C20_1",
+     "type": "POINT",
+     "room": "C20",
+     "chapter": 4,
+     "pos_m": [
+      -515.6,
+      165.0,
+      -18.2
+     ],
+     "unity_pos": [
+      515.6,
+      -18.2,
+      -165.0
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C20_2",
+     "type": "POINT",
+     "room": "C20",
+     "chapter": 4,
+     "pos_m": [
+      -513.44,
+      165.0,
+      -18.4
+     ],
+     "unity_pos": [
+      513.44,
+      -18.4,
+      -165.0
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C21": {
+   "id": "C21",
+   "type": "corridor",
+   "chapter": 4,
+   "name": "Medical Corridor",
+   "lights": [
+    {
+     "name": "UPG_L_C21_0",
+     "type": "POINT",
+     "room": "C21",
+     "chapter": 4,
+     "pos_m": [
+      -538.0,
+      144.2,
+      -18.2
+     ],
+     "unity_pos": [
+      538.0,
+      -18.2,
+      -144.2
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C21_1",
+     "type": "POINT",
+     "room": "C21",
+     "chapter": 4,
+     "pos_m": [
+      -538.0,
+      147.5,
+      -18.2
+     ],
+     "unity_pos": [
+      538.0,
+      -18.2,
+      -147.5
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C21_2",
+     "type": "POINT",
+     "room": "C21",
+     "chapter": 4,
+     "pos_m": [
+      -538.0,
+      150.2,
+      -18.4
+     ],
+     "unity_pos": [
+      538.0,
+      -18.4,
+      -150.2
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C22": {
+   "id": "C22",
+   "type": "corridor",
+   "chapter": 4,
+   "name": "Archive Corridor",
+   "lights": [
+    {
+     "name": "UPG_L_C22_0",
+     "type": "POINT",
+     "room": "C22",
+     "chapter": 4,
+     "pos_m": [
+      -576.24,
+      126.0,
+      -18.2
+     ],
+     "unity_pos": [
+      576.24,
+      -18.2,
+      -126.0
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C22_1",
+     "type": "POINT",
+     "room": "C22",
+     "chapter": 4,
+     "pos_m": [
+      -573.6,
+      126.0,
+      -18.2
+     ],
+     "unity_pos": [
+      573.6,
+      -18.2,
+      -126.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C22_2",
+     "type": "POINT",
+     "room": "C22",
+     "chapter": 4,
+     "pos_m": [
+      -571.44,
+      126.0,
+      -18.4
+     ],
+     "unity_pos": [
+      571.44,
+      -18.4,
+      -126.0
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "C23": {
+   "id": "C23",
+   "type": "corridor",
+   "chapter": 4,
+   "name": "Core Antechamber",
+   "lights": [
+    {
+     "name": "UPG_L_C23_0",
+     "type": "POINT",
+     "room": "C23",
+     "chapter": 4,
+     "pos_m": [
+      -595.0,
+      142.64,
+      -18.2
+     ],
+     "unity_pos": [
+      595.0,
+      -18.2,
+      -142.64
+     ],
+     "color": [
+      0.86,
+      0.92,
+      0.96
+     ],
+     "power_w": 60.0,
+     "shadow": true,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C23_1",
+     "type": "POINT",
+     "room": "C23",
+     "chapter": 4,
+     "pos_m": [
+      -595.0,
+      146.6,
+      -18.2
+     ],
+     "unity_pos": [
+      595.0,
+      -18.2,
+      -146.6
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 44.0,
+     "shadow": false,
+     "radius_m": 0.24
+    },
+    {
+     "name": "UPG_L_C23_2",
+     "type": "POINT",
+     "room": "C23",
+     "chapter": 4,
+     "pos_m": [
+      -595.0,
+      149.84,
+      -18.4
+     ],
+     "unity_pos": [
+      595.0,
+      -18.4,
+      -149.84
+     ],
+     "color": [
+      0.48,
+      0.68,
+      0.96
+     ],
+     "power_w": 52.0,
+     "shadow": false,
+     "radius_m": 0.24
+    }
+   ]
+  },
+  "S04": {
+   "id": "S04",
+   "type": "secret",
+   "chapter": 4,
+   "name": "Research File Room",
+   "lights": [
+    {
+     "name": "UPG_L_S04_Key",
+     "type": "POINT",
+     "room": "S04",
+     "chapter": 4,
+     "pos_m": [
+      -501.0,
+      95.8,
+      -18.35
+     ],
+     "unity_pos": [
+      501.0,
+      -18.35,
+      -95.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power_w": 259.2,
+     "shadow": true,
+     "radius_m": 0.26
+    },
+    {
+     "name": "UPG_L_S04_Accent",
+     "type": "POINT",
+     "room": "S04",
+     "chapter": 4,
+     "pos_m": [
+      -501.0,
+      97.5,
+      -18.9
+     ],
+     "unity_pos": [
+      501.0,
+      -18.9,
+      -97.5
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 142.56,
+     "shadow": false,
+     "radius_m": 0.26
+    }
+   ]
+  },
+  "S05": {
+   "id": "S05",
+   "type": "secret",
+   "chapter": 4,
+   "name": "Archive Vault",
+   "lights": [
+    {
+     "name": "UPG_L_S05_Key",
+     "type": "POINT",
+     "room": "S05",
+     "chapter": 4,
+     "pos_m": [
+      -562.0,
+      95.8,
+      -18.35
+     ],
+     "unity_pos": [
+      562.0,
+      -18.35,
+      -95.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power_w": 320.0,
+     "shadow": true,
+     "radius_m": 0.26
+    },
+    {
+     "name": "UPG_L_S05_Accent",
+     "type": "POINT",
+     "room": "S05",
+     "chapter": 4,
+     "pos_m": [
+      -562.0,
+      101.0,
+      -18.9
+     ],
+     "unity_pos": [
+      562.0,
+      -18.9,
+      -101.0
+     ],
+     "color": [
+      0.2,
+      0.48,
+      1.0
+     ],
+     "power_w": 176.0,
+     "shadow": false,
+     "radius_m": 0.26
+    }
+   ]
+  },
+  "S06": {
+   "id": "S06",
+   "type": "secret",
+   "chapter": 4,
+   "name": "Core Alcove",
+   "lights": [
+    {
+     "name": "UPG_L_S06_Key",
+     "type": "POINT",
+     "room": "S06",
+     "chapter": 4,
+     "pos_m": [
+      -572.0,
+      145.8,
+      -18.35
+     ],
+     "unity_pos": [
+      572.0,
+      -18.35,
+      -145.8
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.74
+     ],
+     "power_w": 144.0,
+     "shadow": true,
+     "radius_m": 0.26
+    },
+    {
+     "name": "UPG_L_S06_Accent",
+     "type": "POINT",
+     "room": "S06",
+     "chapter": 4,
+     "pos_m": [
+      -572.0,
+      148.8,
+      -18.9
+     ],
+     "unity_pos": [
+      572.0,
+      -18.9,
+      -148.8
+     ],
+     "color": [
+      1.0,
+      0.1,
+      0.06
+     ],
+     "power_w": 79.2,
+     "shadow": false,
+     "radius_m": 0.26
+    }
+   ]
+  }
+ }
+}

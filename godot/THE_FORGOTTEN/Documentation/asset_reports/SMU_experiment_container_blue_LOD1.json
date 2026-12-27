@@ -1,0 +1,54 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_experiment_container_blue_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_experiment_container_blue_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 149,
+ "vertices": 96,
+ "materials": [
+  "U_steel_dark",
+  "U_glass_dirty",
+  "U_em_blue",
+  "U_rust",
+  "U_rust_orange",
+  "U_steel",
+  "U_paper",
+  "U_em_amber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  27.34,
+  4.34,
+  -0.0
+ ],
+ "bounds_max": [
+  28.66,
+  5.66,
+  2.51
+ ],
+ "nodes": [
+  {
+   "name": "SMU_experiment_container_blue_LOD1",
+   "tris": 149,
+   "materials": [
+    "U_steel_dark",
+    "U_glass_dirty",
+    "U_em_blue",
+    "U_rust",
+    "U_rust_orange",
+    "U_steel",
+    "U_paper",
+    "U_em_amber"
+   ]
+  }
+ ],
+ "material_count": 8,
+ "size": [
+  1.32,
+  1.32,
+  2.51
+ ],
+ "glb_bytes": 18300
+}

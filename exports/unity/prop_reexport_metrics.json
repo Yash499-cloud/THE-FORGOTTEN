@@ -1,0 +1,5108 @@
+{
+ "meta": {
+  "note": "Unity-ready prop FBX: object translation cleared; mesh data unchanged; same FBX axis/unit settings. Original upgraded FBX untouched."
+ },
+ "count": 50,
+ "assets": [
+  {
+   "asset": "SMU_access_panel",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_access_panel.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_access_panel.fbx",
+    "objects": 1,
+    "tris": 120,
+    "tris_expected": 120,
+    "before_bounds_center": [
+     0.0,
+     0.045,
+     0.825
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.045,
+     0.825
+    ],
+    "after_bounds_min": [
+     -0.49,
+     -0.17,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.49,
+     0.26,
+     1.65
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.045,
+     0.825
+    ],
+    "grid_offset_removed_m": 0.045
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_access_panel_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_access_panel_LOD1.fbx",
+    "objects": 1,
+    "tris": 47,
+    "tris_expected": 60,
+    "before_bounds_center": [
+     0.0,
+     0.046,
+     0.825
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.046,
+     0.825
+    ],
+    "after_bounds_min": [
+     -0.49,
+     -0.168,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.49,
+     0.26,
+     1.65
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.046,
+     0.825
+    ],
+    "grid_offset_removed_m": 0.046
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_access_panel_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_access_panel_LOD2.fbx",
+    "objects": 1,
+    "tris": 19,
+    "tris_expected": 30,
+    "before_bounds_center": [
+     0.0,
+     0.046,
+     0.825
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.046,
+     0.825
+    ],
+    "after_bounds_min": [
+     -0.49,
+     -0.168,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.49,
+     0.26,
+     1.65
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.046,
+     0.825
+    ],
+    "grid_offset_removed_m": 0.046
+   }
+  },
+  {
+   "asset": "SMU_archive_box",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_archive_box.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_archive_box.fbx",
+    "objects": 1,
+    "tris": 48,
+    "tris_expected": 48,
+    "before_bounds_center": [
+     4.0,
+     0.0,
+     0.206
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.206
+    ],
+    "after_bounds_min": [
+     -0.265,
+     -0.215,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.265,
+     0.215,
+     0.412
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.206
+    ],
+    "grid_offset_removed_m": 4.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_archive_box_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_archive_box_LOD1.fbx",
+    "objects": 1,
+    "tris": 18,
+    "tris_expected": 24,
+    "before_bounds_center": [
+     4.0,
+     0.0,
+     0.204
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.204
+    ],
+    "after_bounds_min": [
+     -0.265,
+     -0.215,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.265,
+     0.215,
+     0.407
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.204
+    ],
+    "grid_offset_removed_m": 4.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_archive_box_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_archive_box_LOD2.fbx",
+    "objects": 1,
+    "tris": 6,
+    "tris_expected": 12,
+    "before_bounds_center": [
+     4.0,
+     0.0,
+     0.264
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.264
+    ],
+    "after_bounds_min": [
+     -0.265,
+     -0.215,
+     0.12
+    ],
+    "after_bounds_max": [
+     0.265,
+     0.215,
+     0.407
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.264
+    ],
+    "grid_offset_removed_m": 4.0
+   }
+  },
+  {
+   "asset": "SMU_broken_chair",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_broken_chair.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_broken_chair.fbx",
+    "objects": 1,
+    "tris": 60,
+    "tris_expected": 60,
+    "before_bounds_center": [
+     8.03,
+     -0.04,
+     0.385
+    ],
+    "after_bounds_center": [
+     0.03,
+     -0.04,
+     0.385
+    ],
+    "after_bounds_min": [
+     -0.31,
+     -0.37,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.37,
+     0.29,
+     0.77
+    ],
+    "mesh_local_center": [
+     0.03,
+     -0.04,
+     0.385
+    ],
+    "grid_offset_removed_m": 8.03
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_broken_chair_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_broken_chair_LOD1.fbx",
+    "objects": 1,
+    "tris": 24,
+    "tris_expected": 30,
+    "before_bounds_center": [
+     8.03,
+     -0.04,
+     0.385
+    ],
+    "after_bounds_center": [
+     0.03,
+     -0.04,
+     0.385
+    ],
+    "after_bounds_min": [
+     -0.31,
+     -0.37,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.37,
+     0.29,
+     0.77
+    ],
+    "mesh_local_center": [
+     0.03,
+     -0.04,
+     0.385
+    ],
+    "grid_offset_removed_m": 8.03
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_broken_chair_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_broken_chair_LOD2.fbx",
+    "objects": 1,
+    "tris": 7,
+    "tris_expected": 14,
+    "before_bounds_center": [
+     8.03,
+     -0.053,
+     0.385
+    ],
+    "after_bounds_center": [
+     0.03,
+     -0.053,
+     0.385
+    ],
+    "after_bounds_min": [
+     -0.31,
+     -0.37,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.37,
+     0.263,
+     0.77
+    ],
+    "mesh_local_center": [
+     0.03,
+     -0.053,
+     0.385
+    ],
+    "grid_offset_removed_m": 8.03
+   }
+  },
+  {
+   "asset": "SMU_cardboard_box",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_cardboard_box.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_cardboard_box.fbx",
+    "objects": 1,
+    "tris": 60,
+    "tris_expected": 60,
+    "before_bounds_center": [
+     12.0,
+     0.0,
+     0.272
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.272
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.3,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.535
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.272
+    ],
+    "grid_offset_removed_m": 12.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_cardboard_box_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_cardboard_box_LOD1.fbx",
+    "objects": 1,
+    "tris": 24,
+    "tris_expected": 30,
+    "before_bounds_center": [
+     12.0,
+     0.0,
+     0.267
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.267
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.3,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.525
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.267
+    ],
+    "grid_offset_removed_m": 12.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_cardboard_box_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_cardboard_box_LOD2.fbx",
+    "objects": 1,
+    "tris": 7,
+    "tris_expected": 14,
+    "before_bounds_center": [
+     12.0,
+     0.0,
+     0.342
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.342
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.3,
+     0.16
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.525
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.342
+    ],
+    "grid_offset_removed_m": 12.0
+   }
+  },
+  {
+   "asset": "SMU_ceiling_fan",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_ceiling_fan.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_ceiling_fan.fbx",
+    "objects": 1,
+    "tris": 200,
+    "tris_expected": 200,
+    "before_bounds_center": [
+     16.0,
+     0.0,
+     -0.3
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "after_bounds_min": [
+     -0.95,
+     -0.95,
+     -0.6
+    ],
+    "after_bounds_max": [
+     0.95,
+     0.95,
+     0.0
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "grid_offset_removed_m": 16.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_ceiling_fan_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_ceiling_fan_LOD1.fbx",
+    "objects": 1,
+    "tris": 78,
+    "tris_expected": 100,
+    "before_bounds_center": [
+     16.0,
+     0.0,
+     -0.3
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "after_bounds_min": [
+     -0.95,
+     -0.95,
+     -0.6
+    ],
+    "after_bounds_max": [
+     0.95,
+     0.95,
+     0.0
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "grid_offset_removed_m": 16.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_ceiling_fan_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_ceiling_fan_LOD2.fbx",
+    "objects": 1,
+    "tris": 34,
+    "tris_expected": 50,
+    "before_bounds_center": [
+     16.0,
+     0.0,
+     -0.3
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "after_bounds_min": [
+     -0.95,
+     -0.95,
+     -0.6
+    ],
+    "after_bounds_max": [
+     0.95,
+     0.95,
+     0.0
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "grid_offset_removed_m": 16.0
+   }
+  },
+  {
+   "asset": "SMU_clue_board_experiment",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_clue_board_experiment.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_clue_board_experiment.fbx",
+    "objects": 1,
+    "tris": 336,
+    "tris_expected": 336,
+    "before_bounds_center": [
+     20.0,
+     -0.06,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.06,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.2,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.08,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.06,
+     0.95
+    ],
+    "grid_offset_removed_m": 20.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_experiment_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_clue_board_experiment_LOD1.fbx",
+    "objects": 1,
+    "tris": 150,
+    "tris_expected": 168,
+    "before_bounds_center": [
+     20.0,
+     -0.06,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.06,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.2,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.08,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.06,
+     0.95
+    ],
+    "grid_offset_removed_m": 20.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_experiment_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_clue_board_experiment_LOD2.fbx",
+    "objects": 1,
+    "tris": 64,
+    "tris_expected": 84,
+    "before_bounds_center": [
+     20.0,
+     -0.06,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.06,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.219,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.099,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.06,
+     0.95
+    ],
+    "grid_offset_removed_m": 20.0
+   }
+  },
+  {
+   "asset": "SMU_clue_board_gauges",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_clue_board_gauges.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_clue_board_gauges.fbx",
+    "objects": 1,
+    "tris": 408,
+    "tris_expected": 408,
+    "before_bounds_center": [
+     24.0,
+     -0.016,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.016,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.102,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.016,
+     0.95
+    ],
+    "grid_offset_removed_m": 24.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_gauges_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_clue_board_gauges_LOD1.fbx",
+    "objects": 1,
+    "tris": 176,
+    "tris_expected": 204,
+    "before_bounds_center": [
+     24.0,
+     -0.017,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.017,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.104,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.017,
+     0.95
+    ],
+    "grid_offset_removed_m": 24.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_gauges_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_clue_board_gauges_LOD2.fbx",
+    "objects": 1,
+    "tris": 74,
+    "tris_expected": 102,
+    "before_bounds_center": [
+     24.0,
+     -0.017,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.017,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.104,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.017,
+     0.95
+    ],
+    "grid_offset_removed_m": 24.0
+   }
+  },
+  {
+   "asset": "SMU_clue_board_sequence",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_clue_board_sequence.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_clue_board_sequence.fbx",
+    "objects": 1,
+    "tris": 264,
+    "tris_expected": 264,
+    "before_bounds_center": [
+     28.0,
+     0.0,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.07,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.95
+    ],
+    "grid_offset_removed_m": 28.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_sequence_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_clue_board_sequence_LOD1.fbx",
+    "objects": 1,
+    "tris": 102,
+    "tris_expected": 132,
+    "before_bounds_center": [
+     28.0,
+     0.003,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.003,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.063,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.003,
+     0.95
+    ],
+    "grid_offset_removed_m": 28.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_sequence_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_clue_board_sequence_LOD2.fbx",
+    "objects": 1,
+    "tris": 33,
+    "tris_expected": 66,
+    "before_bounds_center": [
+     28.0,
+     0.003,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.003,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.063,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.003,
+     0.95
+    ],
+    "grid_offset_removed_m": 28.0
+   }
+  },
+  {
+   "asset": "SMU_clue_board_switches",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_clue_board_switches.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_clue_board_switches.fbx",
+    "objects": 1,
+    "tris": 236,
+    "tris_expected": 236,
+    "before_bounds_center": [
+     0.0,
+     4.993,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.085,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "grid_offset_removed_m": 4.993
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_switches_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_clue_board_switches_LOD1.fbx",
+    "objects": 1,
+    "tris": 102,
+    "tris_expected": 118,
+    "before_bounds_center": [
+     0.0,
+     4.993,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.084,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "grid_offset_removed_m": 4.993
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_switches_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_clue_board_switches_LOD2.fbx",
+    "objects": 1,
+    "tris": 35,
+    "tris_expected": 58,
+    "before_bounds_center": [
+     0.0,
+     4.993,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.085,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "grid_offset_removed_m": 4.993
+   }
+  },
+  {
+   "asset": "SMU_clue_board_symbols",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_clue_board_symbols.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_clue_board_symbols.fbx",
+    "objects": 1,
+    "tris": 344,
+    "tris_expected": 344,
+    "before_bounds_center": [
+     4.0,
+     4.993,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.084,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "grid_offset_removed_m": 6.398
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_symbols_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_clue_board_symbols_LOD1.fbx",
+    "objects": 1,
+    "tris": 134,
+    "tris_expected": 172,
+    "before_bounds_center": [
+     4.0,
+     4.993,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.084,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "grid_offset_removed_m": 6.398
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_symbols_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_clue_board_symbols_LOD2.fbx",
+    "objects": 1,
+    "tris": 45,
+    "tris_expected": 86,
+    "before_bounds_center": [
+     4.0,
+     4.993,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.084,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.07,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.007,
+     0.95
+    ],
+    "grid_offset_removed_m": 6.398
+   }
+  },
+  {
+   "asset": "SMU_computer_workstation",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_computer_workstation.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_computer_workstation.fbx",
+    "objects": 1,
+    "tris": 172,
+    "tris_expected": 172,
+    "before_bounds_center": [
+     8.0,
+     5.0,
+     0.62
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.62
+    ],
+    "after_bounds_min": [
+     -0.9,
+     -0.4,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.9,
+     0.4,
+     1.23
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.62
+    ],
+    "grid_offset_removed_m": 9.434
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_computer_workstation_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_computer_workstation_LOD1.fbx",
+    "objects": 1,
+    "tris": 72,
+    "tris_expected": 86,
+    "before_bounds_center": [
+     8.0,
+     5.0,
+     0.62
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.62
+    ],
+    "after_bounds_min": [
+     -0.9,
+     -0.4,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.9,
+     0.4,
+     1.23
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.62
+    ],
+    "grid_offset_removed_m": 9.434
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_computer_workstation_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_computer_workstation_LOD2.fbx",
+    "objects": 1,
+    "tris": 24,
+    "tris_expected": 42,
+    "before_bounds_center": [
+     8.0,
+     5.0,
+     0.605
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.605
+    ],
+    "after_bounds_min": [
+     -0.9,
+     -0.4,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.9,
+     0.4,
+     1.2
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.605
+    ],
+    "grid_offset_removed_m": 9.434
+   }
+  },
+  {
+   "asset": "SMU_crt_monitor",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_crt_monitor.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_crt_monitor.fbx",
+    "objects": 1,
+    "tris": 60,
+    "tris_expected": 60,
+    "before_bounds_center": [
+     12.0,
+     4.965,
+     0.434
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.035,
+     0.434
+    ],
+    "after_bounds_min": [
+     -0.26,
+     -0.3,
+     0.077
+    ],
+    "after_bounds_max": [
+     0.26,
+     0.23,
+     0.79
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.035,
+     0.434
+    ],
+    "grid_offset_removed_m": 12.987
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_crt_monitor_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_crt_monitor_LOD1.fbx",
+    "objects": 1,
+    "tris": 24,
+    "tris_expected": 30,
+    "before_bounds_center": [
+     12.0,
+     4.965,
+     0.44
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.035,
+     0.44
+    ],
+    "after_bounds_min": [
+     -0.26,
+     -0.3,
+     0.089
+    ],
+    "after_bounds_max": [
+     0.26,
+     0.23,
+     0.79
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.035,
+     0.44
+    ],
+    "grid_offset_removed_m": 12.987
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_crt_monitor_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_crt_monitor_LOD2.fbx",
+    "objects": 1,
+    "tris": 7,
+    "tris_expected": 14,
+    "before_bounds_center": [
+     12.0,
+     4.965,
+     0.425
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.035,
+     0.425
+    ],
+    "after_bounds_min": [
+     -0.26,
+     -0.3,
+     0.089
+    ],
+    "after_bounds_max": [
+     0.26,
+     0.23,
+     0.76
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.035,
+     0.425
+    ],
+    "grid_offset_removed_m": 12.987
+   }
+  },
+  {
+   "asset": "SMU_emergency_light",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_emergency_light.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_emergency_light.fbx",
+    "objects": 1,
+    "tris": 108,
+    "tris_expected": 108,
+    "before_bounds_center": [
+     16.0,
+     5.085,
+     -0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.085,
+     -0.0
+    ],
+    "after_bounds_min": [
+     -0.3,
+     -0.0,
+     -0.11
+    ],
+    "after_bounds_max": [
+     0.3,
+     0.17,
+     0.11
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.085,
+     0.0
+    ],
+    "grid_offset_removed_m": 16.789
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_emergency_light_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_emergency_light_LOD1.fbx",
+    "objects": 1,
+    "tris": 45,
+    "tris_expected": 54,
+    "before_bounds_center": [
+     16.0,
+     5.085,
+     -0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.085,
+     -0.0
+    ],
+    "after_bounds_min": [
+     -0.3,
+     -0.0,
+     -0.11
+    ],
+    "after_bounds_max": [
+     0.3,
+     0.17,
+     0.11
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.085,
+     0.0
+    ],
+    "grid_offset_removed_m": 16.789
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_emergency_light_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_emergency_light_LOD2.fbx",
+    "objects": 1,
+    "tris": 16,
+    "tris_expected": 26,
+    "before_bounds_center": [
+     16.0,
+     5.085,
+     -0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.085,
+     -0.0
+    ],
+    "after_bounds_min": [
+     -0.3,
+     -0.0,
+     -0.11
+    ],
+    "after_bounds_max": [
+     0.3,
+     0.17,
+     0.11
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.085,
+     0.0
+    ],
+    "grid_offset_removed_m": 16.789
+   }
+  },
+  {
+   "asset": "SMU_employee_board",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_employee_board.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_employee_board.fbx",
+    "objects": 1,
+    "tris": 192,
+    "tris_expected": 192,
+    "before_bounds_center": [
+     20.0,
+     5.006,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.006,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.053,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.065,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.006,
+     0.95
+    ],
+    "grid_offset_removed_m": 20.617
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_employee_board_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_employee_board_LOD1.fbx",
+    "objects": 1,
+    "tris": 72,
+    "tris_expected": 96,
+    "before_bounds_center": [
+     20.0,
+     5.008,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.008,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.049,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.065,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.008,
+     0.95
+    ],
+    "grid_offset_removed_m": 20.617
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_employee_board_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_employee_board_LOD2.fbx",
+    "objects": 1,
+    "tris": 24,
+    "tris_expected": 48,
+    "before_bounds_center": [
+     20.0,
+     5.008,
+     0.95
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.008,
+     0.95
+    ],
+    "after_bounds_min": [
+     -0.85,
+     -0.049,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.85,
+     0.065,
+     1.9
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.008,
+     0.95
+    ],
+    "grid_offset_removed_m": 20.617
+   }
+  },
+  {
+   "asset": "SMU_experiment_container",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_experiment_container.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_experiment_container.fbx",
+    "objects": 1,
+    "tris": 304,
+    "tris_expected": 304,
+    "before_bounds_center": [
+     24.0,
+     5.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.66,
+     -0.66,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.66,
+     0.66,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 24.515
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_experiment_container_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_experiment_container_LOD1.fbx",
+    "objects": 1,
+    "tris": 149,
+    "tris_expected": 152,
+    "before_bounds_center": [
+     24.0,
+     5.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.66,
+     -0.66,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.66,
+     0.66,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 24.515
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_experiment_container_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_experiment_container_LOD2.fbx",
+    "objects": 1,
+    "tris": 72,
+    "tris_expected": 76,
+    "before_bounds_center": [
+     24.0,
+     5.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.62,
+     -0.62,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.62,
+     0.62,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 24.515
+   }
+  },
+  {
+   "asset": "SMU_experiment_container_blue",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_experiment_container_blue.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_experiment_container_blue.fbx",
+    "objects": 1,
+    "tris": 304,
+    "tris_expected": 304,
+    "before_bounds_center": [
+     28.0,
+     5.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.66,
+     -0.66,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.66,
+     0.66,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 28.443
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_experiment_container_blue_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_experiment_container_blue_LOD1.fbx",
+    "objects": 1,
+    "tris": 149,
+    "tris_expected": 152,
+    "before_bounds_center": [
+     28.0,
+     5.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.66,
+     -0.66,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.66,
+     0.66,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 28.443
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_experiment_container_blue_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_experiment_container_blue_LOD2.fbx",
+    "objects": 1,
+    "tris": 72,
+    "tris_expected": 76,
+    "before_bounds_center": [
+     28.0,
+     5.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.62,
+     -0.62,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.62,
+     0.62,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 28.443
+   }
+  },
+  {
+   "asset": "SMU_experiment_container_red",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_experiment_container_red.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_experiment_container_red.fbx",
+    "objects": 1,
+    "tris": 304,
+    "tris_expected": 304,
+    "before_bounds_center": [
+     0.0,
+     10.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.66,
+     -0.66,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.66,
+     0.66,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 10.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_experiment_container_red_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_experiment_container_red_LOD1.fbx",
+    "objects": 1,
+    "tris": 149,
+    "tris_expected": 152,
+    "before_bounds_center": [
+     0.0,
+     10.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.66,
+     -0.66,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.66,
+     0.66,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 10.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_experiment_container_red_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_experiment_container_red_LOD2.fbx",
+    "objects": 1,
+    "tris": 72,
+    "tris_expected": 76,
+    "before_bounds_center": [
+     0.0,
+     10.0,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.62,
+     -0.62,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.62,
+     0.62,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     1.255
+    ],
+    "grid_offset_removed_m": 10.0
+   }
+  },
+  {
+   "asset": "SMU_filing_cabinet",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_filing_cabinet.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_filing_cabinet.fbx",
+    "objects": 1,
+    "tris": 156,
+    "tris_expected": 156,
+    "before_bounds_center": [
+     4.0,
+     9.967,
+     0.88
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.032,
+     0.88
+    ],
+    "after_bounds_min": [
+     -0.4,
+     -0.34,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.4,
+     0.275,
+     1.755
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.032,
+     0.88
+    ],
+    "grid_offset_removed_m": 10.74
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_filing_cabinet_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_filing_cabinet_LOD1.fbx",
+    "objects": 1,
+    "tris": 60,
+    "tris_expected": 78,
+    "before_bounds_center": [
+     4.0,
+     9.974,
+     0.88
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.026,
+     0.88
+    ],
+    "after_bounds_min": [
+     -0.4,
+     -0.327,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.4,
+     0.275,
+     1.755
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.026,
+     0.88
+    ],
+    "grid_offset_removed_m": 10.746
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_filing_cabinet_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_filing_cabinet_LOD2.fbx",
+    "objects": 1,
+    "tris": 25,
+    "tris_expected": 38,
+    "before_bounds_center": [
+     4.0,
+     9.974,
+     0.88
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.026,
+     0.88
+    ],
+    "after_bounds_min": [
+     -0.4,
+     -0.327,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.4,
+     0.275,
+     1.755
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.026,
+     0.88
+    ],
+    "grid_offset_removed_m": 10.746
+   }
+  },
+  {
+   "asset": "SMU_fire_extinguisher",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_fire_extinguisher.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_fire_extinguisher.fbx",
+    "objects": 1,
+    "tris": 108,
+    "tris_expected": 108,
+    "before_bounds_center": [
+     8.054,
+     9.991,
+     0.42
+    ],
+    "after_bounds_center": [
+     0.054,
+     -0.009,
+     0.42
+    ],
+    "after_bounds_min": [
+     -0.133,
+     -0.157,
+     0.02
+    ],
+    "after_bounds_max": [
+     0.242,
+     0.14,
+     0.82
+    ],
+    "mesh_local_center": [
+     0.054,
+     -0.009,
+     0.42
+    ],
+    "grid_offset_removed_m": 12.833
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_fire_extinguisher_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_fire_extinguisher_LOD1.fbx",
+    "objects": 1,
+    "tris": 52,
+    "tris_expected": 54,
+    "before_bounds_center": [
+     8.048,
+     9.996,
+     0.42
+    ],
+    "after_bounds_center": [
+     0.048,
+     -0.004,
+     0.42
+    ],
+    "after_bounds_min": [
+     -0.145,
+     -0.149,
+     0.02
+    ],
+    "after_bounds_max": [
+     0.241,
+     0.14,
+     0.82
+    ],
+    "mesh_local_center": [
+     0.048,
+     -0.004,
+     0.42
+    ],
+    "grid_offset_removed_m": 12.833
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_fire_extinguisher_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_fire_extinguisher_LOD2.fbx",
+    "objects": 1,
+    "tris": 22,
+    "tris_expected": 26,
+    "before_bounds_center": [
+     8.038,
+     10.0,
+     0.42
+    ],
+    "after_bounds_center": [
+     0.038,
+     0.0,
+     0.42
+    ],
+    "after_bounds_min": [
+     -0.145,
+     -0.153,
+     0.02
+    ],
+    "after_bounds_max": [
+     0.22,
+     0.153,
+     0.82
+    ],
+    "mesh_local_center": [
+     0.038,
+     0.0,
+     0.42
+    ],
+    "grid_offset_removed_m": 12.83
+   }
+  },
+  {
+   "asset": "SMU_fuse_item",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_fuse_item.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_fuse_item.fbx",
+    "objects": 1,
+    "tris": 96,
+    "tris_expected": 96,
+    "before_bounds_center": [
+     12.0,
+     9.994,
+     0.12
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.006,
+     0.12
+    ],
+    "after_bounds_min": [
+     -0.125,
+     -0.068,
+     0.065
+    ],
+    "after_bounds_max": [
+     0.125,
+     0.055,
+     0.175
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.006,
+     0.12
+    ],
+    "grid_offset_removed_m": 15.617
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_fuse_item_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_fuse_item_LOD1.fbx",
+    "objects": 1,
+    "tris": 46,
+    "tris_expected": 48,
+    "before_bounds_center": [
+     12.0,
+     9.998,
+     0.12
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.002,
+     0.12
+    ],
+    "after_bounds_min": [
+     -0.125,
+     -0.059,
+     0.065
+    ],
+    "after_bounds_max": [
+     0.125,
+     0.055,
+     0.175
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.002,
+     0.12
+    ],
+    "grid_offset_removed_m": 15.619
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_fuse_item_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_fuse_item_LOD2.fbx",
+    "objects": 1,
+    "tris": 23,
+    "tris_expected": 24,
+    "before_bounds_center": [
+     12.0,
+     10.0,
+     0.119
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.119
+    ],
+    "after_bounds_min": [
+     -0.125,
+     -0.059,
+     0.061
+    ],
+    "after_bounds_max": [
+     0.125,
+     0.059,
+     0.177
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.119
+    ],
+    "grid_offset_removed_m": 15.62
+   }
+  },
+  {
+   "asset": "SMU_fuse_panel",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_fuse_panel.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_fuse_panel.fbx",
+    "objects": 1,
+    "tris": 228,
+    "tris_expected": 228,
+    "before_bounds_center": [
+     16.0,
+     9.984,
+     0.965
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.016,
+     0.965
+    ],
+    "after_bounds_min": [
+     -0.8,
+     -0.252,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.8,
+     0.22,
+     1.93
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.016,
+     0.965
+    ],
+    "grid_offset_removed_m": 18.859
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_fuse_panel_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_fuse_panel_LOD1.fbx",
+    "objects": 1,
+    "tris": 88,
+    "tris_expected": 114,
+    "before_bounds_center": [
+     16.0,
+     9.988,
+     0.965
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.012,
+     0.965
+    ],
+    "after_bounds_min": [
+     -0.8,
+     -0.244,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.8,
+     0.22,
+     1.93
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.012,
+     0.965
+    ],
+    "grid_offset_removed_m": 18.862
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_fuse_panel_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_fuse_panel_LOD2.fbx",
+    "objects": 1,
+    "tris": 34,
+    "tris_expected": 56,
+    "before_bounds_center": [
+     16.0,
+     9.988,
+     0.98
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.012,
+     0.98
+    ],
+    "after_bounds_min": [
+     -0.8,
+     -0.244,
+     0.03
+    ],
+    "after_bounds_max": [
+     0.8,
+     0.22,
+     1.93
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.012,
+     0.98
+    ],
+    "grid_offset_removed_m": 18.862
+   }
+  },
+  {
+   "asset": "SMU_glass_partition",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_glass_partition.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_glass_partition.fbx",
+    "objects": 1,
+    "tris": 84,
+    "tris_expected": 84,
+    "before_bounds_center": [
+     20.0,
+     9.988,
+     1.3
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.012,
+     1.3
+    ],
+    "after_bounds_min": [
+     -1.25,
+     -0.085,
+     -0.0
+    ],
+    "after_bounds_max": [
+     1.25,
+     0.06,
+     2.6
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.013,
+     1.3
+    ],
+    "grid_offset_removed_m": 22.355
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_glass_partition_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_glass_partition_LOD1.fbx",
+    "objects": 1,
+    "tris": 33,
+    "tris_expected": 42,
+    "before_bounds_center": [
+     20.0,
+     9.993,
+     1.3
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     1.3
+    ],
+    "after_bounds_min": [
+     -1.217,
+     -0.075,
+     -0.0
+    ],
+    "after_bounds_max": [
+     1.217,
+     0.06,
+     2.6
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.008,
+     1.3
+    ],
+    "grid_offset_removed_m": 22.358
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_glass_partition_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_glass_partition_LOD2.fbx",
+    "objects": 1,
+    "tris": 10,
+    "tris_expected": 20,
+    "before_bounds_center": [
+     20.0,
+     9.993,
+     1.3
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.007,
+     1.3
+    ],
+    "after_bounds_min": [
+     -1.217,
+     -0.075,
+     -0.0
+    ],
+    "after_bounds_max": [
+     1.217,
+     0.06,
+     2.6
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.008,
+     1.3
+    ],
+    "grid_offset_removed_m": 22.358
+   }
+  },
+  {
+   "asset": "SMU_hanging_cables",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_hanging_cables.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_hanging_cables.fbx",
+    "objects": 1,
+    "tris": 192,
+    "tris_expected": 192,
+    "before_bounds_center": [
+     23.932,
+     10.021,
+     -0.645
+    ],
+    "after_bounds_center": [
+     -0.068,
+     0.021,
+     -0.645
+    ],
+    "after_bounds_min": [
+     -0.476,
+     -0.125,
+     -1.29
+    ],
+    "after_bounds_max": [
+     0.339,
+     0.168,
+     0.0
+    ],
+    "mesh_local_center": [
+     -0.068,
+     0.021,
+     -0.645
+    ],
+    "grid_offset_removed_m": 25.945
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_hanging_cables_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_hanging_cables_LOD1.fbx",
+    "objects": 1,
+    "tris": 96,
+    "tris_expected": 96,
+    "before_bounds_center": [
+     23.94,
+     10.017,
+     -0.645
+    ],
+    "after_bounds_center": [
+     -0.06,
+     0.017,
+     -0.645
+    ],
+    "after_bounds_min": [
+     -0.466,
+     -0.123,
+     -1.29
+    ],
+    "after_bounds_max": [
+     0.346,
+     0.157,
+     0.0
+    ],
+    "mesh_local_center": [
+     -0.06,
+     0.017,
+     -0.645
+    ],
+    "grid_offset_removed_m": 25.951
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_hanging_cables_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_hanging_cables_LOD2.fbx",
+    "objects": 1,
+    "tris": 37,
+    "tris_expected": 48,
+    "before_bounds_center": [
+     23.945,
+     10.02,
+     -0.645
+    ],
+    "after_bounds_center": [
+     -0.055,
+     0.02,
+     -0.645
+    ],
+    "after_bounds_min": [
+     -0.452,
+     -0.123,
+     -1.29
+    ],
+    "after_bounds_max": [
+     0.343,
+     0.163,
+     0.0
+    ],
+    "mesh_local_center": [
+     -0.055,
+     0.02,
+     -0.645
+    ],
+    "grid_offset_removed_m": 25.957
+   }
+  },
+  {
+   "asset": "SMU_hidden_document",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_hidden_document.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_hidden_document.fbx",
+    "objects": 1,
+    "tris": 48,
+    "tris_expected": 48,
+    "before_bounds_center": [
+     28.0,
+     9.99,
+     0.038
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.01,
+     0.038
+    ],
+    "after_bounds_min": [
+     -0.17,
+     -0.15,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.17,
+     0.13,
+     0.072
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.01,
+     0.038
+    ],
+    "grid_offset_removed_m": 29.729
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_hidden_document_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_hidden_document_LOD1.fbx",
+    "objects": 1,
+    "tris": 18,
+    "tris_expected": 24,
+    "before_bounds_center": [
+     28.0,
+     9.99,
+     0.036
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.01,
+     0.036
+    ],
+    "after_bounds_min": [
+     -0.17,
+     -0.15,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.17,
+     0.13,
+     0.067
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.01,
+     0.036
+    ],
+    "grid_offset_removed_m": 29.729
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_hidden_document_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_hidden_document_LOD2.fbx",
+    "objects": 1,
+    "tris": 6,
+    "tris_expected": 12,
+    "before_bounds_center": [
+     28.0,
+     9.99,
+     0.043
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.01,
+     0.043
+    ],
+    "after_bounds_min": [
+     -0.17,
+     -0.15,
+     0.018
+    ],
+    "after_bounds_max": [
+     0.17,
+     0.13,
+     0.067
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.01,
+     0.043
+    ],
+    "grid_offset_removed_m": 29.729
+   }
+  },
+  {
+   "asset": "SMU_iv_stand",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_iv_stand.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_iv_stand.fbx",
+    "objects": 1,
+    "tris": 80,
+    "tris_expected": 80,
+    "before_bounds_center": [
+     0.03,
+     15.0,
+     0.968
+    ],
+    "after_bounds_center": [
+     0.03,
+     0.0,
+     0.968
+    ],
+    "after_bounds_min": [
+     -0.25,
+     -0.225,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.31,
+     0.225,
+     1.93
+    ],
+    "mesh_local_center": [
+     0.03,
+     0.0,
+     0.968
+    ],
+    "grid_offset_removed_m": 15.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_iv_stand_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_iv_stand_LOD1.fbx",
+    "objects": 1,
+    "tris": 35,
+    "tris_expected": 40,
+    "before_bounds_center": [
+     0.03,
+     15.0,
+     0.968
+    ],
+    "after_bounds_center": [
+     0.03,
+     0.0,
+     0.968
+    ],
+    "after_bounds_min": [
+     -0.25,
+     -0.225,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.31,
+     0.225,
+     1.93
+    ],
+    "mesh_local_center": [
+     0.03,
+     0.0,
+     0.968
+    ],
+    "grid_offset_removed_m": 15.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_iv_stand_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_iv_stand_LOD2.fbx",
+    "objects": 1,
+    "tris": 10,
+    "tris_expected": 20,
+    "before_bounds_center": [
+     0.03,
+     15.0,
+     0.976
+    ],
+    "after_bounds_center": [
+     0.03,
+     0.0,
+     0.976
+    ],
+    "after_bounds_min": [
+     -0.25,
+     -0.225,
+     0.022
+    ],
+    "after_bounds_max": [
+     0.31,
+     0.225,
+     1.93
+    ],
+    "mesh_local_center": [
+     0.03,
+     0.0,
+     0.976
+    ],
+    "grid_offset_removed_m": 15.0
+   }
+  },
+  {
+   "asset": "SMU_junction_box",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_junction_box.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_junction_box.fbx",
+    "objects": 1,
+    "tris": 144,
+    "tris_expected": 144,
+    "before_bounds_center": [
+     4.0,
+     15.184,
+     0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.184,
+     0.0
+    ],
+    "after_bounds_min": [
+     -0.31,
+     -0.0,
+     -0.85
+    ],
+    "after_bounds_max": [
+     0.31,
+     0.369,
+     0.85
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.184,
+     0.0
+    ],
+    "grid_offset_removed_m": 15.702
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_junction_box_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_junction_box_LOD1.fbx",
+    "objects": 1,
+    "tris": 66,
+    "tris_expected": 72,
+    "before_bounds_center": [
+     4.0,
+     15.173,
+     0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.173,
+     0.0
+    ],
+    "after_bounds_min": [
+     -0.31,
+     -0.0,
+     -0.85
+    ],
+    "after_bounds_max": [
+     0.31,
+     0.345,
+     0.85
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.173,
+     0.0
+    ],
+    "grid_offset_removed_m": 15.691
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_junction_box_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_junction_box_LOD2.fbx",
+    "objects": 1,
+    "tris": 31,
+    "tris_expected": 36,
+    "before_bounds_center": [
+     4.0,
+     15.17,
+     0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.17,
+     0.0
+    ],
+    "after_bounds_min": [
+     -0.31,
+     -0.0,
+     -0.85
+    ],
+    "after_bounds_max": [
+     0.31,
+     0.34,
+     0.85
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.17,
+     0.0
+    ],
+    "grid_offset_removed_m": 15.688
+   }
+  },
+  {
+   "asset": "SMU_keycard_reader",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_keycard_reader.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_keycard_reader.fbx",
+    "objects": 1,
+    "tris": 48,
+    "tris_expected": 48,
+    "before_bounds_center": [
+     8.0,
+     15.055,
+     0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.055,
+     0.0
+    ],
+    "after_bounds_min": [
+     -0.09,
+     -0.0,
+     -0.14
+    ],
+    "after_bounds_max": [
+     0.09,
+     0.11,
+     0.14
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.055,
+     0.0
+    ],
+    "grid_offset_removed_m": 17.049
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_keycard_reader_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_keycard_reader_LOD1.fbx",
+    "objects": 1,
+    "tris": 18,
+    "tris_expected": 24,
+    "before_bounds_center": [
+     8.0,
+     15.052,
+     0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.052,
+     0.0
+    ],
+    "after_bounds_min": [
+     -0.09,
+     -0.0,
+     -0.14
+    ],
+    "after_bounds_max": [
+     0.09,
+     0.103,
+     0.14
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.052,
+     0.0
+    ],
+    "grid_offset_removed_m": 17.046
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_keycard_reader_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_keycard_reader_LOD2.fbx",
+    "objects": 1,
+    "tris": 9,
+    "tris_expected": 12,
+    "before_bounds_center": [
+     8.0,
+     15.052,
+     0.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.052,
+     0.0
+    ],
+    "after_bounds_min": [
+     -0.09,
+     -0.0,
+     -0.14
+    ],
+    "after_bounds_max": [
+     0.09,
+     0.103,
+     0.14
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.052,
+     0.0
+    ],
+    "grid_offset_removed_m": 17.046
+   }
+  },
+  {
+   "asset": "SMU_lab_console",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_lab_console.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_lab_console.fbx",
+    "objects": 1,
+    "tris": 252,
+    "tris_expected": 252,
+    "before_bounds_center": [
+     12.0,
+     14.985,
+     0.778
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.778
+    ],
+    "after_bounds_min": [
+     -0.95,
+     -0.43,
+     -0.005
+    ],
+    "after_bounds_max": [
+     0.95,
+     0.4,
+     1.56
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.778
+    ],
+    "grid_offset_removed_m": 19.198
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_lab_console_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_lab_console_LOD1.fbx",
+    "objects": 1,
+    "tris": 122,
+    "tris_expected": 126,
+    "before_bounds_center": [
+     12.0,
+     14.985,
+     0.778
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.778
+    ],
+    "after_bounds_min": [
+     -0.95,
+     -0.43,
+     -0.005
+    ],
+    "after_bounds_max": [
+     0.95,
+     0.4,
+     1.56
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.778
+    ],
+    "grid_offset_removed_m": 19.198
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_lab_console_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_lab_console_LOD2.fbx",
+    "objects": 1,
+    "tris": 47,
+    "tris_expected": 62,
+    "before_bounds_center": [
+     12.0,
+     14.985,
+     0.778
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.778
+    ],
+    "after_bounds_min": [
+     -0.95,
+     -0.43,
+     -0.005
+    ],
+    "after_bounds_max": [
+     0.95,
+     0.4,
+     1.56
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.778
+    ],
+    "grid_offset_removed_m": 19.198
+   }
+  },
+  {
+   "asset": "SMU_lab_glassware",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_lab_glassware.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_lab_glassware.fbx",
+    "objects": 1,
+    "tris": 180,
+    "tris_expected": 180,
+    "before_bounds_center": [
+     16.0,
+     15.0,
+     0.18
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.18
+    ],
+    "after_bounds_min": [
+     -0.5,
+     -0.275,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.5,
+     0.275,
+     0.36
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.18
+    ],
+    "grid_offset_removed_m": 21.932
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_lab_glassware_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_lab_glassware_LOD1.fbx",
+    "objects": 1,
+    "tris": 90,
+    "tris_expected": 90,
+    "before_bounds_center": [
+     16.0,
+     15.0,
+     0.18
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.18
+    ],
+    "after_bounds_min": [
+     -0.5,
+     -0.275,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.5,
+     0.275,
+     0.36
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.0,
+     0.18
+    ],
+    "grid_offset_removed_m": 21.932
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_lab_glassware_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_lab_glassware_LOD2.fbx",
+    "objects": 1,
+    "tris": 42,
+    "tris_expected": 44,
+    "before_bounds_center": [
+     16.0,
+     15.0,
+     0.188
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.188
+    ],
+    "after_bounds_min": [
+     -0.5,
+     -0.275,
+     0.017
+    ],
+    "after_bounds_max": [
+     0.5,
+     0.275,
+     0.36
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.188
+    ],
+    "grid_offset_removed_m": 21.932
+   }
+  },
+  {
+   "asset": "SMU_machine_console",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_machine_console.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_machine_console.fbx",
+    "objects": 1,
+    "tris": 156,
+    "tris_expected": 156,
+    "before_bounds_center": [
+     20.0,
+     14.975,
+     0.757
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.025,
+     0.757
+    ],
+    "after_bounds_min": [
+     -0.725,
+     -0.4,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.725,
+     0.35,
+     1.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.025,
+     0.757
+    ],
+    "grid_offset_removed_m": 24.985
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_machine_console_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_machine_console_LOD1.fbx",
+    "objects": 1,
+    "tris": 66,
+    "tris_expected": 78,
+    "before_bounds_center": [
+     20.0,
+     14.985,
+     0.757
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.757
+    ],
+    "after_bounds_min": [
+     -0.725,
+     -0.38,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.725,
+     0.35,
+     1.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.757
+    ],
+    "grid_offset_removed_m": 24.991
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_machine_console_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_machine_console_LOD2.fbx",
+    "objects": 1,
+    "tris": 25,
+    "tris_expected": 38,
+    "before_bounds_center": [
+     20.0,
+     14.985,
+     0.757
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.757
+    ],
+    "after_bounds_min": [
+     -0.725,
+     -0.38,
+     0.005
+    ],
+    "after_bounds_max": [
+     0.725,
+     0.35,
+     1.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.757
+    ],
+    "grid_offset_removed_m": 24.991
+   }
+  },
+  {
+   "asset": "SMU_medical_monitor",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_medical_monitor.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_medical_monitor.fbx",
+    "objects": 1,
+    "tris": 68,
+    "tris_expected": 68,
+    "before_bounds_center": [
+     24.0,
+     15.0,
+     0.88
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.88
+    ],
+    "after_bounds_min": [
+     -0.26,
+     -0.25,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.26,
+     0.25,
+     1.75
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.88
+    ],
+    "grid_offset_removed_m": 28.302
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_medical_monitor_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_medical_monitor_LOD1.fbx",
+    "objects": 1,
+    "tris": 31,
+    "tris_expected": 34,
+    "before_bounds_center": [
+     24.0,
+     15.0,
+     0.88
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.88
+    ],
+    "after_bounds_min": [
+     -0.26,
+     -0.25,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.26,
+     0.25,
+     1.75
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.88
+    ],
+    "grid_offset_removed_m": 28.302
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_medical_monitor_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_medical_monitor_LOD2.fbx",
+    "objects": 1,
+    "tris": 8,
+    "tris_expected": 16,
+    "before_bounds_center": [
+     24.0,
+     15.0,
+     0.893
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.893
+    ],
+    "after_bounds_min": [
+     -0.26,
+     -0.25,
+     0.037
+    ],
+    "after_bounds_max": [
+     0.26,
+     0.25,
+     1.75
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.893
+    ],
+    "grid_offset_removed_m": 28.302
+   }
+  },
+  {
+   "asset": "SMU_memory_archive",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_memory_archive.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_memory_archive.fbx",
+    "objects": 1,
+    "tris": 136,
+    "tris_expected": 136,
+    "before_bounds_center": [
+     28.0,
+     15.068,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.068,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.937,
+     -0.5,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.937,
+     0.636,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.068,
+     1.255
+    ],
+    "grid_offset_removed_m": 31.797
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_memory_archive_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_memory_archive_LOD1.fbx",
+    "objects": 1,
+    "tris": 59,
+    "tris_expected": 68,
+    "before_bounds_center": [
+     28.013,
+     15.065,
+     1.255
+    ],
+    "after_bounds_center": [
+     0.013,
+     0.065,
+     1.255
+    ],
+    "after_bounds_min": [
+     -0.903,
+     -0.5,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.928,
+     0.63,
+     2.51
+    ],
+    "mesh_local_center": [
+     0.013,
+     0.065,
+     1.255
+    ],
+    "grid_offset_removed_m": 31.807
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_memory_archive_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_memory_archive_LOD2.fbx",
+    "objects": 1,
+    "tris": 23,
+    "tris_expected": 34,
+    "before_bounds_center": [
+     28.0,
+     15.05,
+     1.272
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.05,
+     1.272
+    ],
+    "after_bounds_min": [
+     -0.9,
+     -0.5,
+     0.087
+    ],
+    "after_bounds_max": [
+     0.9,
+     0.6,
+     2.457
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.05,
+     1.272
+    ],
+    "grid_offset_removed_m": 31.788
+   }
+  },
+  {
+   "asset": "SMU_pallet_stack",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_pallet_stack.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_pallet_stack.fbx",
+    "objects": 1,
+    "tris": 192,
+    "tris_expected": 192,
+    "before_bounds_center": [
+     0.0,
+     20.0,
+     0.494
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.494
+    ],
+    "after_bounds_min": [
+     -0.6,
+     -0.5,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.6,
+     0.5,
+     0.978
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.494
+    ],
+    "grid_offset_removed_m": 20.0
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_pallet_stack_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_pallet_stack_LOD1.fbx",
+    "objects": 1,
+    "tris": 84,
+    "tris_expected": 96,
+    "before_bounds_center": [
+     0.0,
+     20.0,
+     0.508
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.508
+    ],
+    "after_bounds_min": [
+     -0.6,
+     -0.5,
+     0.043
+    ],
+    "after_bounds_max": [
+     0.6,
+     0.5,
+     0.973
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.508
+    ],
+    "grid_offset_removed_m": 20.0
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_pallet_stack_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_pallet_stack_LOD2.fbx",
+    "objects": 1,
+    "tris": 27,
+    "tris_expected": 48,
+    "before_bounds_center": [
+     0.0,
+     20.0,
+     0.508
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.508
+    ],
+    "after_bounds_min": [
+     -0.6,
+     -0.5,
+     0.043
+    ],
+    "after_bounds_max": [
+     0.6,
+     0.5,
+     0.973
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.508
+    ],
+    "grid_offset_removed_m": 20.0
+   }
+  },
+  {
+   "asset": "SMU_paper_scatter",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_paper_scatter.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_paper_scatter.fbx",
+    "objects": 1,
+    "tris": 84,
+    "tris_expected": 84,
+    "before_bounds_center": [
+     3.98,
+     19.94,
+     0.012
+    ],
+    "after_bounds_center": [
+     -0.02,
+     -0.06,
+     0.012
+    ],
+    "after_bounds_min": [
+     -0.525,
+     -0.41,
+     0.006
+    ],
+    "after_bounds_max": [
+     0.485,
+     0.29,
+     0.018
+    ],
+    "mesh_local_center": [
+     -0.02,
+     -0.06,
+     0.012
+    ],
+    "grid_offset_removed_m": 20.333
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_paper_scatter_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_paper_scatter_LOD1.fbx",
+    "objects": 1,
+    "tris": 38,
+    "tris_expected": 42,
+    "before_bounds_center": [
+     3.98,
+     19.94,
+     0.012
+    ],
+    "after_bounds_center": [
+     -0.02,
+     -0.06,
+     0.012
+    ],
+    "after_bounds_min": [
+     -0.525,
+     -0.41,
+     0.006
+    ],
+    "after_bounds_max": [
+     0.485,
+     0.29,
+     0.018
+    ],
+    "mesh_local_center": [
+     -0.02,
+     -0.06,
+     0.012
+    ],
+    "grid_offset_removed_m": 20.333
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_paper_scatter_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_paper_scatter_LOD2.fbx",
+    "objects": 1,
+    "tris": 10,
+    "tris_expected": 20,
+    "before_bounds_center": [
+     3.98,
+     19.94,
+     0.012
+    ],
+    "after_bounds_center": [
+     -0.02,
+     -0.06,
+     0.012
+    ],
+    "after_bounds_min": [
+     -0.525,
+     -0.41,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.485,
+     0.29,
+     0.014
+    ],
+    "mesh_local_center": [
+     -0.02,
+     -0.06,
+     0.012
+    ],
+    "grid_offset_removed_m": 20.333
+   }
+  },
+  {
+   "asset": "SMU_pressure_gauge",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_pressure_gauge.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_pressure_gauge.fbx",
+    "objects": 1,
+    "tris": 316,
+    "tris_expected": 316,
+    "before_bounds_center": [
+     8.0,
+     19.985,
+     1.19
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     1.19
+    ],
+    "after_bounds_min": [
+     -0.409,
+     -0.255,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.409,
+     0.225,
+     2.38
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     1.19
+    ],
+    "grid_offset_removed_m": 21.527
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_pressure_gauge_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_pressure_gauge_LOD1.fbx",
+    "objects": 1,
+    "tris": 150,
+    "tris_expected": 158,
+    "before_bounds_center": [
+     8.0,
+     19.987,
+     1.19
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.013,
+     1.19
+    ],
+    "after_bounds_min": [
+     -0.409,
+     -0.25,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.409,
+     0.225,
+     2.38
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.013,
+     1.19
+    ],
+    "grid_offset_removed_m": 21.529
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_pressure_gauge_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_pressure_gauge_LOD2.fbx",
+    "objects": 1,
+    "tris": 60,
+    "tris_expected": 78,
+    "before_bounds_center": [
+     8.002,
+     19.989,
+     1.207
+    ],
+    "after_bounds_center": [
+     0.002,
+     -0.011,
+     1.207
+    ],
+    "after_bounds_min": [
+     -0.39,
+     -0.247,
+     0.04
+    ],
+    "after_bounds_max": [
+     0.394,
+     0.225,
+     2.374
+    ],
+    "mesh_local_center": [
+     0.002,
+     -0.011,
+     1.207
+    ],
+    "grid_offset_removed_m": 21.531
+   }
+  },
+  {
+   "asset": "SMU_puddle",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_puddle.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_puddle.fbx",
+    "objects": 1,
+    "tris": 64,
+    "tris_expected": 64,
+    "before_bounds_center": [
+     12.0,
+     20.0,
+     0.015
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.015
+    ],
+    "after_bounds_min": [
+     -0.59,
+     -0.42,
+     0.011
+    ],
+    "after_bounds_max": [
+     0.59,
+     0.42,
+     0.018
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.015
+    ],
+    "grid_offset_removed_m": 23.324
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_puddle_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_puddle_LOD1.fbx",
+    "objects": 1,
+    "tris": 32,
+    "tris_expected": 32,
+    "before_bounds_center": [
+     12.0,
+     20.0,
+     0.015
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.015
+    ],
+    "after_bounds_min": [
+     -0.59,
+     -0.42,
+     0.011
+    ],
+    "after_bounds_max": [
+     0.59,
+     0.42,
+     0.018
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.015
+    ],
+    "grid_offset_removed_m": 23.324
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_puddle_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_puddle_LOD2.fbx",
+    "objects": 1,
+    "tris": 15,
+    "tris_expected": 16,
+    "before_bounds_center": [
+     12.0,
+     20.003,
+     0.014
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.003,
+     0.014
+    ],
+    "after_bounds_min": [
+     -0.59,
+     -0.415,
+     0.011
+    ],
+    "after_bounds_max": [
+     0.59,
+     0.422,
+     0.017
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.003,
+     0.014
+    ],
+    "grid_offset_removed_m": 23.326
+   }
+  },
+  {
+   "asset": "SMU_security_camera",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_security_camera.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_security_camera.fbx",
+    "objects": 1,
+    "tris": 80,
+    "tris_expected": 80,
+    "before_bounds_center": [
+     16.0,
+     20.335,
+     0.037
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.335,
+     0.037
+    ],
+    "after_bounds_min": [
+     -0.085,
+     -0.01,
+     -0.07
+    ],
+    "after_bounds_max": [
+     0.085,
+     0.68,
+     0.145
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.335,
+     0.037
+    ],
+    "grid_offset_removed_m": 25.875
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_security_camera_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_security_camera_LOD1.fbx",
+    "objects": 1,
+    "tris": 36,
+    "tris_expected": 40,
+    "before_bounds_center": [
+     16.0,
+     20.345,
+     0.032
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.345,
+     0.032
+    ],
+    "after_bounds_min": [
+     -0.085,
+     0.01,
+     -0.07
+    ],
+    "after_bounds_max": [
+     0.085,
+     0.68,
+     0.135
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.345,
+     0.032
+    ],
+    "grid_offset_removed_m": 25.883
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_security_camera_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_security_camera_LOD2.fbx",
+    "objects": 1,
+    "tris": 14,
+    "tris_expected": 20,
+    "before_bounds_center": [
+     16.0,
+     20.345,
+     0.032
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.345,
+     0.032
+    ],
+    "after_bounds_min": [
+     -0.085,
+     0.01,
+     -0.07
+    ],
+    "after_bounds_max": [
+     0.085,
+     0.68,
+     0.135
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.345,
+     0.032
+    ],
+    "grid_offset_removed_m": 25.883
+   }
+  },
+  {
+   "asset": "SMU_showroom_display",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_showroom_display.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_showroom_display.fbx",
+    "objects": 1,
+    "tris": 220,
+    "tris_expected": 220,
+    "before_bounds_center": [
+     20.0,
+     20.0,
+     0.86
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.86
+    ],
+    "after_bounds_min": [
+     -1.02,
+     -0.47,
+     0.01
+    ],
+    "after_bounds_max": [
+     1.02,
+     0.47,
+     1.71
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.86
+    ],
+    "grid_offset_removed_m": 28.284
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_showroom_display_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_showroom_display_LOD1.fbx",
+    "objects": 1,
+    "tris": 102,
+    "tris_expected": 110,
+    "before_bounds_center": [
+     20.0,
+     20.0,
+     0.86
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.86
+    ],
+    "after_bounds_min": [
+     -1.02,
+     -0.47,
+     0.01
+    ],
+    "after_bounds_max": [
+     1.02,
+     0.47,
+     1.71
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.86
+    ],
+    "grid_offset_removed_m": 28.284
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_showroom_display_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_showroom_display_LOD2.fbx",
+    "objects": 1,
+    "tris": 39,
+    "tris_expected": 54,
+    "before_bounds_center": [
+     20.0,
+     20.0,
+     0.86
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.86
+    ],
+    "after_bounds_min": [
+     -1.02,
+     -0.47,
+     0.01
+    ],
+    "after_bounds_max": [
+     1.02,
+     0.47,
+     1.71
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.86
+    ],
+    "grid_offset_removed_m": 28.284
+   }
+  },
+  {
+   "asset": "SMU_shrine_lamp",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_shrine_lamp.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_shrine_lamp.fbx",
+    "objects": 1,
+    "tris": 116,
+    "tris_expected": 116,
+    "before_bounds_center": [
+     24.0,
+     20.0,
+     0.25
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.25
+    ],
+    "after_bounds_min": [
+     -0.15,
+     -0.15,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.15,
+     0.15,
+     0.5
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.25
+    ],
+    "grid_offset_removed_m": 31.241
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_shrine_lamp_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_shrine_lamp_LOD1.fbx",
+    "objects": 1,
+    "tris": 52,
+    "tris_expected": 58,
+    "before_bounds_center": [
+     24.0,
+     20.0,
+     0.25
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.25
+    ],
+    "after_bounds_min": [
+     -0.15,
+     -0.15,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.15,
+     0.15,
+     0.5
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.25
+    ],
+    "grid_offset_removed_m": 31.241
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_shrine_lamp_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_shrine_lamp_LOD2.fbx",
+    "objects": 1,
+    "tris": 19,
+    "tris_expected": 28,
+    "before_bounds_center": [
+     24.0,
+     20.0,
+     0.26
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.26
+    ],
+    "after_bounds_min": [
+     -0.15,
+     -0.15,
+     0.02
+    ],
+    "after_bounds_max": [
+     0.15,
+     0.15,
+     0.5
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.26
+    ],
+    "grid_offset_removed_m": 31.241
+   }
+  },
+  {
+   "asset": "SMU_switchboard",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_switchboard.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_switchboard.fbx",
+    "objects": 1,
+    "tris": 336,
+    "tris_expected": 336,
+    "before_bounds_center": [
+     28.0,
+     20.015,
+     1.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.015,
+     1.0
+    ],
+    "after_bounds_min": [
+     -1.0,
+     -0.27,
+     -0.0
+    ],
+    "after_bounds_max": [
+     1.0,
+     0.3,
+     2.0
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.015,
+     1.0
+    ],
+    "grid_offset_removed_m": 34.418
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_switchboard_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_switchboard_LOD1.fbx",
+    "objects": 1,
+    "tris": 150,
+    "tris_expected": 168,
+    "before_bounds_center": [
+     28.0,
+     20.015,
+     1.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.015,
+     1.0
+    ],
+    "after_bounds_min": [
+     -1.0,
+     -0.27,
+     -0.0
+    ],
+    "after_bounds_max": [
+     1.0,
+     0.3,
+     2.0
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.015,
+     1.0
+    ],
+    "grid_offset_removed_m": 34.418
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_switchboard_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_switchboard_LOD2.fbx",
+    "objects": 1,
+    "tris": 64,
+    "tris_expected": 84,
+    "before_bounds_center": [
+     28.0,
+     20.015,
+     1.0
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.015,
+     1.0
+    ],
+    "after_bounds_min": [
+     -1.0,
+     -0.27,
+     -0.0
+    ],
+    "after_bounds_max": [
+     1.0,
+     0.3,
+     2.0
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.015,
+     1.0
+    ],
+    "grid_offset_removed_m": 34.418
+   }
+  },
+  {
+   "asset": "SMU_symbol_box_blue",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_symbol_box_blue.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_symbol_box_blue.fbx",
+    "objects": 1,
+    "tris": 84,
+    "tris_expected": 84,
+    "before_bounds_center": [
+     0.0,
+     24.995,
+     0.252
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.005,
+     0.252
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.309,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.495
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.005,
+     0.252
+    ],
+    "grid_offset_removed_m": 24.995
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_blue_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_symbol_box_blue_LOD1.fbx",
+    "objects": 1,
+    "tris": 36,
+    "tris_expected": 42,
+    "before_bounds_center": [
+     0.0,
+     24.995,
+     0.247
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.005,
+     0.247
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.309,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.485
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.005,
+     0.247
+    ],
+    "grid_offset_removed_m": 24.995
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_blue_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_symbol_box_blue_LOD2.fbx",
+    "objects": 1,
+    "tris": 14,
+    "tris_expected": 20,
+    "before_bounds_center": [
+     0.0,
+     24.998,
+     0.247
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.002,
+     0.247
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.304,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.485
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.002,
+     0.247
+    ],
+    "grid_offset_removed_m": 24.998
+   }
+  },
+  {
+   "asset": "SMU_symbol_box_green",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_symbol_box_green.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_symbol_box_green.fbx",
+    "objects": 1,
+    "tris": 72,
+    "tris_expected": 72,
+    "before_bounds_center": [
+     4.0,
+     24.995,
+     0.252
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.005,
+     0.252
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.309,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.495
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.005,
+     0.252
+    ],
+    "grid_offset_removed_m": 25.313
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_green_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_symbol_box_green_LOD1.fbx",
+    "objects": 1,
+    "tris": 28,
+    "tris_expected": 36,
+    "before_bounds_center": [
+     4.0,
+     24.998,
+     0.252
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.002,
+     0.252
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.304,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.495
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.002,
+     0.252
+    ],
+    "grid_offset_removed_m": 25.316
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_green_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_symbol_box_green_LOD2.fbx",
+    "objects": 1,
+    "tris": 9,
+    "tris_expected": 18,
+    "before_bounds_center": [
+     4.0,
+     24.998,
+     0.267
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.002,
+     0.267
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.304,
+     0.05
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.485
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.002,
+     0.267
+    ],
+    "grid_offset_removed_m": 25.316
+   }
+  },
+  {
+   "asset": "SMU_symbol_box_red",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_symbol_box_red.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_symbol_box_red.fbx",
+    "objects": 1,
+    "tris": 60,
+    "tris_expected": 60,
+    "before_bounds_center": [
+     8.0,
+     24.995,
+     0.252
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.005,
+     0.252
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.309,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.495
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.005,
+     0.252
+    ],
+    "grid_offset_removed_m": 26.244
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_red_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_symbol_box_red_LOD1.fbx",
+    "objects": 1,
+    "tris": 24,
+    "tris_expected": 30,
+    "before_bounds_center": [
+     8.0,
+     24.998,
+     0.252
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.002,
+     0.252
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.304,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.495
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.002,
+     0.252
+    ],
+    "grid_offset_removed_m": 26.247
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_red_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_symbol_box_red_LOD2.fbx",
+    "objects": 1,
+    "tris": 7,
+    "tris_expected": 14,
+    "before_bounds_center": [
+     8.0,
+     24.998,
+     0.267
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.002,
+     0.267
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.304,
+     0.05
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.485
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.002,
+     0.267
+    ],
+    "grid_offset_removed_m": 26.247
+   }
+  },
+  {
+   "asset": "SMU_symbol_box_yellow",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_symbol_box_yellow.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_symbol_box_yellow.fbx",
+    "objects": 1,
+    "tris": 64,
+    "tris_expected": 64,
+    "before_bounds_center": [
+     12.0,
+     24.985,
+     0.252
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.252
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.329,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.495
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.252
+    ],
+    "grid_offset_removed_m": 27.717
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_yellow_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_symbol_box_yellow_LOD1.fbx",
+    "objects": 1,
+    "tris": 27,
+    "tris_expected": 32,
+    "before_bounds_center": [
+     12.0,
+     24.985,
+     0.247
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.247
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.329,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.485
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.247
+    ],
+    "grid_offset_removed_m": 27.717
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_yellow_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_symbol_box_yellow_LOD2.fbx",
+    "objects": 1,
+    "tris": 8,
+    "tris_expected": 16,
+    "before_bounds_center": [
+     12.0,
+     24.985,
+     0.267
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.015,
+     0.267
+    ],
+    "after_bounds_min": [
+     -0.36,
+     -0.329,
+     0.05
+    ],
+    "after_bounds_max": [
+     0.36,
+     0.3,
+     0.485
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.015,
+     0.267
+    ],
+    "grid_offset_removed_m": 27.717
+   }
+  },
+  {
+   "asset": "SMU_teddy_bear",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_teddy_bear.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_teddy_bear.fbx",
+    "objects": 1,
+    "tris": 180,
+    "tris_expected": 180,
+    "before_bounds_center": [
+     16.008,
+     24.997,
+     0.36
+    ],
+    "after_bounds_center": [
+     0.008,
+     -0.002,
+     0.36
+    ],
+    "after_bounds_min": [
+     -0.343,
+     -0.135,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.358,
+     0.13,
+     0.71
+    ],
+    "mesh_local_center": [
+     0.008,
+     -0.003,
+     0.36
+    ],
+    "grid_offset_removed_m": 29.683
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_teddy_bear_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_teddy_bear_LOD1.fbx",
+    "objects": 1,
+    "tris": 86,
+    "tris_expected": 90,
+    "before_bounds_center": [
+     16.013,
+     25.003,
+     0.36
+    ],
+    "after_bounds_center": [
+     0.013,
+     0.003,
+     0.36
+    ],
+    "after_bounds_min": [
+     -0.326,
+     -0.123,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.353,
+     0.13,
+     0.71
+    ],
+    "mesh_local_center": [
+     0.013,
+     0.003,
+     0.36
+    ],
+    "grid_offset_removed_m": 29.691
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_teddy_bear_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_teddy_bear_LOD2.fbx",
+    "objects": 1,
+    "tris": 34,
+    "tris_expected": 44,
+    "before_bounds_center": [
+     16.016,
+     25.003,
+     0.351
+    ],
+    "after_bounds_center": [
+     0.016,
+     0.003,
+     0.351
+    ],
+    "after_bounds_min": [
+     -0.326,
+     -0.123,
+     0.01
+    ],
+    "after_bounds_max": [
+     0.358,
+     0.13,
+     0.692
+    ],
+    "mesh_local_center": [
+     0.016,
+     0.003,
+     0.351
+    ],
+    "grid_offset_removed_m": 29.693
+   }
+  },
+  {
+   "asset": "SMU_toy_display",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_toy_display.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_toy_display.fbx",
+    "objects": 1,
+    "tris": 244,
+    "tris_expected": 244,
+    "before_bounds_center": [
+     20.0,
+     24.995,
+     0.538
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.005,
+     0.538
+    ],
+    "after_bounds_min": [
+     -1.22,
+     -0.505,
+     0.005
+    ],
+    "after_bounds_max": [
+     1.22,
+     0.495,
+     1.07
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.005,
+     0.538
+    ],
+    "grid_offset_removed_m": 32.012
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_toy_display_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_toy_display_LOD1.fbx",
+    "objects": 1,
+    "tris": 111,
+    "tris_expected": 122,
+    "before_bounds_center": [
+     20.0,
+     25.0,
+     0.538
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.538
+    ],
+    "after_bounds_min": [
+     -1.22,
+     -0.495,
+     0.005
+    ],
+    "after_bounds_max": [
+     1.22,
+     0.495,
+     1.07
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.538
+    ],
+    "grid_offset_removed_m": 32.016
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_toy_display_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_toy_display_LOD2.fbx",
+    "objects": 1,
+    "tris": 45,
+    "tris_expected": 60,
+    "before_bounds_center": [
+     20.0,
+     25.0,
+     0.538
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.0,
+     0.538
+    ],
+    "after_bounds_min": [
+     -1.22,
+     -0.495,
+     0.005
+    ],
+    "after_bounds_max": [
+     1.22,
+     0.495,
+     1.07
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.0,
+     0.538
+    ],
+    "grid_offset_removed_m": 32.016
+   }
+  },
+  {
+   "asset": "SMU_toy_doll",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_toy_doll.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_toy_doll.fbx",
+    "objects": 1,
+    "tris": 156,
+    "tris_expected": 156,
+    "before_bounds_center": [
+     24.05,
+     25.0,
+     0.353
+    ],
+    "after_bounds_center": [
+     0.05,
+     0.0,
+     0.353
+    ],
+    "after_bounds_min": [
+     -0.202,
+     -0.115,
+     -0.01
+    ],
+    "after_bounds_max": [
+     0.302,
+     0.115,
+     0.715
+    ],
+    "mesh_local_center": [
+     0.05,
+     0.0,
+     0.353
+    ],
+    "grid_offset_removed_m": 34.69
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_toy_doll_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_toy_doll_LOD1.fbx",
+    "objects": 1,
+    "tris": 76,
+    "tris_expected": 78,
+    "before_bounds_center": [
+     24.055,
+     25.0,
+     0.353
+    ],
+    "after_bounds_center": [
+     0.055,
+     0.0,
+     0.353
+    ],
+    "after_bounds_min": [
+     -0.195,
+     -0.115,
+     -0.01
+    ],
+    "after_bounds_max": [
+     0.305,
+     0.115,
+     0.715
+    ],
+    "mesh_local_center": [
+     0.055,
+     0.0,
+     0.353
+    ],
+    "grid_offset_removed_m": 34.694
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_toy_doll_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_toy_doll_LOD2.fbx",
+    "objects": 1,
+    "tris": 29,
+    "tris_expected": 38,
+    "before_bounds_center": [
+     24.055,
+     25.0,
+     0.353
+    ],
+    "after_bounds_center": [
+     0.055,
+     0.0,
+     0.353
+    ],
+    "after_bounds_min": [
+     -0.17,
+     -0.115,
+     -0.01
+    ],
+    "after_bounds_max": [
+     0.28,
+     0.115,
+     0.715
+    ],
+    "mesh_local_center": [
+     0.055,
+     0.0,
+     0.353
+    ],
+    "grid_offset_removed_m": 34.694
+   }
+  },
+  {
+   "asset": "SMU_toy_parts",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_toy_parts.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_toy_parts.fbx",
+    "objects": 1,
+    "tris": 112,
+    "tris_expected": 112,
+    "before_bounds_center": [
+     28.045,
+     25.027,
+     0.085
+    ],
+    "after_bounds_center": [
+     0.045,
+     0.027,
+     0.085
+    ],
+    "after_bounds_min": [
+     -0.39,
+     -0.325,
+     -0.0
+    ],
+    "after_bounds_max": [
+     0.48,
+     0.38,
+     0.17
+    ],
+    "mesh_local_center": [
+     0.045,
+     0.027,
+     0.085
+    ],
+    "grid_offset_removed_m": 37.588
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_toy_parts_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_toy_parts_LOD1.fbx",
+    "objects": 1,
+    "tris": 48,
+    "tris_expected": 56,
+    "before_bounds_center": [
+     28.045,
+     25.04,
+     0.085
+    ],
+    "after_bounds_center": [
+     0.045,
+     0.04,
+     0.085
+    ],
+    "after_bounds_min": [
+     -0.39,
+     -0.308,
+     0.0
+    ],
+    "after_bounds_max": [
+     0.48,
+     0.388,
+     0.17
+    ],
+    "mesh_local_center": [
+     0.045,
+     0.04,
+     0.085
+    ],
+    "grid_offset_removed_m": 37.597
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_toy_parts_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_toy_parts_LOD2.fbx",
+    "objects": 1,
+    "tris": 18,
+    "tris_expected": 28,
+    "before_bounds_center": [
+     28.045,
+     25.04,
+     0.08
+    ],
+    "after_bounds_center": [
+     0.045,
+     0.04,
+     0.08
+    ],
+    "after_bounds_min": [
+     -0.39,
+     -0.308,
+     0.0
+    ],
+    "after_bounds_max": [
+     0.48,
+     0.388,
+     0.16
+    ],
+    "mesh_local_center": [
+     0.045,
+     0.04,
+     0.08
+    ],
+    "grid_offset_removed_m": 37.597
+   }
+  },
+  {
+   "asset": "SMU_valve_manifold",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_valve_manifold.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_valve_manifold.fbx",
+    "objects": 1,
+    "tris": 668,
+    "tris_expected": 668,
+    "before_bounds_center": [
+     0.0,
+     29.94,
+     0.92
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.06,
+     0.92
+    ],
+    "after_bounds_min": [
+     -1.15,
+     -0.35,
+     0.03
+    ],
+    "after_bounds_max": [
+     1.15,
+     0.23,
+     1.81
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.06,
+     0.92
+    ],
+    "grid_offset_removed_m": 29.94
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_valve_manifold_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_valve_manifold_LOD1.fbx",
+    "objects": 1,
+    "tris": 313,
+    "tris_expected": 334,
+    "before_bounds_center": [
+     0.0,
+     29.94,
+     0.92
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.06,
+     0.92
+    ],
+    "after_bounds_min": [
+     -1.15,
+     -0.35,
+     0.03
+    ],
+    "after_bounds_max": [
+     1.15,
+     0.23,
+     1.81
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.06,
+     0.92
+    ],
+    "grid_offset_removed_m": 29.94
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_valve_manifold_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_valve_manifold_LOD2.fbx",
+    "objects": 1,
+    "tris": 142,
+    "tris_expected": 166,
+    "before_bounds_center": [
+     0.0,
+     29.94,
+     0.92
+    ],
+    "after_bounds_center": [
+     0.0,
+     -0.06,
+     0.92
+    ],
+    "after_bounds_min": [
+     -1.15,
+     -0.35,
+     0.03
+    ],
+    "after_bounds_max": [
+     1.15,
+     0.23,
+     1.81
+    ],
+    "mesh_local_center": [
+     0.0,
+     -0.06,
+     0.92
+    ],
+    "grid_offset_removed_m": 29.94
+   }
+  },
+  {
+   "asset": "SMU_warning_board",
+   "lod0": {
+    "source": "exports/upgraded/assets_fbx/SMU_warning_board.fbx",
+    "unity_file": "exports/unity/fbx/props/SMU_warning_board.fbx",
+    "objects": 1,
+    "tris": 84,
+    "tris_expected": 84,
+    "before_bounds_center": [
+     4.0,
+     30.09,
+     0.637
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.09,
+     0.637
+    ],
+    "after_bounds_min": [
+     -0.575,
+     -0.25,
+     0.07
+    ],
+    "after_bounds_max": [
+     0.575,
+     0.43,
+     1.205
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.09,
+     0.637
+    ],
+    "grid_offset_removed_m": 30.355
+   },
+   "lod1": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD1/SMU_warning_board_LOD1.fbx",
+    "unity_file": "exports/unity/fbx/props_lod1/SMU_warning_board_LOD1.fbx",
+    "objects": 1,
+    "tris": 32,
+    "tris_expected": 42,
+    "before_bounds_center": [
+     4.0,
+     30.08,
+     0.637
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.08,
+     0.637
+    ],
+    "after_bounds_min": [
+     -0.575,
+     -0.25,
+     0.07
+    ],
+    "after_bounds_max": [
+     0.575,
+     0.41,
+     1.205
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.08,
+     0.637
+    ],
+    "grid_offset_removed_m": 30.345
+   },
+   "lod2": {
+    "source": "exports/upgraded/assets_fbx_lod/LOD2/SMU_warning_board_LOD2.fbx",
+    "unity_file": "exports/unity/fbx/props_lod2/SMU_warning_board_LOD2.fbx",
+    "objects": 1,
+    "tris": 10,
+    "tris_expected": 20,
+    "before_bounds_center": [
+     4.0,
+     30.08,
+     0.652
+    ],
+    "after_bounds_center": [
+     0.0,
+     0.08,
+     0.652
+    ],
+    "after_bounds_min": [
+     -0.575,
+     -0.25,
+     0.1
+    ],
+    "after_bounds_max": [
+     0.575,
+     0.41,
+     1.205
+    ],
+    "mesh_local_center": [
+     0.0,
+     0.08,
+     0.652
+    ],
+    "grid_offset_removed_m": 30.345
+   }
+  }
+ ]
+}

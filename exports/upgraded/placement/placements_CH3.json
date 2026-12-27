@@ -1,0 +1,665 @@
+{
+ "chapter": 3,
+ "rooms": {
+  "C12": {
+   "placed": [
+    {
+     "kind": "emergency_light",
+     "x": -236.6,
+     "y": 126.81,
+     "z": -1.0,
+     "rot": 180,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C12"
+    },
+    {
+     "kind": "emergency_light",
+     "x": -228.2,
+     "y": 107.19,
+     "z": -2.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C12"
+    },
+    {
+     "kind": "junction_box",
+     "x": -231.8,
+     "y": 126.81,
+     "z": 0.0,
+     "rot": 180,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C12"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 2,
+     "edge": "N",
+     "t": 0.35,
+     "z": -2.5,
+     "size": [
+      1.3,
+      1.3
+     ]
+    },
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.68,
+     "z": -3.0,
+     "size": [
+      1.4,
+      1.4
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Descent Stairwell - wet concrete, corroded rails and emergency red",
+   "lights": [
+    "UPG_L_C12_0",
+    "UPG_L_C12_1",
+    "UPG_L_C12_2"
+   ]
+  },
+  "C13": {
+   "placed": [
+    {
+     "kind": "pipe_cluster",
+     "x": -268.3,
+     "y": 140.0,
+     "z": -8.82,
+     "rot": 90,
+     "scale": 0.8,
+     "col": false,
+     "tag": "C13"
+    },
+    {
+     "kind": "junction_box",
+     "x": -267.32,
+     "y": 141.7,
+     "z": -9,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C13"
+    },
+    {
+     "kind": "puddle",
+     "x": -267.0,
+     "y": 140.4,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.3,
+     "col": false,
+     "tag": "C13"
+    }
+   ],
+   "signs": [],
+   "skipped": 1,
+   "theme": "Power Station Corridor - switch conduits and red emergency bar",
+   "lights": [
+    "UPG_L_C13_0",
+    "UPG_L_C13_1",
+    "UPG_L_C13_2"
+   ]
+  },
+  "C14": {
+   "placed": [
+    {
+     "kind": "pressure_gauge",
+     "x": -305.47,
+     "y": 163.22,
+     "z": -9,
+     "rot": 0,
+     "scale": 0.9,
+     "col": true,
+     "tag": "C14"
+    },
+    {
+     "kind": "valve_manifold",
+     "x": -306.1,
+     "y": 160.85,
+     "z": -9,
+     "rot": 180,
+     "scale": 0.85,
+     "col": true,
+     "tag": "C14"
+    },
+    {
+     "kind": "pipe_cluster",
+     "x": -307.4,
+     "y": 163.3,
+     "z": -8.82,
+     "rot": 0,
+     "scale": 0.8,
+     "col": false,
+     "tag": "C14"
+    },
+    {
+     "kind": "puddle",
+     "x": -307.0,
+     "y": 162.2,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.5,
+     "col": false,
+     "tag": "C14"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.38,
+     "z": -5.9,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 2,
+     "edge": "S",
+     "t": 0.42,
+     "z": -5.9,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Pipe Junction - leaking manifold and gauges",
+   "lights": [
+    "UPG_L_C14_0",
+    "UPG_L_C14_1",
+    "UPG_L_C14_2"
+   ]
+  },
+  "C15": {
+   "placed": [
+    {
+     "kind": "puddle",
+     "x": -333.0,
+     "y": 138.3,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.5,
+     "col": false,
+     "tag": "C15"
+    },
+    {
+     "kind": "puddle",
+     "x": -333.0,
+     "y": 136.8,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.1,
+     "col": false,
+     "tag": "C15"
+    },
+    {
+     "kind": "pipe_cluster",
+     "x": -334.3,
+     "y": 138.0,
+     "z": -8.82,
+     "rot": 90,
+     "scale": 0.8,
+     "col": false,
+     "tag": "C15"
+    },
+    {
+     "kind": "cardboard_box",
+     "x": -334.2,
+     "y": 140.64,
+     "z": -9,
+     "rot": 90,
+     "scale": 0.7,
+     "col": true,
+     "tag": "C15"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "W",
+     "t": 0.4,
+     "z": -5.8,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 7,
+     "edge": "E",
+     "t": 0.62,
+     "z": -5.8,
+     "size": [
+      1.1,
+      0.8
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Treatment Access - wet floor and stained teal walls",
+   "lights": [
+    "UPG_L_C15_0",
+    "UPG_L_C15_1",
+    "UPG_L_C15_2"
+   ]
+  },
+  "C16": {
+   "placed": [
+    {
+     "kind": "pipe_cluster",
+     "x": -379.0,
+     "y": 119.3,
+     "z": -8.82,
+     "rot": 0,
+     "scale": 0.8,
+     "col": false,
+     "tag": "C16"
+    },
+    {
+     "kind": "valve_manifold",
+     "x": -378.1,
+     "y": 119.18,
+     "z": -9,
+     "rot": 0,
+     "scale": 0.8,
+     "col": true,
+     "tag": "C16"
+    },
+    {
+     "kind": "toy_parts",
+     "x": -379.8,
+     "y": 116.65,
+     "z": -9,
+     "rot": 180,
+     "scale": 0.9,
+     "col": false,
+     "tag": "C16"
+    },
+    {
+     "kind": "puddle",
+     "x": -379.0,
+     "y": 118.2,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.6,
+     "col": false,
+     "tag": "C16"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.38,
+     "z": -6.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.58,
+     "z": -6.0,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Flooded Passage - standing water and corroded pipes",
+   "lights": [
+    "UPG_L_C16_0",
+    "UPG_L_C16_1",
+    "UPG_L_C16_2"
+   ]
+  },
+  "ELEV": {
+   "placed": [
+    {
+     "kind": "hanging_cables",
+     "x": -392.0,
+     "y": 114.8,
+     "z": -5.88,
+     "rot": 0,
+     "scale": 1.4,
+     "col": false,
+     "tag": "ELEV"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 2,
+     "edge": "N",
+     "t": 0.5,
+     "z": -17.0,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.5,
+     "z": -11.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Cargo Elevator Shaft - hanging cables and red service bars",
+   "lights": [
+    "UPG_L_ELEV_0",
+    "UPG_L_ELEV_1",
+    "UPG_L_ELEV_2"
+   ]
+  },
+  "PELEV": {
+   "placed": [
+    {
+     "kind": "warning_board",
+     "x": -397.93,
+     "y": 120.65,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.75,
+     "col": true,
+     "tag": "PELEV"
+    },
+    {
+     "kind": "cardboard_box",
+     "x": -397.88,
+     "y": 114.8,
+     "z": -21,
+     "rot": 180,
+     "scale": 0.7,
+     "col": true,
+     "tag": "PELEV"
+    },
+    {
+     "kind": "puddle",
+     "x": -397.0,
+     "y": 118.4,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.3,
+     "col": false,
+     "tag": "PELEV"
+    },
+    {
+     "kind": "emergency_light",
+     "x": -397.6,
+     "y": 119.2,
+     "z": -21,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "PELEV"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 1,
+     "edge": "S",
+     "t": 0.55,
+     "z": -18.1,
+     "size": [
+      1.1,
+      0.8
+     ]
+    },
+    {
+     "cell": 7,
+     "edge": "N",
+     "t": 0.45,
+     "z": -18.1,
+     "size": [
+      1.1,
+      0.8
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Elevator Bottom Passage - emergency exit and dropped stock",
+   "lights": [
+    "UPG_L_PELEV_0",
+    "UPG_L_PELEV_1",
+    "UPG_L_PELEV_2"
+   ]
+  },
+  "C18": {
+   "placed": [
+    {
+     "kind": "archive_box",
+     "x": -454.0,
+     "y": 121.2,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "C18"
+    },
+    {
+     "kind": "filing_cabinet",
+     "x": -449.8,
+     "y": 118.85,
+     "z": -21,
+     "rot": 180,
+     "scale": 0.85,
+     "col": true,
+     "tag": "C18"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -449.8,
+     "y": 121.35,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "C18"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 0,
+     "edge": "N",
+     "t": 0.5,
+     "z": -18.0,
+     "size": [
+      1.4,
+      1.1
+     ]
+    },
+    {
+     "cell": 7,
+     "edge": "S",
+     "t": 0.42,
+     "z": -18.0,
+     "size": [
+      1.1,
+      0.8
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Storage Exit Passage - sealed archive corridor",
+   "lights": [
+    "UPG_L_C18_0",
+    "UPG_L_C18_1",
+    "UPG_L_C18_2"
+   ]
+  },
+  "S03": {
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "x": -350.4,
+     "y": 96.0,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "shrine_lamp",
+     "x": -354.0,
+     "y": 95.8,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "shrine_lamp",
+     "x": -352.0,
+     "y": 96.2,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "shrine_lamp",
+     "x": -350.0,
+     "y": 95.8,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "pressure_gauge",
+     "x": -348.08,
+     "y": 102.8,
+     "z": -9,
+     "rot": 0,
+     "scale": 0.9,
+     "col": true,
+     "tag": "S03"
+    },
+    {
+     "kind": "archive_box",
+     "x": -357.9,
+     "y": 93.2,
+     "z": -9,
+     "rot": 90,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "broken_chair",
+     "x": -346.2,
+     "y": 92.3,
+     "z": -9,
+     "rot": 270,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S03"
+    },
+    {
+     "kind": "teddy_bear",
+     "x": -352.0,
+     "y": 94.6,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.1,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "toy_parts",
+     "x": -353.6,
+     "y": 92.8,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.1,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -350.4,
+     "y": 92.6,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.1,
+     "col": false,
+     "tag": "S03"
+    },
+    {
+     "kind": "puddle",
+     "x": -349.2,
+     "y": 92.0,
+     "z": -9.0,
+     "rot": 0,
+     "scale": 1.8,
+     "col": false,
+     "tag": "S03"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.35,
+     "z": -6.2,
+     "size": [
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "N",
+     "t": 0.407,
+     "z": -7.65,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 15,
+     "edge": "S",
+     "t": 0.7,
+     "z": -6.2,
+     "size": [
+      1.0,
+      1.2
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Maintenance workers' shrine",
+   "lights": [
+    "UPG_L_S03_Key",
+    "UPG_L_S03_Accent"
+   ],
+   "focal": [
+    -352.0,
+    95.8,
+    -8.5
+   ]
+  }
+ }
+}

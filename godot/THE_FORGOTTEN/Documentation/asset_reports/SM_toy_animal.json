@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_toy_animal.fbx",
+ "output": "/content/tf_out/glb/SM_toy_animal.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 72,
+ "vertices": 48,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  4.7,
+  24.825,
+  0.1
+ ],
+ "bounds_max": [
+  5.54,
+  25.25,
+  0.8
+ ],
+ "nodes": [
+  {
+   "name": "SM_toy_animal",
+   "tris": 72,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.84,
+  0.425,
+  0.7
+ ],
+ "glb_bytes": 6208
+}

@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_crt_monitor.fbx",
+ "output": "/content/tf_out/glb/SMU_crt_monitor.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 60,
+ "vertices": 40,
+ "materials": [
+  "U_steel_dark",
+  "U_steel",
+  "U_screen_green",
+  "U_plastic_dark",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  11.74,
+  4.7,
+  0.0775
+ ],
+ "bounds_max": [
+  12.26,
+  5.23,
+  0.79
+ ],
+ "nodes": [
+  {
+   "name": "SMU_crt_monitor",
+   "tris": 60,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_screen_green",
+    "U_plastic_dark",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.52,
+  0.53,
+  0.7125
+ ],
+ "glb_bytes": 8520
+}

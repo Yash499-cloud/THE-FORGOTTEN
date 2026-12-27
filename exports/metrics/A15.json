@@ -1,0 +1,25 @@
+{
+ "id": "A15",
+ "name": "Water Treatment Facility",
+ "chapter": 3,
+ "style": "water",
+ "tris": 6152,
+ "collision_tris": 840,
+ "collision_boxes": 70,
+ "objects": 107,
+ "pillars": 22,
+ "props": 38,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal",
+  "tile"
+ ],
+ "material_count": 3,
+ "fbx_bytes": 316012,
+ "collision_fbx_bytes": 17900,
+ "blend_bytes": 1310916,
+ "render_ms": 38782,
+ "render_exists": true,
+ "build_s": 38.9
+}

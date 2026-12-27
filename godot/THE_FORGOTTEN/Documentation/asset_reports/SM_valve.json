@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_valve.fbx",
+ "output": "/content/tf_out/glb/SM_valve.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 96,
+ "vertices": 56,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  24.68,
+  24.68,
+  -0.0
+ ],
+ "bounds_max": [
+  25.32,
+  25.32,
+  1.9
+ ],
+ "nodes": [
+  {
+   "name": "SM_valve",
+   "tris": 96,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.64,
+  0.64,
+  1.9
+ ],
+ "glb_bytes": 7104
+}

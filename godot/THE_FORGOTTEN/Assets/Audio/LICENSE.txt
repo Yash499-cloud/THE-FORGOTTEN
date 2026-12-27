@@ -1,0 +1,4 @@
+THE FORGOTTEN - original procedural audio.
+All files in this folder were synthesized by tools/make_audio.py for this project.
+No third-party recordings or copyrighted film/game audio are used.
+License: same as the project (original work).

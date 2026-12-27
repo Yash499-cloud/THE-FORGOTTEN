@@ -1,0 +1,25 @@
+{
+ "id": "A05",
+ "name": "Main Reception",
+ "chapter": 1,
+ "style": "reception",
+ "tris": 1816,
+ "collision_tris": 456,
+ "collision_boxes": 38,
+ "objects": 58,
+ "pillars": 0,
+ "props": 28,
+ "lights": 6,
+ "materials": [
+  "concrete",
+  "metal",
+  "tile"
+ ],
+ "material_count": 3,
+ "fbx_bytes": 208732,
+ "collision_fbx_bytes": 15180,
+ "blend_bytes": 1136240,
+ "render_ms": 31957,
+ "render_exists": true,
+ "build_s": 32.1
+}

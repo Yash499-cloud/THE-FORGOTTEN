@@ -1,0 +1,1375 @@
+{
+ "project": "THE FORGOTTEN",
+ "generated": "2026-12-23",
+ "note": "Static review from the existing previews (exports/final_previews areas/contact_sheets and exports/upgraded/previews), upgraded placement data and FBX audit counts. No geometry was changed.",
+ "areas_ranked_by_sparseness": [
+  {
+   "id": "A02",
+   "name": "Abandoned Parking Lot",
+   "chapter": 1,
+   "style": "parking",
+   "floor_m2": 2200,
+   "tris": 13586,
+   "objects": 109,
+   "material_batches": 33,
+   "props_placed": 12,
+   "prop_kinds": 9,
+   "props_per_100m2": 0.55,
+   "tris_per_m2": 6.2,
+   "lights": 7,
+   "light_hue_count": 3,
+   "shadow_lights_now": 7,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C01",
+    "C02"
+   ],
+   "puzzles": [],
+   "sparse_score": 1.23,
+   "flags": [
+    "low_prop_count",
+    "low_prop_density",
+    "repetitive_props",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [
+    {
+     "kind": "emergency_light",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Electrical/SMU_emergency_light.fbx",
+     "use": "existing kit prop"
+    },
+    {
+     "kind": "junction_box",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Electrical/SMU_junction_box.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 1
+  },
+  {
+   "id": "A03",
+   "name": "Security Checkpoint",
+   "chapter": 1,
+   "style": "checkpoint",
+   "floor_m2": 192,
+   "tris": 2376,
+   "objects": 76,
+   "material_batches": 38,
+   "props_placed": 11,
+   "prop_kinds": 11,
+   "props_per_100m2": 5.73,
+   "tris_per_m2": 12.4,
+   "lights": 5,
+   "light_hue_count": 2,
+   "shadow_lights_now": 5,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C02",
+    "C03"
+   ],
+   "puzzles": [
+    "PZ01"
+   ],
+   "sparse_score": 1.21,
+   "flags": [
+    "low_geometry",
+    "low_prop_count",
+    "repetitive_props",
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [
+    {
+     "kind": "computer_workstation",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_computer_workstation.fbx",
+     "use": "existing kit prop"
+    },
+    {
+     "kind": "crt_monitor",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_crt_monitor.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 2
+  },
+  {
+   "id": "A17",
+   "name": "Cargo Elevator",
+   "chapter": 3,
+   "style": "elevator",
+   "floor_m2": 320,
+   "tris": 2426,
+   "objects": 78,
+   "material_batches": 35,
+   "props_placed": 13,
+   "prop_kinds": 12,
+   "props_per_100m2": 4.06,
+   "tris_per_m2": 7.6,
+   "lights": 7,
+   "light_hue_count": 3,
+   "shadow_lights_now": 7,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C16",
+    "ELEV"
+   ],
+   "puzzles": [],
+   "sparse_score": 1.13,
+   "flags": [
+    "low_geometry",
+    "low_prop_count",
+    "repetitive_props",
+    "single_route"
+   ],
+   "watch_from_previous_audit": true,
+   "suggested_additions": [
+    {
+     "kind": "pallet_stack",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_pallet_stack.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 3
+  },
+  {
+   "id": "A14",
+   "name": "Pipe Network",
+   "chapter": 3,
+   "style": "pipes",
+   "floor_m2": 2160,
+   "tris": 8818,
+   "objects": 144,
+   "material_batches": 37,
+   "props_placed": 15,
+   "prop_kinds": 12,
+   "props_per_100m2": 0.69,
+   "tris_per_m2": 4.1,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C13",
+    "C14"
+   ],
+   "puzzles": [],
+   "sparse_score": 1.03,
+   "flags": [
+    "low_prop_count",
+    "low_prop_density",
+    "repetitive_props",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [
+    {
+     "kind": "warning_board",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_warning_board.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 4
+  },
+  {
+   "id": "A16",
+   "name": "Flooded Tunnels",
+   "chapter": 3,
+   "style": "flooded",
+   "floor_m2": 1960,
+   "tris": 6564,
+   "objects": 141,
+   "material_batches": 38,
+   "props_placed": 16,
+   "prop_kinds": 13,
+   "props_per_100m2": 0.82,
+   "tris_per_m2": 3.3,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C15",
+    "C16",
+    "S03"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.92,
+   "flags": [
+    "low_prop_count",
+    "low_prop_density"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [
+    {
+     "kind": "warning_board",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_warning_board.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 5
+  },
+  {
+   "id": "A15",
+   "name": "Water Treatment Facility",
+   "chapter": 3,
+   "style": "water",
+   "floor_m2": 1936,
+   "tris": 9048,
+   "objects": 152,
+   "material_batches": 39,
+   "props_placed": 16,
+   "prop_kinds": 13,
+   "props_per_100m2": 0.83,
+   "tris_per_m2": 4.7,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C14",
+    "C15"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.91,
+   "flags": [
+    "low_prop_count",
+    "low_prop_density",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [
+    {
+     "kind": "computer_workstation",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_computer_workstation.fbx",
+     "use": "existing kit prop"
+    },
+    {
+     "kind": "crt_monitor",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_crt_monitor.fbx",
+     "use": "existing kit prop"
+    },
+    {
+     "kind": "security_camera",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Electrical/SMU_security_camera.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 6
+  },
+  {
+   "id": "A08",
+   "name": "Assembly Hall",
+   "chapter": 2,
+   "style": "assembly",
+   "floor_m2": 2688,
+   "tris": 5882,
+   "objects": 143,
+   "material_batches": 40,
+   "props_placed": 19,
+   "prop_kinds": 15,
+   "props_per_100m2": 0.71,
+   "tris_per_m2": 2.2,
+   "lights": 8,
+   "light_hue_count": 2,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C07",
+    "C08"
+   ],
+   "puzzles": [
+    "PZ04"
+   ],
+   "sparse_score": 0.9,
+   "flags": [
+    "low_prop_count",
+    "low_prop_density",
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 7
+  },
+  {
+   "id": "A01",
+   "name": "Forgotten Forest Road",
+   "chapter": 1,
+   "style": "forest",
+   "floor_m2": 840,
+   "tris": 10868,
+   "objects": 106,
+   "material_batches": 33,
+   "props_placed": 11,
+   "prop_kinds": 9,
+   "props_per_100m2": 1.31,
+   "tris_per_m2": 12.9,
+   "lights": 7,
+   "light_hue_count": 3,
+   "shadow_lights_now": 7,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C01"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.79,
+   "flags": [
+    "low_prop_count",
+    "repetitive_props",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 8
+  },
+  {
+   "id": "A05",
+   "name": "Main Reception",
+   "chapter": 1,
+   "style": "reception",
+   "floor_m2": 528,
+   "tris": 3934,
+   "objects": 102,
+   "material_batches": 40,
+   "props_placed": 16,
+   "prop_kinds": 14,
+   "props_per_100m2": 3.03,
+   "tris_per_m2": 7.5,
+   "lights": 7,
+   "light_hue_count": 2,
+   "shadow_lights_now": 7,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C04",
+    "C05"
+   ],
+   "puzzles": [
+    "PZ02"
+   ],
+   "sparse_score": 0.77,
+   "flags": [
+    "low_prop_count",
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 9
+  },
+  {
+   "id": "A24",
+   "name": "The Core",
+   "chapter": 4,
+   "style": "core",
+   "floor_m2": 2640,
+   "tris": 8988,
+   "objects": 147,
+   "material_batches": 44,
+   "props_placed": 23,
+   "prop_kinds": 17,
+   "props_per_100m2": 0.87,
+   "tris_per_m2": 3.4,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C23",
+    "S06"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.63,
+   "flags": [
+    "low_prop_density"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 10
+  },
+  {
+   "id": "A20",
+   "name": "Experiment Chambers",
+   "chapter": 4,
+   "style": "chambers",
+   "floor_m2": 1976,
+   "tris": 6948,
+   "objects": 144,
+   "material_batches": 45,
+   "props_placed": 21,
+   "prop_kinds": 16,
+   "props_per_100m2": 1.06,
+   "tris_per_m2": 3.5,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C19",
+    "C20"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.59,
+   "flags": [
+    "low_prop_density",
+    "single_route"
+   ],
+   "watch_from_previous_audit": true,
+   "suggested_additions": [
+    {
+     "kind": "lab_glassware",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Medical/SMU_lab_glassware.fbx",
+     "use": "existing kit prop"
+    },
+    {
+     "kind": "computer_workstation",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_computer_workstation.fbx",
+     "use": "existing kit prop"
+    },
+    {
+     "kind": "filing_cabinet",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_filing_cabinet.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 11
+  },
+  {
+   "id": "A10",
+   "name": "Main Warehouse",
+   "chapter": 2,
+   "style": "warehouse",
+   "floor_m2": 3264,
+   "tris": 11980,
+   "objects": 208,
+   "material_batches": 40,
+   "props_placed": 26,
+   "prop_kinds": 16,
+   "props_per_100m2": 0.8,
+   "tris_per_m2": 3.7,
+   "lights": 8,
+   "light_hue_count": 2,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C09",
+    "C10",
+    "S02"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.57,
+   "flags": [
+    "low_prop_density",
+    "low_light_colour_variety"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 12
+  },
+  {
+   "id": "A18",
+   "name": "Underground Storage",
+   "chapter": 3,
+   "style": "storage",
+   "floor_m2": 2304,
+   "tris": 8908,
+   "objects": 167,
+   "material_batches": 37,
+   "props_placed": 23,
+   "prop_kinds": 15,
+   "props_per_100m2": 1.0,
+   "tris_per_m2": 3.9,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C18",
+    "PELEV"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.55,
+   "flags": [
+    "low_prop_density",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 13
+  },
+  {
+   "id": "A04",
+   "name": "Loading Dock",
+   "chapter": 1,
+   "style": "dock",
+   "floor_m2": 1232,
+   "tris": 5914,
+   "objects": 137,
+   "material_batches": 40,
+   "props_placed": 18,
+   "prop_kinds": 15,
+   "props_per_100m2": 1.46,
+   "tris_per_m2": 4.8,
+   "lights": 8,
+   "light_hue_count": 2,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C03",
+    "C04"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.46,
+   "flags": [
+    "low_prop_count",
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 14
+  },
+  {
+   "id": "A13",
+   "name": "Power Station",
+   "chapter": 3,
+   "style": "power",
+   "floor_m2": 1672,
+   "tris": 7296,
+   "objects": 142,
+   "material_batches": 43,
+   "props_placed": 21,
+   "prop_kinds": 16,
+   "props_per_100m2": 1.26,
+   "tris_per_m2": 4.4,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C12",
+    "C13"
+   ],
+   "puzzles": [
+    "PZ07"
+   ],
+   "sparse_score": 0.46,
+   "flags": [
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 15
+  },
+  {
+   "id": "A23",
+   "name": "Security Control Center",
+   "chapter": 4,
+   "style": "control",
+   "floor_m2": 952,
+   "tris": 4924,
+   "objects": 122,
+   "material_batches": 41,
+   "props_placed": 21,
+   "prop_kinds": 15,
+   "props_per_100m2": 2.21,
+   "tris_per_m2": 5.2,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C22",
+    "C23"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.43,
+   "flags": [
+    "single_route"
+   ],
+   "watch_from_previous_audit": true,
+   "suggested_additions": [
+    {
+     "kind": "crt_monitor",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_crt_monitor.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 16
+  },
+  {
+   "id": "A11",
+   "name": "Toy Testing Arena",
+   "chapter": 2,
+   "style": "arena",
+   "floor_m2": 816,
+   "tris": 5658,
+   "objects": 118,
+   "material_batches": 37,
+   "props_placed": 18,
+   "prop_kinds": 14,
+   "props_per_100m2": 2.21,
+   "tris_per_m2": 6.9,
+   "lights": 7,
+   "light_hue_count": 2,
+   "shadow_lights_now": 7,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C10",
+    "C11"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.41,
+   "flags": [
+    "low_prop_count",
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 17
+  },
+  {
+   "id": "A19",
+   "name": "Research Wing",
+   "chapter": 4,
+   "style": "research",
+   "floor_m2": 1700,
+   "tris": 6686,
+   "objects": 144,
+   "material_batches": 43,
+   "props_placed": 22,
+   "prop_kinds": 19,
+   "props_per_100m2": 1.29,
+   "tris_per_m2": 3.9,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C18",
+    "C19",
+    "S04"
+   ],
+   "puzzles": [
+    "PZ08"
+   ],
+   "sparse_score": 0.41,
+   "flags": [],
+   "watch_from_previous_audit": true,
+   "suggested_additions": [],
+   "sparse_rank": 18
+  },
+  {
+   "id": "A06",
+   "name": "Office Wing",
+   "chapter": 1,
+   "style": "office",
+   "floor_m2": 936,
+   "tris": 5458,
+   "objects": 133,
+   "material_batches": 39,
+   "props_placed": 20,
+   "prop_kinds": 13,
+   "props_per_100m2": 2.14,
+   "tris_per_m2": 5.8,
+   "lights": 8,
+   "light_hue_count": 2,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C05",
+    "C06",
+    "S01"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.38,
+   "flags": [
+    "low_light_colour_variety"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 19
+  },
+  {
+   "id": "A12",
+   "name": "Maintenance Workshop",
+   "chapter": 2,
+   "style": "workshop",
+   "floor_m2": 952,
+   "tris": 8788,
+   "objects": 130,
+   "material_batches": 41,
+   "props_placed": 18,
+   "prop_kinds": 17,
+   "props_per_100m2": 1.89,
+   "tris_per_m2": 9.2,
+   "lights": 8,
+   "light_hue_count": 2,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C11",
+    "C12"
+   ],
+   "puzzles": [
+    "PZ06"
+   ],
+   "sparse_score": 0.36,
+   "flags": [
+    "low_prop_count",
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 20
+  },
+  {
+   "id": "A09",
+   "name": "Packaging Hall",
+   "chapter": 2,
+   "style": "packaging",
+   "floor_m2": 1344,
+   "tris": 7242,
+   "objects": 155,
+   "material_batches": 39,
+   "props_placed": 20,
+   "prop_kinds": 16,
+   "props_per_100m2": 1.49,
+   "tris_per_m2": 5.4,
+   "lights": 8,
+   "light_hue_count": 2,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C08",
+    "C09"
+   ],
+   "puzzles": [
+    "PZ05"
+   ],
+   "sparse_score": 0.35,
+   "flags": [
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 21
+  },
+  {
+   "id": "A07",
+   "name": "Toy Showroom",
+   "chapter": 2,
+   "style": "showroom",
+   "floor_m2": 1152,
+   "tris": 6804,
+   "objects": 124,
+   "material_batches": 35,
+   "props_placed": 20,
+   "prop_kinds": 14,
+   "props_per_100m2": 1.74,
+   "tris_per_m2": 5.9,
+   "lights": 8,
+   "light_hue_count": 2,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C06",
+    "C07"
+   ],
+   "puzzles": [
+    "PZ03"
+   ],
+   "sparse_score": 0.29,
+   "flags": [
+    "low_light_colour_variety",
+    "single_route"
+   ],
+   "watch_from_previous_audit": false,
+   "suggested_additions": [],
+   "sparse_rank": 22
+  },
+  {
+   "id": "A21",
+   "name": "Medical Section",
+   "chapter": 4,
+   "style": "medical",
+   "floor_m2": 1008,
+   "tris": 6080,
+   "objects": 138,
+   "material_batches": 43,
+   "props_placed": 25,
+   "prop_kinds": 16,
+   "props_per_100m2": 2.48,
+   "tris_per_m2": 6.0,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C20",
+    "C21"
+   ],
+   "puzzles": [],
+   "sparse_score": 0.11,
+   "flags": [
+    "single_route"
+   ],
+   "watch_from_previous_audit": true,
+   "suggested_additions": [
+    {
+     "kind": "glass_partition",
+     "prop_fbx": "Assets/THE_FORGOTTEN/Props/Industrial/SMU_glass_partition.fbx",
+     "use": "existing kit prop"
+    }
+   ],
+   "sparse_rank": 23
+  },
+  {
+   "id": "A22",
+   "name": "Memory Archive",
+   "chapter": 4,
+   "style": "archive",
+   "floor_m2": 1408,
+   "tris": 13066,
+   "objects": 165,
+   "material_batches": 43,
+   "props_placed": 25,
+   "prop_kinds": 17,
+   "props_per_100m2": 1.78,
+   "tris_per_m2": 9.3,
+   "lights": 8,
+   "light_hue_count": 3,
+   "shadow_lights_now": 8,
+   "shadow_lights_capped": 2,
+   "connected": [
+    "C21",
+    "C22",
+    "S05"
+   ],
+   "puzzles": [
+    "PZ08"
+   ],
+   "sparse_score": 0.11,
+   "flags": [],
+   "watch_from_previous_audit": true,
+   "suggested_additions": [],
+   "sparse_rank": 24
+  }
+ ],
+ "corridors": [
+  {
+   "id": "C01",
+   "name": "Forest Gate Path",
+   "chapter": 1,
+   "kind": "corridor",
+   "length_m": 8.5,
+   "tris": 640,
+   "objects": 35,
+   "material_batches": 23,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A01",
+    "A02"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C02",
+   "name": "Lot Service Passage",
+   "chapter": 1,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 598,
+   "objects": 37,
+   "material_batches": 22,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A02",
+    "A03"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C03",
+   "name": "Checkpoint Ramp Hall",
+   "chapter": 1,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 586,
+   "objects": 35,
+   "material_batches": 23,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A03",
+    "A04"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C04",
+   "name": "Dock Access Tunnel",
+   "chapter": 1,
+   "kind": "corridor",
+   "length_m": 10.8,
+   "tris": 958,
+   "objects": 39,
+   "material_batches": 28,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A04",
+    "A05"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C05",
+   "name": "Reception Back Hall",
+   "chapter": 1,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 694,
+   "objects": 37,
+   "material_batches": 24,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A05",
+    "A06"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C06",
+   "name": "Office Link Bridge",
+   "chapter": 1,
+   "kind": "corridor",
+   "length_m": 10.8,
+   "tris": 670,
+   "objects": 36,
+   "material_batches": 22,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A06",
+    "A07"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C07",
+   "name": "Showroom Corridor",
+   "chapter": 2,
+   "kind": "corridor",
+   "length_m": 7.2,
+   "tris": 838,
+   "objects": 35,
+   "material_batches": 24,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A07",
+    "A08"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C08",
+   "name": "Assembly Service Corridor",
+   "chapter": 2,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 950,
+   "objects": 38,
+   "material_batches": 30,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A08",
+    "A09"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C09",
+   "name": "Packaging Ramp",
+   "chapter": 2,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 818,
+   "objects": 38,
+   "material_batches": 26,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A09",
+    "A10"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C10",
+   "name": "Warehouse Transfer Hall",
+   "chapter": 2,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 754,
+   "objects": 38,
+   "material_batches": 23,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A10",
+    "A11"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C11",
+   "name": "Testing Wing Corridor",
+   "chapter": 2,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 826,
+   "objects": 36,
+   "material_batches": 24,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A11",
+    "A12"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C12",
+   "name": "Descent Stairwell",
+   "chapter": 3,
+   "kind": "stair",
+   "length_m": 31.2,
+   "tris": 912,
+   "objects": 69,
+   "material_batches": 22,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A12",
+    "A13"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C13",
+   "name": "Power Station Corridor",
+   "chapter": 3,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 866,
+   "objects": 35,
+   "material_batches": 26,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A13",
+    "A14"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C14",
+   "name": "Pipe Junction",
+   "chapter": 3,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 1710,
+   "objects": 38,
+   "material_batches": 26,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A14",
+    "A15"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C15",
+   "name": "Treatment Access",
+   "chapter": 3,
+   "kind": "corridor",
+   "length_m": 12.6,
+   "tris": 998,
+   "objects": 39,
+   "material_batches": 25,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A15",
+    "A16"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C16",
+   "name": "Flooded Passage",
+   "chapter": 3,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 1518,
+   "objects": 39,
+   "material_batches": 31,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A16",
+    "A17"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "ELEV",
+   "name": "Cargo Elevator Shaft",
+   "chapter": 3,
+   "kind": "shaft",
+   "length_m": 10.0,
+   "tris": 656,
+   "objects": 33,
+   "material_batches": 19,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A17",
+    "PELEV"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "PELEV",
+   "name": "Elevator Bottom Passage",
+   "chapter": 3,
+   "kind": "passage",
+   "length_m": 8.9,
+   "tris": 574,
+   "objects": 48,
+   "material_batches": 23,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A18",
+    "ELEV"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C18",
+   "name": "Storage Exit Passage",
+   "chapter": 3,
+   "kind": "corridor",
+   "length_m": 10.8,
+   "tris": 682,
+   "objects": 37,
+   "material_batches": 24,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A18",
+    "A19"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C19",
+   "name": "Research Hallway",
+   "chapter": 4,
+   "kind": "corridor",
+   "length_m": 7.2,
+   "tris": 798,
+   "objects": 35,
+   "material_batches": 29,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A19",
+    "A20"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C20",
+   "name": "Chamber Access",
+   "chapter": 4,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 830,
+   "objects": 38,
+   "material_batches": 26,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A20",
+    "A21"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C21",
+   "name": "Medical Corridor",
+   "chapter": 4,
+   "kind": "corridor",
+   "length_m": 10.8,
+   "tris": 846,
+   "objects": 38,
+   "material_batches": 29,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A21",
+    "A22"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C22",
+   "name": "Archive Corridor",
+   "chapter": 4,
+   "kind": "corridor",
+   "length_m": 8.9,
+   "tris": 874,
+   "objects": 38,
+   "material_batches": 26,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A22",
+    "A23"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  },
+  {
+   "id": "C23",
+   "name": "Core Antechamber",
+   "chapter": 4,
+   "kind": "corridor",
+   "length_m": 12.6,
+   "tris": 1142,
+   "objects": 36,
+   "material_batches": 25,
+   "lights": 3,
+   "shadow_lights_now": 1,
+   "shadow_lights_capped": 1,
+   "connected": [
+    "A23",
+    "A24"
+   ],
+   "flags": [
+    "same_3_light_pattern"
+   ]
+  }
+ ],
+ "summary": {
+  "areas": 24,
+  "corridors": 24,
+  "watch_list_previous_audit": [
+   "A17",
+   "A19",
+   "A20",
+   "A21",
+   "A22",
+   "A23"
+  ],
+  "most_sparse": [
+   "A02",
+   "A03",
+   "A17",
+   "A14",
+   "A16",
+   "A15",
+   "A08",
+   "A01"
+  ],
+  "rooms_without_flags": [
+   "A19",
+   "A22"
+  ],
+  "implemented_now": [
+   "per-area ambient + fog from world manifest (Editor script ApplyAtmosphere)",
+   "shadow cap 2 per area / 1 per corridor-secret (Editor script AddLights)"
+  ]
+ }
+}

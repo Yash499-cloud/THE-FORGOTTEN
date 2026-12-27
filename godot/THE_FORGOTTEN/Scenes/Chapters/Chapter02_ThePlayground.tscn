@@ -1,0 +1,53 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A07_Toy_Showroom.tscn" id="1_5sl8x"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A08_Assembly_Hall.tscn" id="2_g01o8"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A09_Packaging_Hall.tscn" id="3_uih5f"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A10_Main_Warehouse.tscn" id="4_0r6am"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A11_Toy_Testing_Arena.tscn" id="5_aw3he"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A12_Maintenance_Workshop.tscn" id="6_p63ig"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C07_Showroom_Corridor.tscn" id="7_je0pc"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C08_Assembly_Service_Corridor.tscn" id="8_uxnqt"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C09_Packaging_Ramp.tscn" id="9_4p7fd"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C10_Warehouse_Transfer_Hall.tscn" id="10_4x4qv"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C11_Testing_Wing_Corridor.tscn" id="11_cu8sw"]
+[ext_resource type="PackedScene" path="res://Scenes/SecretRooms/Secret_S02_Warehouse_Vault.tscn" id="12_i8n1g"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_frwrt"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 16.0
+dof_blur_far_transition = 8.0
+dof_blur_amount = 0.028
+
+[node name="Chapter02_ThePlayground" type="Node3D"]
+
+[node name="Area_A07_Toy_Showroom" type="Node3D" parent="." instance=ExtResource("1_5sl8x")]
+
+[node name="Area_A08_Assembly_Hall" type="Node3D" parent="." instance=ExtResource("2_g01o8")]
+
+[node name="Area_A09_Packaging_Hall" type="Node3D" parent="." instance=ExtResource("3_uih5f")]
+
+[node name="Area_A10_Main_Warehouse" type="Node3D" parent="." instance=ExtResource("4_0r6am")]
+
+[node name="Area_A11_Toy_Testing_Arena" type="Node3D" parent="." instance=ExtResource("5_aw3he")]
+
+[node name="Area_A12_Maintenance_Workshop" type="Node3D" parent="." instance=ExtResource("6_p63ig")]
+
+[node name="Corridor_C07_Showroom_Corridor" type="Node3D" parent="." instance=ExtResource("7_je0pc")]
+
+[node name="Corridor_C08_Assembly_Service_Corridor" type="Node3D" parent="." instance=ExtResource("8_uxnqt")]
+
+[node name="Corridor_C09_Packaging_Ramp" type="Node3D" parent="." instance=ExtResource("9_4p7fd")]
+
+[node name="Corridor_C10_Warehouse_Transfer_Hall" type="Node3D" parent="." instance=ExtResource("10_4x4qv")]
+
+[node name="Corridor_C11_Testing_Wing_Corridor" type="Node3D" parent="." instance=ExtResource("11_cu8sw")]
+
+[node name="Secret_S02_Warehouse_Vault" type="Node3D" parent="." instance=ExtResource("12_i8n1g")]
+
+[node name="ChapterCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.644029, -0.032594, 0.764307, 0, 0.999092, 0.0426064, -0.765001, -0.0274397, 0.643444, -48.3, 2.25, -93.5)
+attributes = SubResource("CameraAttributesPractical_frwrt")
+current = true
+fov = 64.65
+far = 120.0

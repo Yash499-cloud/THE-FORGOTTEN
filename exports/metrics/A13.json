@@ -1,0 +1,24 @@
+{
+ "id": "A13",
+ "name": "Power Station",
+ "chapter": 3,
+ "style": "power",
+ "tris": 4080,
+ "collision_tris": 636,
+ "collision_boxes": 53,
+ "objects": 92,
+ "pillars": 12,
+ "props": 31,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 298076,
+ "collision_fbx_bytes": 16428,
+ "blend_bytes": 1283688,
+ "render_ms": 35733,
+ "render_exists": true,
+ "build_s": 36.0
+}

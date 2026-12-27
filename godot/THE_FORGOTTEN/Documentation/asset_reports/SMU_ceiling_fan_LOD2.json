@@ -1,0 +1,46 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_ceiling_fan_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_ceiling_fan_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 34,
+ "vertices": 53,
+ "materials": [
+  "U_steel_dark",
+  "U_steel",
+  "U_steel_blue",
+  "U_rubber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  15.05,
+  -0.95,
+  -0.6
+ ],
+ "bounds_max": [
+  16.95,
+  0.95,
+  0.0
+ ],
+ "nodes": [
+  {
+   "name": "SMU_ceiling_fan_LOD2",
+   "tris": 34,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_steel_blue",
+    "U_rubber"
+   ]
+  }
+ ],
+ "material_count": 4,
+ "size": [
+  1.9,
+  1.9,
+  0.6
+ ],
+ "glb_bytes": 7068
+}

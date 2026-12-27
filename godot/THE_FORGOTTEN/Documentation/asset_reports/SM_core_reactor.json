@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_core_reactor.fbx",
+ "output": "/content/tf_out/glb/SM_core_reactor.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 468,
+ "vertices": 264,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  12.78,
+  2.78,
+  -0.0
+ ],
+ "bounds_max": [
+  17.22,
+  7.22,
+  5.25
+ ],
+ "nodes": [
+  {
+   "name": "SM_core_reactor",
+   "tris": 468,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  4.44,
+  4.44,
+  5.25
+ ],
+ "glb_bytes": 29308
+}

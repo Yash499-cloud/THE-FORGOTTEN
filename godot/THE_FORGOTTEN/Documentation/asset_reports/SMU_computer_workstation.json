@@ -1,0 +1,54 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_computer_workstation.fbx",
+ "output": "/content/tf_out/glb/SMU_computer_workstation.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 172,
+ "vertices": 112,
+ "materials": [
+  "U_wood",
+  "U_steel_dark",
+  "U_steel",
+  "U_screen_blue",
+  "U_plastic_dark",
+  "U_paper",
+  "U_em_blue",
+  "U_cream"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  7.1,
+  4.6,
+  0.01
+ ],
+ "bounds_max": [
+  8.9,
+  5.4,
+  1.23
+ ],
+ "nodes": [
+  {
+   "name": "SMU_computer_workstation",
+   "tris": 172,
+   "materials": [
+    "U_wood",
+    "U_steel_dark",
+    "U_steel",
+    "U_screen_blue",
+    "U_plastic_dark",
+    "U_paper",
+    "U_em_blue",
+    "U_cream"
+   ]
+  }
+ ],
+ "material_count": 8,
+ "size": [
+  1.8,
+  0.8,
+  1.22
+ ],
+ "glb_bytes": 19008
+}

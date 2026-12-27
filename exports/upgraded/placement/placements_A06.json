@@ -1,0 +1,288 @@
+{
+ "id": "A06",
+ "theme": "Office Wing - abandoned cubicles and staff lives",
+ "placed": [
+  {
+   "kind": "computer_workstation",
+   "x": -35.9,
+   "y": 99.2,
+   "z": 0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "computer_workstation",
+   "x": -35.35,
+   "y": 104.89,
+   "z": 0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "computer_workstation",
+   "x": -2.1,
+   "y": 100.5,
+   "z": 0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -25.55,
+   "y": 109.55,
+   "z": 0.0,
+   "rot": 55,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -17.1,
+   "y": 101.9,
+   "z": 0.0,
+   "rot": 130,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -12.1,
+   "y": 109.9,
+   "z": 0.0,
+   "rot": 20,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "employee_board",
+   "x": -28.0,
+   "y": 118.8,
+   "z": 0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "employee_board",
+   "x": -17.2,
+   "y": 95.2,
+   "z": 0,
+   "rot": 180,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -2.2,
+   "y": 112.2,
+   "z": 0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -8.92,
+   "y": 118.8,
+   "z": 0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -18.0,
+   "y": 105.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.6,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -27.0,
+   "y": 112.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -13.6,
+   "y": 119.81,
+   "z": 2.1,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -1.19,
+   "y": 104.4,
+   "z": 3.5,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "ceiling_fan",
+   "x": -24.4,
+   "y": 109.0,
+   "z": 4.12,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -13.6,
+   "y": 105.0,
+   "z": 4.12,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": -6.93,
+   "y": 96.3,
+   "z": 0,
+   "rot": 180,
+   "scale": 0.9,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": -1.19,
+   "y": 117.4,
+   "z": 1.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "keycard_reader",
+   "x": -19.72,
+   "y": 94.19,
+   "z": 2.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "security_camera",
+   "x": -29.08,
+   "y": 94.19,
+   "z": 3.5,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 15,
+   "edge": "N",
+   "t": 0.55,
+   "z": 3.2,
+   "size": [
+    1.1,
+    1.4
+   ]
+  },
+  {
+   "cell": 6,
+   "edge": "S",
+   "t": 0.2,
+   "z": 3.1,
+   "size": [
+    1.0,
+    1.4
+   ]
+  },
+  {
+   "cell": 0,
+   "edge": "W",
+   "t": 0.75,
+   "z": 3.2,
+   "size": [
+    1.6,
+    1.6
+   ]
+  },
+  {
+   "cell": 1,
+   "edge": "E",
+   "t": 0.45,
+   "z": 3.1,
+   "size": [
+    1.1,
+    0.8
+   ]
+  },
+  {
+   "cell": 7,
+   "edge": "S",
+   "t": 0.825,
+   "z": 3.1,
+   "size": [
+    1.0,
+    0.8
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A06_Upper_N_0",
+  "UPG_A06_Band_N_0",
+  "UPG_A06_Stripe_N_0",
+  "UPG_A06_Upper_N_1",
+  "UPG_A06_Band_N_1",
+  "UPG_A06_Stripe_N_1",
+  "UPG_A06_Upper_E_0",
+  "UPG_A06_Band_E_0",
+  "UPG_A06_Stripe_E_0",
+  "UPG_A06_Upper_S_0",
+  "UPG_A06_Band_S_0",
+  "UPG_A06_Stripe_S_0",
+  "UPG_A06_Upper_S_1",
+  "UPG_A06_Band_S_1",
+  "UPG_A06_Stripe_S_1",
+  "UPG_A06_Upper_W_0",
+  "UPG_A06_Band_W_0",
+  "UPG_A06_Stripe_W_0",
+  "UPG_A06_Upper_W_1",
+  "UPG_A06_Band_W_1",
+  "UPG_A06_Stripe_W_1",
+  "UPG_A06_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A06_Stain_0",
+  "UPG_A06_Stain_1",
+  "UPG_A06_Stain_2"
+ ]
+}

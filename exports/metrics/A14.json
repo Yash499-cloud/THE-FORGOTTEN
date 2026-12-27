@@ -1,0 +1,24 @@
+{
+ "id": "A14",
+ "name": "Pipe Network",
+ "chapter": 3,
+ "style": "pipes",
+ "tris": 6172,
+ "collision_tris": 828,
+ "collision_boxes": 69,
+ "objects": 101,
+ "pillars": 19,
+ "props": 40,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 289676,
+ "collision_fbx_bytes": 17836,
+ "blend_bytes": 1265124,
+ "render_ms": 32641,
+ "render_exists": true,
+ "build_s": 32.8
+}

@@ -1,0 +1,26 @@
+{
+ "id": "A01",
+ "name": "Forgotten Forest Road",
+ "chapter": 1,
+ "style": "forest",
+ "tris": 9864,
+ "collision_tris": 972,
+ "collision_boxes": 81,
+ "objects": 91,
+ "pillars": 0,
+ "props": 78,
+ "lights": 5,
+ "materials": [
+  "concrete",
+  "metal",
+  "nature",
+  "wet"
+ ],
+ "material_count": 4,
+ "fbx_bytes": 219612,
+ "collision_fbx_bytes": 19228,
+ "blend_bytes": 1150284,
+ "render_ms": 26078,
+ "render_exists": true,
+ "build_s": 26.3
+}

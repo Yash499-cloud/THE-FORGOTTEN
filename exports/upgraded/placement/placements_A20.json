@@ -1,0 +1,286 @@
+{
+ "id": "A20",
+ "theme": "Experiment Chambers - observation glass and specimen pods",
+ "placed": [
+  {
+   "kind": "experiment_container",
+   "x": -510.6,
+   "y": 155.12,
+   "z": -21,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "experiment_container_blue",
+   "x": -510.6,
+   "y": 160.44,
+   "z": -21,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "experiment_container_red",
+   "x": -461.4,
+   "y": 159.68,
+   "z": -21,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "lab_console",
+   "x": -487.1,
+   "y": 166.1,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "machine_console",
+   "x": -481.2,
+   "y": 164.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "glass_partition",
+   "x": -492.0,
+   "y": 168.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "glass_partition",
+   "x": -486.0,
+   "y": 168.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "glass_partition",
+   "x": -480.55,
+   "y": 168.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "medical_monitor",
+   "x": -479.6,
+   "y": 169.0,
+   "z": -21.0,
+   "rot": 20,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "medical_monitor",
+   "x": -493.5,
+   "y": 169.0,
+   "z": -21.0,
+   "rot": 160,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "iv_stand",
+   "x": -480.5,
+   "y": 170.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "iv_stand",
+   "x": -491.5,
+   "y": 170.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -486.0,
+   "y": 183.81,
+   "z": -17.0,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -460.19,
+   "y": 153.6,
+   "z": -17.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -474.56,
+   "y": 146.19,
+   "z": -18.8,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "ceiling_fan",
+   "x": -486.0,
+   "y": 165.0,
+   "z": -14.08,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -496.4,
+   "y": 162.0,
+   "z": -14.08,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -484.0,
+   "y": 161.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -492.0,
+   "y": 162.0,
+   "z": -21.0,
+   "rot": 70,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -489.0,
+   "y": 160.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.6,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "warning_board",
+   "x": -478.0,
+   "y": 160.0,
+   "z": -21.0,
+   "rot": 180,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 13,
+   "edge": "N",
+   "t": 0.5,
+   "z": -16.6,
+   "size": [
+    1.8,
+    1.8
+   ]
+  },
+  {
+   "cell": 3,
+   "edge": "N",
+   "t": 0.22,
+   "z": -16.6,
+   "size": [
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "cell": 2,
+   "edge": "W",
+   "t": 0.7,
+   "z": -17.4,
+   "size": [
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "cell": 8,
+   "edge": "E",
+   "t": 0.55,
+   "z": -17.4,
+   "size": [
+    1.4,
+    1.4
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A20_Upper_N_0",
+  "UPG_A20_Band_N_0",
+  "UPG_A20_Stripe_N_0",
+  "UPG_A20_Upper_E_0",
+  "UPG_A20_Band_E_0",
+  "UPG_A20_Stripe_E_0",
+  "UPG_A20_Upper_S_0",
+  "UPG_A20_Band_S_0",
+  "UPG_A20_Stripe_S_0",
+  "UPG_A20_Upper_S_1",
+  "UPG_A20_Band_S_1",
+  "UPG_A20_Stripe_S_1",
+  "UPG_A20_Upper_W_0",
+  "UPG_A20_Band_W_0",
+  "UPG_A20_Stripe_W_0",
+  "UPG_A20_Upper_W_1",
+  "UPG_A20_Band_W_1",
+  "UPG_A20_Stripe_W_1",
+  "UPG_A20_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A20_Stain_0",
+  "UPG_A20_Stain_1",
+  "UPG_A20_Stain_2",
+  "UPG_A20_Stain_3"
+ ]
+}

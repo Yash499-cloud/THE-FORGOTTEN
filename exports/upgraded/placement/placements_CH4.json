@@ -1,0 +1,769 @@
+{
+ "chapter": 4,
+ "rooms": {
+  "C19": {
+   "placed": [
+    {
+     "kind": "lab_glassware",
+     "x": -489.2,
+     "y": 145.35,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "C19"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -490.64,
+     "y": 140.65,
+     "z": -21,
+     "rot": 180,
+     "scale": 0.95,
+     "col": false,
+     "tag": "C19"
+    },
+    {
+     "kind": "junction_box",
+     "x": -490.72,
+     "y": 143.6,
+     "z": -21,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C19"
+    }
+   ],
+   "signs": [],
+   "skipped": 1,
+   "theme": "Research Hallway - clean white, glass and cold blue",
+   "lights": [
+    "UPG_L_C19_0",
+    "UPG_L_C19_1",
+    "UPG_L_C19_2"
+   ]
+  },
+  "C20": {
+   "placed": [
+    {
+     "kind": "emergency_light",
+     "x": -516.0,
+     "y": 163.8,
+     "z": -21,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C20"
+    },
+    {
+     "kind": "warning_board",
+     "x": -514.56,
+     "y": 163.78,
+     "z": -21,
+     "rot": 180,
+     "scale": 0.75,
+     "col": true,
+     "tag": "C20"
+    },
+    {
+     "kind": "lab_glassware",
+     "x": -517.28,
+     "y": 166.35,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "C20"
+    },
+    {
+     "kind": "puddle",
+     "x": -516.0,
+     "y": 165.4,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.2,
+     "col": false,
+     "tag": "C20"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 13,
+     "edge": "N",
+     "t": 0.45,
+     "z": -18.0,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.4,
+     "z": -18.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Chamber Access - observation red and specimen warning",
+   "lights": [
+    "UPG_L_C20_0",
+    "UPG_L_C20_1",
+    "UPG_L_C20_2"
+   ]
+  },
+  "C21": {
+   "placed": [
+    {
+     "kind": "iv_stand",
+     "x": -539.2,
+     "y": 146.2,
+     "z": -21,
+     "rot": 90,
+     "scale": 0.95,
+     "col": false,
+     "tag": "C21"
+    },
+    {
+     "kind": "lab_glassware",
+     "x": -536.65,
+     "y": 148.8,
+     "z": -21,
+     "rot": 270,
+     "scale": 0.85,
+     "col": false,
+     "tag": "C21"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -539.35,
+     "y": 149.0,
+     "z": -21,
+     "rot": 90,
+     "scale": 0.95,
+     "col": false,
+     "tag": "C21"
+    },
+    {
+     "kind": "fire_extinguisher",
+     "x": -537.0,
+     "y": 145.0,
+     "z": -21,
+     "rot": 270,
+     "scale": 0.9,
+     "col": true,
+     "tag": "C21"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 7,
+     "edge": "W",
+     "t": 0.55,
+     "z": -17.8,
+     "size": [
+      1.1,
+      0.8
+     ]
+    },
+    {
+     "cell": 15,
+     "edge": "E",
+     "t": 0.42,
+     "z": -17.8,
+     "size": [
+      1.0,
+      1.2
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Medical Corridor - hospital green, IV stands and cold light",
+   "lights": [
+    "UPG_L_C21_0",
+    "UPG_L_C21_1",
+    "UPG_L_C21_2"
+   ]
+  },
+  "C22": {
+   "placed": [
+    {
+     "kind": "archive_box",
+     "x": -575.2,
+     "y": 127.2,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "C22"
+    },
+    {
+     "kind": "filing_cabinet",
+     "x": -572.4,
+     "y": 124.85,
+     "z": -21,
+     "rot": 180,
+     "scale": 0.85,
+     "col": true,
+     "tag": "C22"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -572.0,
+     "y": 127.35,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.95,
+     "col": false,
+     "tag": "C22"
+    },
+    {
+     "kind": "hanging_cables",
+     "x": -574.0,
+     "y": 126.3,
+     "z": -16.58,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C22"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 14,
+     "edge": "N",
+     "t": 0.5,
+     "z": -17.9,
+     "size": [
+      1.4,
+      1.1
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.4,
+     "z": -17.9,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Archive Corridor - blue glowing memory stacks",
+   "lights": [
+    "UPG_L_C22_0",
+    "UPG_L_C22_1",
+    "UPG_L_C22_2"
+   ]
+  },
+  "C23": {
+   "placed": [
+    {
+     "kind": "junction_box",
+     "x": -595.56,
+     "y": 142.3,
+     "z": -21,
+     "rot": 180,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C23"
+    },
+    {
+     "kind": "hanging_cables",
+     "x": -594.7,
+     "y": 146.6,
+     "z": -16.58,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "C23"
+    },
+    {
+     "kind": "pipe_cluster",
+     "x": -593.7,
+     "y": 144.2,
+     "z": -20.82,
+     "rot": 90,
+     "scale": 0.8,
+     "col": false,
+     "tag": "C23"
+    }
+   ],
+   "signs": [],
+   "skipped": 1,
+   "theme": "Core Antechamber - hazard stripes and final warning",
+   "lights": [
+    "UPG_L_C23_0",
+    "UPG_L_C23_1",
+    "UPG_L_C23_2"
+   ]
+  },
+  "S04": {
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "x": -501.0,
+     "y": 97.0,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S04"
+    },
+    {
+     "kind": "filing_cabinet",
+     "x": -506.1,
+     "y": 93.4,
+     "z": -21,
+     "rot": 90,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S04"
+    },
+    {
+     "kind": "filing_cabinet",
+     "x": -506.1,
+     "y": 99.16,
+     "z": -21,
+     "rot": 90,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S04"
+    },
+    {
+     "kind": "filing_cabinet",
+     "x": -495.9,
+     "y": 98.8,
+     "z": -21,
+     "rot": 270,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S04"
+    },
+    {
+     "kind": "lab_console",
+     "x": -499.56,
+     "y": 89.3,
+     "z": -21,
+     "rot": 180,
+     "scale": 0.95,
+     "col": true,
+     "tag": "S04"
+    },
+    {
+     "kind": "experiment_container_blue",
+     "x": -504.12,
+     "y": 104.6,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.95,
+     "col": true,
+     "tag": "S04"
+    },
+    {
+     "kind": "lab_glassware",
+     "x": -503.4,
+     "y": 95.6,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S04"
+    },
+    {
+     "kind": "archive_box",
+     "x": -498.36,
+     "y": 104.85,
+     "z": -21,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S04"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -499.6,
+     "y": 98.2,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.2,
+     "col": false,
+     "tag": "S04"
+    },
+    {
+     "kind": "broken_chair",
+     "x": -496.1,
+     "y": 92.5,
+     "z": -21,
+     "rot": 270,
+     "scale": 0.95,
+     "col": true,
+     "tag": "S04"
+    },
+    {
+     "kind": "hanging_cables",
+     "x": -501.0,
+     "y": 97.9,
+     "z": -17.58,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "S04"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 13,
+     "edge": "N",
+     "t": 0.608,
+     "z": -18.1,
+     "size": [
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "N",
+     "t": 0.82,
+     "z": -18.3,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 14,
+     "edge": "S",
+     "t": 0.2,
+     "z": -18.3,
+     "size": [
+      1.1,
+      0.9
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Experiment 07 file room",
+   "lights": [
+    "UPG_L_S04_Key",
+    "UPG_L_S04_Accent"
+   ],
+   "focal": [
+    -501.0,
+    97.5,
+    -20.0
+   ]
+  },
+  "S05": {
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "x": -562.0,
+     "y": 101.2,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S05"
+    },
+    {
+     "kind": "memory_archive",
+     "x": -558.16,
+     "y": 108.2,
+     "z": -21,
+     "rot": 0,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S05"
+    },
+    {
+     "kind": "archive_box",
+     "x": -568.7,
+     "y": 91.8,
+     "z": -21,
+     "rot": 90,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S05"
+    },
+    {
+     "kind": "archive_box",
+     "x": -568.7,
+     "y": 95.7,
+     "z": -21,
+     "rot": 90,
+     "scale": 0.9,
+     "col": false,
+     "tag": "S05"
+    },
+    {
+     "kind": "filing_cabinet",
+     "x": -555.2,
+     "y": 91.8,
+     "z": -21,
+     "rot": 270,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S05"
+    },
+    {
+     "kind": "filing_cabinet",
+     "x": -555.2,
+     "y": 96.48,
+     "z": -21,
+     "rot": 270,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S05"
+    },
+    {
+     "kind": "experiment_container_blue",
+     "x": -565.2,
+     "y": 85.6,
+     "z": -21,
+     "rot": 180,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S05"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -562.0,
+     "y": 95.0,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.3,
+     "col": false,
+     "tag": "S05"
+    },
+    {
+     "kind": "broken_chair",
+     "x": -559.12,
+     "y": 85.4,
+     "z": -21,
+     "rot": 180,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S05"
+    },
+    {
+     "kind": "hanging_cables",
+     "x": -561.0,
+     "y": 97.0,
+     "z": -17.08,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S05"
+    },
+    {
+     "kind": "hanging_cables",
+     "x": -564.0,
+     "y": 102.72,
+     "z": -17.08,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "S05"
+    },
+    {
+     "kind": "puddle",
+     "x": -560.0,
+     "y": 99.0,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.5,
+     "col": false,
+     "tag": "S05"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 14,
+     "edge": "N",
+     "t": 0.22,
+     "z": -17.8,
+     "size": [
+      1.6,
+      1.3
+     ]
+    },
+    {
+     "cell": 13,
+     "edge": "S",
+     "t": 0.62,
+     "z": -18.0,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "E",
+     "t": 0.7,
+     "z": -18.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Memory Archive vault",
+   "lights": [
+    "UPG_L_S05_Key",
+    "UPG_L_S05_Accent"
+   ],
+   "focal": [
+    -562.0,
+    101.0,
+    -19.5
+   ]
+  },
+  "S06": {
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "x": -571.2,
+     "y": 147.4,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S06"
+    },
+    {
+     "kind": "switchboard",
+     "x": -569.6,
+     "y": 150.8,
+     "z": -21,
+     "rot": 0,
+     "scale": 0.95,
+     "col": true,
+     "tag": "S06"
+    },
+    {
+     "kind": "machine_console",
+     "x": -574.4,
+     "y": 143.2,
+     "z": -21,
+     "rot": 180,
+     "scale": 0.95,
+     "col": true,
+     "tag": "S06"
+    },
+    {
+     "kind": "archive_box",
+     "x": -577.0,
+     "y": 146.0,
+     "z": -21,
+     "rot": 90,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S06"
+    },
+    {
+     "kind": "broken_chair",
+     "x": -570.4,
+     "y": 146.0,
+     "z": -21.0,
+     "rot": 60,
+     "scale": 1.0,
+     "col": true,
+     "tag": "S06"
+    },
+    {
+     "kind": "paper_scatter",
+     "x": -573.4,
+     "y": 145.8,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 1.1,
+     "col": false,
+     "tag": "S06"
+    },
+    {
+     "kind": "shrine_lamp",
+     "x": -574.2,
+     "y": 148.6,
+     "z": -21.0,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "S06"
+    },
+    {
+     "kind": "hanging_cables",
+     "x": -572.0,
+     "y": 147.0,
+     "z": -17.08,
+     "rot": 0,
+     "scale": 0.9,
+     "col": false,
+     "tag": "S06"
+    },
+    {
+     "kind": "fire_extinguisher",
+     "x": -569.36,
+     "y": 151.81,
+     "z": -20.0,
+     "rot": 180,
+     "scale": 1.0,
+     "col": false,
+     "tag": "S06"
+    }
+   ],
+   "signs": [
+    {
+     "cell": 12,
+     "edge": "N",
+     "t": 0.3,
+     "z": -18.2,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.68,
+     "z": -18.3,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 14,
+     "edge": "E",
+     "t": 0.55,
+     "z": -18.3,
+     "size": [
+      1.1,
+      0.9
+     ]
+    }
+   ],
+   "skipped": 0,
+   "theme": "Core technician's last post",
+   "lights": [
+    "UPG_L_S06_Key",
+    "UPG_L_S06_Accent"
+   ],
+   "focal": [
+    -572.0,
+    148.8,
+    -20.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "U_screen_blue"
+albedo_color = Color(0.088, 0.248, 0.4, 1)
+roughness = 0.25
+emission_enabled = true
+emission = Color(0.22, 0.62, 1, 1)
+emission_energy_multiplier = 1.43
+texture_filter = 5

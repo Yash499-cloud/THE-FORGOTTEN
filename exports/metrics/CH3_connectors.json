@@ -1,0 +1,21 @@
+{
+ "chapter": 3,
+ "connectors": [
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "ELEV",
+  "PELEV",
+  "C18",
+  "S03"
+ ],
+ "tris": 3148,
+ "collision_tris": 1308,
+ "collision_boxes": 109,
+ "objects": 177,
+ "fbx_bytes": 652572,
+ "collision_fbx_bytes": 20764,
+ "blend_bytes": 1834268
+}

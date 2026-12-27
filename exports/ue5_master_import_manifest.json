@@ -1,0 +1,3502 @@
+{
+  "project": "THE FORGOTTEN",
+  "target_engine": "Unreal Engine 5.9",
+  "generated": "2026-12-21",
+  "note": "No UE5 import was performed. Intended folders and settings are recommendations. Verify scale/materials/collision on one asset first.",
+  "units": "Blender source in metres; FBX export axis_forward=-Z, axis_up=Y, FBX_SCALE_UNITS. Keep Convert Scene Unit ON, Import Uniform Scale 1.0. Expected 4m wall = 400cm.",
+  "total_fbx": 388,
+  "entries": [
+    {
+      "asset_file": "exports/fbx/connectors/CH3_Connectors.fbx",
+      "file_name": "CH3_Connectors.fbx",
+      "size_bytes": 652572,
+      "sha256": "a82d4f67b358827a2b01e017834c53cf6190f80e45811cf688f5ec158e193538",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors",
+      "source_blender": "exports/blend/connectors/CH3_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/connectors/CH4_Connectors.fbx",
+      "file_name": "CH4_Connectors.fbx",
+      "size_bytes": 499244,
+      "sha256": "afe29c7876db4fea3e2c3668b47ba139f6c43d93e07583632385c133bcd93911",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors",
+      "source_blender": "exports/blend/connectors/CH4_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/connectors/CH2_Connectors.fbx",
+      "file_name": "CH2_Connectors.fbx",
+      "size_bytes": 410732,
+      "sha256": "c5e123ce50220a88263bcdedac1d473b54b3d6f2e34c88f7228921919e148c55",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors",
+      "source_blender": "exports/blend/connectors/CH2_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/connectors/CH1_Connectors.fbx",
+      "file_name": "CH1_Connectors.fbx",
+      "size_bytes": 462716,
+      "sha256": "9115dffa0139721753838efa58726ed313ee9341e7983e746e51ce787faa00b4",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors",
+      "source_blender": "exports/blend/connectors/CH1_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A08_Assembly.fbx",
+      "file_name": "A08_Assembly.fbx",
+      "size_bytes": 303708,
+      "sha256": "2e17843fd7503a56fabd726db64275d4ddf25f3a21ec5b20c35c2fc89a6f73db",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A08_Assembly.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A04_Dock.fbx",
+      "file_name": "A04_Dock.fbx",
+      "size_bytes": 286364,
+      "sha256": "dc901d829cb68f063770996ae3f5a0ff4e95626442cdf3ef6da1d2664d89ad2d",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A04_Dock.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A12_Workshop.fbx",
+      "file_name": "A12_Workshop.fbx",
+      "size_bytes": 278828,
+      "sha256": "ad09a41cd334d5ee40fc967b8fda358e82412432a3759efd558a7f92bd2123a7",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A12_Workshop.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A16_Flooded.fbx",
+      "file_name": "A16_Flooded.fbx",
+      "size_bytes": 291724,
+      "sha256": "c8389f5e153ed907436261fba1b68bfee2c71be256e73d34dcf348f790ffc256",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A16_Flooded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A10_Warehouse.fbx",
+      "file_name": "A10_Warehouse.fbx",
+      "size_bytes": 388140,
+      "sha256": "d1c6d6f6831d082ab0c49c6dcf2889753158565756f33c131af1d409094ac78d",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A10_Warehouse.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A07_Showroom.fbx",
+      "file_name": "A07_Showroom.fbx",
+      "size_bytes": 238860,
+      "sha256": "5ab37f1ffd0f01e0ff2fac71053949f1a15f236784d28394301a1381dc0eecc1",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A07_Showroom.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A20_Chambers.fbx",
+      "file_name": "A20_Chambers.fbx",
+      "size_bytes": 291468,
+      "sha256": "8a3d809cb907a5870ec779e511fc7be223f0d7cfd44f416100032560336da3c6",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A20_Chambers.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A23_Control.fbx",
+      "file_name": "A23_Control.fbx",
+      "size_bytes": 240188,
+      "sha256": "90e740a2a525ab484de449a76f8605117398bcab9b0fbba9e04097e2a3f75fe2",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A23_Control.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A19_Research.fbx",
+      "file_name": "A19_Research.fbx",
+      "size_bytes": 291244,
+      "sha256": "762e4cf8c52ee0f6d4295c24505911fe01ede6b77a16a263eae8ca90179938bb",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A19_Research.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A17_Elevator.fbx",
+      "file_name": "A17_Elevator.fbx",
+      "size_bytes": 178988,
+      "sha256": "dc219cb044ec13d9b8f37aeba0cfa14ed5383fb63c20b656bfe4d22f2266d91a",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A17_Elevator.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A11_Arena.fbx",
+      "file_name": "A11_Arena.fbx",
+      "size_bytes": 236796,
+      "sha256": "b9fd23e1b165b84063089e7155fc183bae15932c1280dbf9b5b392a6146b059c",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A11_Arena.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A02_Parking.fbx",
+      "file_name": "A02_Parking.fbx",
+      "size_bytes": 212748,
+      "sha256": "d028fbed0390087c6469fea8c372b43bfc9b6fafbb1031212dea3b2ff5a4d7d9",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A02_Parking.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A24_Core.fbx",
+      "file_name": "A24_Core.fbx",
+      "size_bytes": 316988,
+      "sha256": "6b514c7b16e2d2b40202ebdf3424c80fc914fe8bacd77a2ba262eb919627126a",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A24_Core.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A05_Reception.fbx",
+      "file_name": "A05_Reception.fbx",
+      "size_bytes": 208732,
+      "sha256": "d13d046ecd266a54530beb84ae5fe0e5a969ce044925a13f83d5caab5474bed4",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A05_Reception.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A03_Checkpoint.fbx",
+      "file_name": "A03_Checkpoint.fbx",
+      "size_bytes": 177372,
+      "sha256": "edeec8187b1b7c28666fac40de66e70e1ea777b3558d4bf83ebdc624690dfdd8",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A03_Checkpoint.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A06_Office.fbx",
+      "file_name": "A06_Office.fbx",
+      "size_bytes": 242636,
+      "sha256": "ef71431c5c8fd30c75f6e3b5f6ab6f74170ecced75c3acded4ac2f8fac06a4e5",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A06_Office.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A21_Medical.fbx",
+      "file_name": "A21_Medical.fbx",
+      "size_bytes": 252412,
+      "sha256": "6637d27631728fbbb9b908ee2ba9cbb80cecf94c7e4a903976454317fe84b471",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A21_Medical.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A18_Storage.fbx",
+      "file_name": "A18_Storage.fbx",
+      "size_bytes": 312508,
+      "sha256": "b17327b1bb102737d5de5f7efc6d0645b87b60217f01691eb0c5f9b78e1cf4cd",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A18_Storage.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A15_Water.fbx",
+      "file_name": "A15_Water.fbx",
+      "size_bytes": 316012,
+      "sha256": "0626389963471be659ff7f969474476518c8180b6a35e50b5a95c500ac5d2341",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A15_Water.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A01_Forest.fbx",
+      "file_name": "A01_Forest.fbx",
+      "size_bytes": 219612,
+      "sha256": "5c4d052096f516ee8f098d3384a78daa01256b8d0e996ad17b64f759fc213e4f",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A01_Forest.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A13_Power.fbx",
+      "file_name": "A13_Power.fbx",
+      "size_bytes": 298076,
+      "sha256": "1da6b9a896d0a3129a5fe44ec3b8b81ac46470e5795fee03b8fb51220464e7ae",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A13_Power.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A14_Pipes.fbx",
+      "file_name": "A14_Pipes.fbx",
+      "size_bytes": 289676,
+      "sha256": "8daa42a24b2eb749553562a8c70c3c25588e2af1c197c82b7ca8e2645737a3e6",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A14_Pipes.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A09_Packaging.fbx",
+      "file_name": "A09_Packaging.fbx",
+      "size_bytes": 307868,
+      "sha256": "986c5cf099bd73b0458cdb9fa300db4d2683ba6e9ae2151b21ba0bf6e4e460e2",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A09_Packaging.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/areas/A22_Archive.fbx",
+      "file_name": "A22_Archive.fbx",
+      "size_bytes": 305724,
+      "sha256": "1f1fe6c75c5efd7cb4fa02ae7e4a95e175b9740f0e3c38c9da0cbab4b2f7dab5",
+      "intended_ue_folder": "/Game/TheForgotten/Areas",
+      "source_blender": "exports/blend/areas/A22_Archive.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A24.fbx",
+      "file_name": "COL_A24.fbx",
+      "size_bytes": 16380,
+      "sha256": "468b01625e0e186a9d34809af51e9500436663c02ed6369247523d02ae5b5dd9",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A24_Core.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A09.fbx",
+      "file_name": "COL_A09.fbx",
+      "size_bytes": 17996,
+      "sha256": "203e75be738f90cbf5632adda8e9b0250a6515cde1b699d28a5e2299b7b2c365",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A09_Packaging.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_CH4_Connectors.fbx",
+      "file_name": "COL_CH4_Connectors.fbx",
+      "size_bytes": 19100,
+      "sha256": "110caff3776d32e61f06880f79fb95a3465aafd2328efb0e9f424788bb1c95ce",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/connectors/CH4_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A16.fbx",
+      "file_name": "COL_A16.fbx",
+      "size_bytes": 16732,
+      "sha256": "494b64518b851427aff333f250973e712ad3e711f590183354e8a5e940cb1c06",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A16_Flooded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A18.fbx",
+      "file_name": "COL_A18.fbx",
+      "size_bytes": 18732,
+      "sha256": "08f895e7ffaf2d0bdcfe14ce6273dbbfc68a0acf02895f264b3e9c2d7f2dad5b",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A18_Storage.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A05.fbx",
+      "file_name": "COL_A05.fbx",
+      "size_bytes": 15180,
+      "sha256": "57c9ef5fdc7afb78f524c43947192e8fa42188b2bae92d5fbd5cacf8063420f2",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A05_Reception.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A11.fbx",
+      "file_name": "COL_A11.fbx",
+      "size_bytes": 15996,
+      "sha256": "967b91a8ba1d527ee5c42a1d0ffb722964317083b2d5bc0c19b4ed18baa16b08",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A11_Arena.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A15.fbx",
+      "file_name": "COL_A15.fbx",
+      "size_bytes": 17900,
+      "sha256": "7bd55ace2397a62a619da0fab3d3db7800acdb705ab3b4f6aedb216e9de7660b",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A15_Water.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A22.fbx",
+      "file_name": "COL_A22.fbx",
+      "size_bytes": 17500,
+      "sha256": "70595ae47c5b866902f57b63ea4e8f03ea02f5c422bd64e1b7c6aada4099a65f",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A22_Archive.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A07.fbx",
+      "file_name": "COL_A07.fbx",
+      "size_bytes": 16092,
+      "sha256": "ca85c78ce2814a29e60f2bda3fb25b072ed93d0fe78e5e12fe8aa8dc78479792",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A07_Showroom.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A19.fbx",
+      "file_name": "COL_A19.fbx",
+      "size_bytes": 15500,
+      "sha256": "8659734e81e463137eb03b172207530f0fd49f6ee834f1764c97eae634496a36",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A19_Research.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A01.fbx",
+      "file_name": "COL_A01.fbx",
+      "size_bytes": 19228,
+      "sha256": "de0a81a575606f352b58e10b8368ded0fcac48e1e5ecef8bd5636aa51cc1e0fa",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A01_Forest.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A17.fbx",
+      "file_name": "COL_A17.fbx",
+      "size_bytes": 13324,
+      "sha256": "035ffaba01dc3897bf10895beb6074b9a6ef3beeb4d9de0dc471e289a146bfb1",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A17_Elevator.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A12.fbx",
+      "file_name": "COL_A12.fbx",
+      "size_bytes": 16636,
+      "sha256": "818dbb08e9d80baebc9b0575ab8e026a4fe0a7f32d69cb403739d113c8cbef6f",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A12_Workshop.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A04.fbx",
+      "file_name": "COL_A04.fbx",
+      "size_bytes": 16588,
+      "sha256": "3419c788bc3c75aa104f8ec9125db5653603ab9fc47f7d3bb595370154835082",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A04_Dock.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A21.fbx",
+      "file_name": "COL_A21.fbx",
+      "size_bytes": 16188,
+      "sha256": "a3fa4a4ddcb36560f92ef6ac1ff8f018878bdf5fe0c70f4f8a2fed4633d93cc1",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A21_Medical.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A20.fbx",
+      "file_name": "COL_A20.fbx",
+      "size_bytes": 16060,
+      "sha256": "328f62635b2babb78a6a342552e2c9d4584a0f7147944bd8f6395a5acbeb2502",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A20_Chambers.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A13.fbx",
+      "file_name": "COL_A13.fbx",
+      "size_bytes": 16428,
+      "sha256": "2a428e6e5ed1e073afedde36b0e1ef1551352aec9edf2b59e979e47f25f958a2",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A13_Power.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A14.fbx",
+      "file_name": "COL_A14.fbx",
+      "size_bytes": 17836,
+      "sha256": "7aba7b96e9ca6550c3d18e2eee919b578e7fb6db3cc8eaab7cb51bc51ee03599",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A14_Pipes.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_CH1_Connectors.fbx",
+      "file_name": "COL_CH1_Connectors.fbx",
+      "size_bytes": 17628,
+      "sha256": "5f130c9599affeecc1808b1186f054a725a11e7b33c54fac562fd05728db40ca",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/connectors/CH1_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A10.fbx",
+      "file_name": "COL_A10.fbx",
+      "size_bytes": 20956,
+      "sha256": "aa7046348c04626262fdf14869dbd545f280bdb647252e905cc9fbff9245cb22",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A10_Warehouse.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A03.fbx",
+      "file_name": "COL_A03.fbx",
+      "size_bytes": 13388,
+      "sha256": "61da59b3490bf3cba0055d73998b52d046c0f07a62235d88a66dc7912f416403",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A03_Checkpoint.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A23.fbx",
+      "file_name": "COL_A23.fbx",
+      "size_bytes": 14876,
+      "sha256": "ded1ce385b5084798a2bac7517fbe52bf0ffcd8219579d209eebed9ca280904e",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A23_Control.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A06.fbx",
+      "file_name": "COL_A06.fbx",
+      "size_bytes": 16300,
+      "sha256": "2fb6eeebe94ac1ba520c9808f346039817e81cc92c9082c9a4db04ed2122ee02",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A06_Office.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_CH3_Connectors.fbx",
+      "file_name": "COL_CH3_Connectors.fbx",
+      "size_bytes": 20764,
+      "sha256": "dd323f208081a7609936541aea02cb256a08a83692cbe2a59b94618a69b4e781",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/connectors/CH3_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A08.fbx",
+      "file_name": "COL_A08.fbx",
+      "size_bytes": 16636,
+      "sha256": "1c330fa98343f4b05563d554675fc9e37ca21f966a08069a88b96347d232c524",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A08_Assembly.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_A02.fbx",
+      "file_name": "COL_A02.fbx",
+      "size_bytes": 19036,
+      "sha256": "a31402c59f1d7bdfd1cf6ce47500f1c066cf5610bf7605b6b96becea9ba0650d",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/areas/A02_Parking.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/fbx/collision/COL_CH2_Connectors.fbx",
+      "file_name": "COL_CH2_Connectors.fbx",
+      "size_bytes": 16924,
+      "sha256": "c507e5768ed9ca40c19e06a6df54e88e03596ea5da884c53f06a87a7aec645c2",
+      "intended_ue_folder": "/Game/TheForgotten/Collision",
+      "source_blender": "exports/blend/connectors/CH2_Connectors.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_lamp_post.fbx",
+      "file_name": "SM_lamp_post.fbx",
+      "size_bytes": 57436,
+      "sha256": "eeac14fb3df83142a0112203d6358e403edd27a706da2b1eb87cc192273ab008",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_bed.fbx",
+      "file_name": "SM_bed.fbx",
+      "size_bytes": 58124,
+      "sha256": "3f7b777aafe586cd084713db4dc9a4c5a14ecde216460823961623b67e5b0df4",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_sink.fbx",
+      "file_name": "SM_sink.fbx",
+      "size_bytes": 57580,
+      "sha256": "8ed2befa583aa4f84eeb23ba9917dfe1b63abd99d04d4cd4990b6d6b3db4e671",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_railing.fbx",
+      "file_name": "SM_railing.fbx",
+      "size_bytes": 57628,
+      "sha256": "ce76bbb675e4bbcff4d7230e93e15a4bd6b18c10b00d51d66f9f47f10350ce01",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_chair.fbx",
+      "file_name": "SM_chair.fbx",
+      "size_bytes": 57388,
+      "sha256": "4dc4b3ca16030fa31d22f4fb2f658744abd50655cbe1efc3f0bee4f72e0bdd75",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_toy_block.fbx",
+      "file_name": "SM_toy_block.fbx",
+      "size_bytes": 57212,
+      "sha256": "a58e60fa6727bef5d5a131c6afd8f6a1a186ec6c672b99e520f984fd1331d80b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_server_rack.fbx",
+      "file_name": "SM_server_rack.fbx",
+      "size_bytes": 57932,
+      "sha256": "35faa080eed880be97229d07fc0d723a875895c832efd8f5007bc39da5d03c05",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_lab_table.fbx",
+      "file_name": "SM_lab_table.fbx",
+      "size_bytes": 58140,
+      "sha256": "d08270b55f40ba87d69b35c69f75e81c2d1f80505fb5cf543a505eb3a381384b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_cubicle.fbx",
+      "file_name": "SM_cubicle.fbx",
+      "size_bytes": 57900,
+      "sha256": "8389764882b495f4b68a871e6a2741408959a6ee339a760ce43c25959a5fbd56",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_car.fbx",
+      "file_name": "SM_car.fbx",
+      "size_bytes": 59596,
+      "sha256": "d0b5c374523646e47efbbfe7f294adc77d8481e67ac083f472e3f3f348139437",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_transformer.fbx",
+      "file_name": "SM_transformer.fbx",
+      "size_bytes": 58556,
+      "sha256": "5efe326c9ae73e89db1c2b8a9c09fcfd51555dcccffcc457b3f23d6e68249757",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_toy_animal.fbx",
+      "file_name": "SM_toy_animal.fbx",
+      "size_bytes": 57772,
+      "sha256": "cb3b8c47c67f095059ce32d0b232d515d8e7544d2d6338f03d64071a78a4e64a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_machine.fbx",
+      "file_name": "SM_machine.fbx",
+      "size_bytes": 57980,
+      "sha256": "a0670f348075060489d1063e632d8b1409665872dee65dfb212ffb8964c96b99",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_core_reactor.fbx",
+      "file_name": "SM_core_reactor.fbx",
+      "size_bytes": 63452,
+      "sha256": "1b0cc72a07402dce1940020207f62b3d739eb91027c8b20cd805ccedf07ee2d6",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_tank.fbx",
+      "file_name": "SM_tank.fbx",
+      "size_bytes": 60428,
+      "sha256": "50ffda569ec3c9e52de430e5df5621552c3e30654da2c82e08668be15dc194c1",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_showroom_shelf.fbx",
+      "file_name": "SM_showroom_shelf.fbx",
+      "size_bytes": 59676,
+      "sha256": "c41c49771a775f290e1e26b44a967612b1ad6779eb9be461a3da3679b5f1ffeb",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_conveyor.fbx",
+      "file_name": "SM_conveyor.fbx",
+      "size_bytes": 57788,
+      "sha256": "3fa7ffcc22583feb6ce205bf53df3f57a0cd0f98bd410655c15568f01a54fd67",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_tree.fbx",
+      "file_name": "SM_tree.fbx",
+      "size_bytes": 58364,
+      "sha256": "3854a7e573af2f4d302226b6ffd4a3e4215867d0537501b54ef4495780022664",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_crate.fbx",
+      "file_name": "SM_crate.fbx",
+      "size_bytes": 57196,
+      "sha256": "9bbe6b376844d3076782c708d83b4837acc43813dc9dc8cac08dfbef3c6faeb1",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_barrel.fbx",
+      "file_name": "SM_barrel.fbx",
+      "size_bytes": 58188,
+      "sha256": "8d36816eedbd25d9e3e6c85767d49d1e9e9354eff83ecba38dfc66088ff0bcb2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_fence.fbx",
+      "file_name": "SM_fence.fbx",
+      "size_bytes": 59244,
+      "sha256": "58da649c7d79748a450cdb740c882e371aaf3e89cd83ee347fda4c81c6d67e47",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_console.fbx",
+      "file_name": "SM_console.fbx",
+      "size_bytes": 57708,
+      "sha256": "2cb31c3cd60a7ba2e55b0b3f60c52edb12931e878731a0a915f8edcad9d2f7c2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_catwalk.fbx",
+      "file_name": "SM_catwalk.fbx",
+      "size_bytes": 57644,
+      "sha256": "8572f70755eed4efcf31a16844a2daa658cfba96afa9af0a8db6d2cf0d00a071",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_workbench.fbx",
+      "file_name": "SM_workbench.fbx",
+      "size_bytes": 57900,
+      "sha256": "ac6b02aa0254396497a8d094b76706ab65aeb44526bf62d2e3c392366b3577f9",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_archive_shelf.fbx",
+      "file_name": "SM_archive_shelf.fbx",
+      "size_bytes": 60844,
+      "sha256": "830e069a2ec29884462bfc554c3c0637caed48701e042af479ceadbdf8160dc5",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_valve.fbx",
+      "file_name": "SM_valve.fbx",
+      "size_bytes": 58220,
+      "sha256": "d3dd61766676d5ce34bdb78a7e55a3f76f65dd13c8a465a6a7f996971a32c175",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_pump.fbx",
+      "file_name": "SM_pump.fbx",
+      "size_bytes": 58204,
+      "sha256": "db15b2404a7e88fc543b6f5e60321b2af0ff8f1c62f310e198ec7fe88de9c9db",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_gurney.fbx",
+      "file_name": "SM_gurney.fbx",
+      "size_bytes": 58524,
+      "sha256": "bbe0a24ccbcb81e63131e7eac8cc16941fe8b68c9ab3d1f58e4c11c392ccf9f2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_test_pod.fbx",
+      "file_name": "SM_test_pod.fbx",
+      "size_bytes": 59548,
+      "sha256": "a18f363dcdf5b88469e23e9594fb1dfb0a2b6b6ebd8e7d465a900806a7ee3cd3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_monitor_wall.fbx",
+      "file_name": "SM_monitor_wall.fbx",
+      "size_bytes": 57836,
+      "sha256": "1d2477a34c174346ae8dcbb1960d70712da06e421b2889ba86879a289ba85cf1",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_security_desk.fbx",
+      "file_name": "SM_security_desk.fbx",
+      "size_bytes": 58124,
+      "sha256": "750b266a67fcf77745537df4bc6082596e521d9a8c9a55fa4fc60c2b65a5ad8c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_pipe_run.fbx",
+      "file_name": "SM_pipe_run.fbx",
+      "size_bytes": 59212,
+      "sha256": "1ba1b4392ad594017c1e0bb03fd6c02b0c4b8c9604716f5897b1bc7379c53eda",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_locker.fbx",
+      "file_name": "SM_locker.fbx",
+      "size_bytes": 58316,
+      "sha256": "4c1c586766efb7e5fc2cdf32a0f5e0176097e564152a39bfd8af87eb8972b338",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_desk.fbx",
+      "file_name": "SM_desk.fbx",
+      "size_bytes": 57436,
+      "sha256": "19233690ac2073a03666081f4295b08387b6c947c1edf9f8137358a96704ab1b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_cabinet.fbx",
+      "file_name": "SM_cabinet.fbx",
+      "size_bytes": 57292,
+      "sha256": "8b029b5439a0a5753209ed1f6fc010f701c391b61becf76da17e29b99aebd081",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_generator.fbx",
+      "file_name": "SM_generator.fbx",
+      "size_bytes": 58012,
+      "sha256": "99cc87fb17e7d1f07f3cc17f7b87c1c8597ed18c5a6e9fcbe9d37915aa814167",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_elevator_car.fbx",
+      "file_name": "SM_elevator_car.fbx",
+      "size_bytes": 57836,
+      "sha256": "ca82c2e932613b68be52d5d20c75f67d4ad5e1c79dffac250935f17f82cffcf5",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_pillar.fbx",
+      "file_name": "SM_pillar.fbx",
+      "size_bytes": 57132,
+      "sha256": "6b09a4f880ad6f3885e5ae406b8db25220ae897fc2549c1399229755bad951bc",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_shelf.fbx",
+      "file_name": "SM_shelf.fbx",
+      "size_bytes": 58988,
+      "sha256": "f088a3d8bd716c8a71bce8163b1971f849d57461264839398137f775a41c29ee",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_rack.fbx",
+      "file_name": "SM_rack.fbx",
+      "size_bytes": 60076,
+      "sha256": "1ff00615e1e5d20f7f87786698bf79afc0a897d534c025739ec08a01c5ce04e4",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_cable_tray.fbx",
+      "file_name": "SM_cable_tray.fbx",
+      "size_bytes": 57772,
+      "sha256": "3645d3c73b899cf2a654d59b8269d64db342906b760e59e61a12478cf9e418ca",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx/SM_sign.fbx",
+      "file_name": "SM_sign.fbx",
+      "size_bytes": 57436,
+      "sha256": "8f27bdbd6ae22886235fc42b268e4b7fc5f93253bf44c8609a78e6edaf94aab3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_workbench_LOD2.fbx",
+      "file_name": "SM_workbench_LOD2.fbx",
+      "size_bytes": 62508,
+      "sha256": "c4a28cd5dab0ebc9ae286070f046d0a400446317f59240a18ac70e8ddd9abe3c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_tree_LOD2.fbx",
+      "file_name": "SM_tree_LOD2.fbx",
+      "size_bytes": 62940,
+      "sha256": "39713392f3e32825f65aaeb119a127fdbb1e280263696567f31648b866416d0b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_conveyor_LOD2.fbx",
+      "file_name": "SM_conveyor_LOD2.fbx",
+      "size_bytes": 62476,
+      "sha256": "62b4337e565e951977dcc2e9b384cc19a7763d1354b40f8c1c8bb322b32053ff",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_pipe_run_LOD2.fbx",
+      "file_name": "SM_pipe_run_LOD2.fbx",
+      "size_bytes": 63116,
+      "sha256": "a3d97e4cf66719f778098eac75f00b81d0cf2cd27bc51697c159c7a68c9e2c8e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_pump_LOD2.fbx",
+      "file_name": "SM_pump_LOD2.fbx",
+      "size_bytes": 62796,
+      "sha256": "68dc82ffd7cfc49120c5488c331e3e4a5a74f2614f897ecb2015ac1fe0feeb53",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_crate_LOD2.fbx",
+      "file_name": "SM_crate_LOD2.fbx",
+      "size_bytes": 62380,
+      "sha256": "9f7e3e62e1cff19bc9272bc9cc83abb25b575f0912c5c3c788b876312ed65794",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_toy_animal_LOD2.fbx",
+      "file_name": "SM_toy_animal_LOD2.fbx",
+      "size_bytes": 62604,
+      "sha256": "ae9605c0af7405af77f43a5f31501157a2f3782da7bbc077f66fa33acb5a5027",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_lamp_post_LOD2.fbx",
+      "file_name": "SM_lamp_post_LOD2.fbx",
+      "size_bytes": 62364,
+      "sha256": "60aae7cf8fb6466246460239daf96082546b4b169620add5cf5c2fa40b2c5493",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_cubicle_LOD2.fbx",
+      "file_name": "SM_cubicle_LOD2.fbx",
+      "size_bytes": 62588,
+      "sha256": "8da8ff33d4368e9a7bfcf2a87016d3d372b7fa04b979bb5a6cb1195a7b5346bc",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_elevator_car_LOD2.fbx",
+      "file_name": "SM_elevator_car_LOD2.fbx",
+      "size_bytes": 62524,
+      "sha256": "72300d5bb909b01a54ad506ff215d512cda75d56110efe42e9e41dffc727e31e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_test_pod_LOD2.fbx",
+      "file_name": "SM_test_pod_LOD2.fbx",
+      "size_bytes": 63708,
+      "sha256": "8ad45a667c93383eb93f8a7110ebe7e3ee34278e0109c76b3b17a8e70d7a8495",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_pillar_LOD2.fbx",
+      "file_name": "SM_pillar_LOD2.fbx",
+      "size_bytes": 62252,
+      "sha256": "49fe708200e759370453ceeefbb3ecab07383601c67906199b5ccb748b9790b8",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_showroom_shelf_LOD2.fbx",
+      "file_name": "SM_showroom_shelf_LOD2.fbx",
+      "size_bytes": 63388,
+      "sha256": "cfaf1ea1c8f7764ea54a347b95b3c69bddea1b63f747da179916f708981d06f3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_monitor_wall_LOD2.fbx",
+      "file_name": "SM_monitor_wall_LOD2.fbx",
+      "size_bytes": 62556,
+      "sha256": "adc172bd7fa3bccb72d403b9fc9c2e8fe50fe90d3adf9ae295ca44e67a86ec93",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_locker_LOD2.fbx",
+      "file_name": "SM_locker_LOD2.fbx",
+      "size_bytes": 62956,
+      "sha256": "c8312d989c13898cae484cfab0a9d25efadac14606fdb2179dc9a14b2fb4a2d3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_lab_table_LOD2.fbx",
+      "file_name": "SM_lab_table_LOD2.fbx",
+      "size_bytes": 62780,
+      "sha256": "e5f76478b615b27e7b7a504c2e39226718a8d1e31869decef29c17906d6e8917",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_transformer_LOD2.fbx",
+      "file_name": "SM_transformer_LOD2.fbx",
+      "size_bytes": 62828,
+      "sha256": "6bb0975d08b0fb4dcb9c7b0ef11a7c7eba0c04a86dc2962f63ef698ad60f6c19",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_cabinet_LOD2.fbx",
+      "file_name": "SM_cabinet_LOD2.fbx",
+      "size_bytes": 62284,
+      "sha256": "4b82b444cbfcf95ed8128cde1996eccf3c4c8325530de17bd0d5bf9e0fb0166c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_fence_LOD2.fbx",
+      "file_name": "SM_fence_LOD2.fbx",
+      "size_bytes": 63148,
+      "sha256": "3dc38f6648cabe43a490e8ff3ad0d84aad935bc33e37d4d43cb1190f03182a0a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_desk_LOD2.fbx",
+      "file_name": "SM_desk_LOD2.fbx",
+      "size_bytes": 62412,
+      "sha256": "a3906d8930b69c35035bfb4e9e4cf20fd6a75571ef36e4ff81ff05cb0be40e35",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_console_LOD2.fbx",
+      "file_name": "SM_console_LOD2.fbx",
+      "size_bytes": 62380,
+      "sha256": "761b7fb680204b5244313a3052dab2e7ec50b1e484dd980ccdcb43363c723083",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_generator_LOD2.fbx",
+      "file_name": "SM_generator_LOD2.fbx",
+      "size_bytes": 62636,
+      "sha256": "3a91ca9ffa1ba951267ffc5a6c4e909f18e0b46dd7532eb9c9b2e4a15cbf43c6",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_core_reactor_LOD2.fbx",
+      "file_name": "SM_core_reactor_LOD2.fbx",
+      "size_bytes": 65036,
+      "sha256": "4e1bb39bb1cf57d6fc291c17645e690c012c34ca2bbf5c9b63f10a0b3bf16278",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_catwalk_LOD2.fbx",
+      "file_name": "SM_catwalk_LOD2.fbx",
+      "size_bytes": 62332,
+      "sha256": "23bfd81e1330705ea2b9fa9e26265885feffd14e5d9a6451051cbee5949db54a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_toy_block_LOD2.fbx",
+      "file_name": "SM_toy_block_LOD2.fbx",
+      "size_bytes": 62380,
+      "sha256": "0ed3d16cbd809605e5c1688d43c8aa156031b2931ab8240b871a74611f78436d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_security_desk_LOD2.fbx",
+      "file_name": "SM_security_desk_LOD2.fbx",
+      "size_bytes": 62812,
+      "sha256": "b062e36fcf722281458b2d77d67c874f51d92a1fffcd8d6520e835f46b4e3c3e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_machine_LOD2.fbx",
+      "file_name": "SM_machine_LOD2.fbx",
+      "size_bytes": 62620,
+      "sha256": "495f19669bfaffcfc9b3198ee879dc4ef1e9c0fa5b66f59610c4f86b99e3ac12",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_archive_shelf_LOD2.fbx",
+      "file_name": "SM_archive_shelf_LOD2.fbx",
+      "size_bytes": 63500,
+      "sha256": "8539a756c8178f4d6fbca117bcfe6fdc95062bb478ff82adf8031966b40961ae",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_gurney_LOD2.fbx",
+      "file_name": "SM_gurney_LOD2.fbx",
+      "size_bytes": 63052,
+      "sha256": "9f5cec66707ca0ac7e01ab8c62fd0fc9842385aa2457764a28afef36e8e3b1c9",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_sign_LOD2.fbx",
+      "file_name": "SM_sign_LOD2.fbx",
+      "size_bytes": 62412,
+      "sha256": "d68818a23c6811902f3af9420ecf699b5b94bc8ae3f6819d69c350a765792f74",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_chair_LOD2.fbx",
+      "file_name": "SM_chair_LOD2.fbx",
+      "size_bytes": 62396,
+      "sha256": "3b344699d750e5e037c63d2119dc558e3847509219eb76686acc37ebdd2a60a2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_barrel_LOD2.fbx",
+      "file_name": "SM_barrel_LOD2.fbx",
+      "size_bytes": 62780,
+      "sha256": "622f8a49cc780894482d718338400ed1c05ec7c988c06a8fa605cb1f61212f17",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_server_rack_LOD2.fbx",
+      "file_name": "SM_server_rack_LOD2.fbx",
+      "size_bytes": 62684,
+      "sha256": "0f306cd389ffae0791ee7fa57f4277c45108f4358f807bd722cf58d7482208eb",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_valve_LOD2.fbx",
+      "file_name": "SM_valve_LOD2.fbx",
+      "size_bytes": 62844,
+      "sha256": "ede338987676793d5b9afb5a82b41ba95b0800f26959206398a55480cce516b1",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_shelf_LOD2.fbx",
+      "file_name": "SM_shelf_LOD2.fbx",
+      "size_bytes": 63036,
+      "sha256": "500d6139abb315bf7435d2626648d3a1a6657d301b9b065987af02efa6352b6a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_sink_LOD2.fbx",
+      "file_name": "SM_sink_LOD2.fbx",
+      "size_bytes": 62588,
+      "sha256": "9c59ea1ebb7249d943e7770a24a07af0112b4cea679ed2214ad2632e409663be",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_rack_LOD2.fbx",
+      "file_name": "SM_rack_LOD2.fbx",
+      "size_bytes": 63260,
+      "sha256": "2dc7cd73640f7d34727dc78067bf369ad7b8a51abe6feba1b3caa7fb8dd9a908",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_bed_LOD2.fbx",
+      "file_name": "SM_bed_LOD2.fbx",
+      "size_bytes": 62620,
+      "sha256": "50745929470b61fbb042eb251fbd7e60fd714754644d90bb841e805a95c15998",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_cable_tray_LOD2.fbx",
+      "file_name": "SM_cable_tray_LOD2.fbx",
+      "size_bytes": 62428,
+      "sha256": "8be859d3caa9793c3f6a5d979697fd4cd0210d49c6a6f1c3723454c29f8d32b3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_railing_LOD2.fbx",
+      "file_name": "SM_railing_LOD2.fbx",
+      "size_bytes": 62412,
+      "sha256": "ae914fff08ebfc76d3d21c7d70647a07c247bfaa123aa7448e64aa4f31b8ca04",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_car_LOD2.fbx",
+      "file_name": "SM_car_LOD2.fbx",
+      "size_bytes": 63708,
+      "sha256": "d2eede3e4be548737f635734390cef8d66a82f66ef1721fbf3cfe629582bd0d6",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD2/SM_tank_LOD2.fbx",
+      "file_name": "SM_tank_LOD2.fbx",
+      "size_bytes": 63404,
+      "sha256": "e18491eeebfb464763ebd2e5152cdf443226b81360b086856546604217eac476",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_security_desk_LOD1.fbx",
+      "file_name": "SM_security_desk_LOD1.fbx",
+      "size_bytes": 63020,
+      "sha256": "a3a865d80a29af5421fb520897b986af2448c2db00c3c5a854661f1961592236",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_console_LOD1.fbx",
+      "file_name": "SM_console_LOD1.fbx",
+      "size_bytes": 62684,
+      "sha256": "2bc8b0a074cd0834cf15d108942639f8a655ae630686ff6a3f0a9d16903c6335",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_toy_block_LOD1.fbx",
+      "file_name": "SM_toy_block_LOD1.fbx",
+      "size_bytes": 62300,
+      "sha256": "39328993d90bd1d08c04abc7d9bca302da4ffdb231b296f692fcceed72d92140",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_core_reactor_LOD1.fbx",
+      "file_name": "SM_core_reactor_LOD1.fbx",
+      "size_bytes": 66620,
+      "sha256": "4e8ec80526e4c6628b8f1edf5a2a691b3d9dd610af521c1045d9099ccf37957c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_tree_LOD1.fbx",
+      "file_name": "SM_tree_LOD1.fbx",
+      "size_bytes": 63308,
+      "sha256": "c3fb94a41b1b5c3f526407e216ffcbb5afd7d812865753432da587b5617f0e8a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_pump_LOD1.fbx",
+      "file_name": "SM_pump_LOD1.fbx",
+      "size_bytes": 63244,
+      "sha256": "e0d67e930a7577b63aa3e94186e5bb4977bfe2f2c1e82426c82c2fd263ac442c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_cabinet_LOD1.fbx",
+      "file_name": "SM_cabinet_LOD1.fbx",
+      "size_bytes": 62364,
+      "sha256": "2a71bde56a3138b4deca07ba862f2c3c1f4f8db8ad9c8c3ba2647ef19f22a313",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_pipe_run_LOD1.fbx",
+      "file_name": "SM_pipe_run_LOD1.fbx",
+      "size_bytes": 63900,
+      "sha256": "371b01e4dd91a101a432e7e16530fae212b23ebccbda386a069bf3f509ea7441",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_shelf_LOD1.fbx",
+      "file_name": "SM_shelf_LOD1.fbx",
+      "size_bytes": 63500,
+      "sha256": "7276f40e910076a1116d3d9f9ed1fa2feb2428ffe875ad95e70f036dbb67179c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_railing_LOD1.fbx",
+      "file_name": "SM_railing_LOD1.fbx",
+      "size_bytes": 62668,
+      "sha256": "41446651108547f50d45ffb6530545e8529edafa1bcbb55e185186df499f0614",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_server_rack_LOD1.fbx",
+      "file_name": "SM_server_rack_LOD1.fbx",
+      "size_bytes": 62876,
+      "sha256": "34ce21659368072ec58508f125e01e4245baf7e0fdbcbe4061b0fc59d79f307e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_catwalk_LOD1.fbx",
+      "file_name": "SM_catwalk_LOD1.fbx",
+      "size_bytes": 62620,
+      "sha256": "eb88fcc6bf6748e0510891d1e2294de00a4857bb3b116e461032100028768558",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_barrel_LOD1.fbx",
+      "file_name": "SM_barrel_LOD1.fbx",
+      "size_bytes": 62940,
+      "sha256": "f955c1bbf47b890c91e11a963737d41d6dcca62be961f5193adeeb890353d47b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_lab_table_LOD1.fbx",
+      "file_name": "SM_lab_table_LOD1.fbx",
+      "size_bytes": 63228,
+      "sha256": "2d04747f4f7b9dd3c55ced53d94f0925fe1ed3f3168abee05d44b5e735e396ac",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_machine_LOD1.fbx",
+      "file_name": "SM_machine_LOD1.fbx",
+      "size_bytes": 62892,
+      "sha256": "dab33952bc3c7242f586d729a69d7ec5e95f2f2330919a0f347e8a21765489db",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_valve_LOD1.fbx",
+      "file_name": "SM_valve_LOD1.fbx",
+      "size_bytes": 62972,
+      "sha256": "d760d03b3e721801beb7e2342b6770f9bb05eb04ddafab9105f9f9caf10c6a45",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_desk_LOD1.fbx",
+      "file_name": "SM_desk_LOD1.fbx",
+      "size_bytes": 62428,
+      "sha256": "96bad68d9d1ff832bbb71bb2f851e98e07bb19e87a1c6e36ec2c1deec6450b48",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_test_pod_LOD1.fbx",
+      "file_name": "SM_test_pod_LOD1.fbx",
+      "size_bytes": 64252,
+      "sha256": "8a13b13fc52c36a6f1cb8af9d668f902429be514dd7449ca09e90fc19b0b0f17",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_lamp_post_LOD1.fbx",
+      "file_name": "SM_lamp_post_LOD1.fbx",
+      "size_bytes": 62508,
+      "sha256": "a4817e2a950ea1a19be5d47a817e1b43a625f1f06856db41491a347ca0b92d0c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_transformer_LOD1.fbx",
+      "file_name": "SM_transformer_LOD1.fbx",
+      "size_bytes": 63516,
+      "sha256": "7d2cbff25978e9bdea7f529c19d2c681e8cf5cb258c52d6c6b12d4fdaa5c1e6b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_generator_LOD1.fbx",
+      "file_name": "SM_generator_LOD1.fbx",
+      "size_bytes": 62940,
+      "sha256": "988b456b10d93517fe6aa28a38228fcacba0848fa0a648f65080b0732fa456b1",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_monitor_wall_LOD1.fbx",
+      "file_name": "SM_monitor_wall_LOD1.fbx",
+      "size_bytes": 62908,
+      "sha256": "8dd19c968ecd0bef79742ce4af6b928e0991be7f6a2ab16f8cac0e842d8c2808",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_cubicle_LOD1.fbx",
+      "file_name": "SM_cubicle_LOD1.fbx",
+      "size_bytes": 62860,
+      "sha256": "6d754fd5201b81cbac1d4a775274e2ef1c179e2e1719cfab09fcd629339ffcca",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_pillar_LOD1.fbx",
+      "file_name": "SM_pillar_LOD1.fbx",
+      "size_bytes": 62300,
+      "sha256": "cc638070a85577e43fb771c0cc39b26ca427881448bec812a5dbc0f1dfb7114a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_locker_LOD1.fbx",
+      "file_name": "SM_locker_LOD1.fbx",
+      "size_bytes": 63116,
+      "sha256": "d2254785329c349a34c4801f9102a082e449e60c0d59ed48215f8a4001f95564",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_rack_LOD1.fbx",
+      "file_name": "SM_rack_LOD1.fbx",
+      "size_bytes": 63836,
+      "sha256": "c63b46faa95b4d46bd903bb0a1900f4419c831a10f92d16542f090913cf0cbc0",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_conveyor_LOD1.fbx",
+      "file_name": "SM_conveyor_LOD1.fbx",
+      "size_bytes": 62732,
+      "sha256": "8d12dacf7870d56ef6ff86ae6596d2e53280373990a7c549241463a018290877",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_archive_shelf_LOD1.fbx",
+      "file_name": "SM_archive_shelf_LOD1.fbx",
+      "size_bytes": 64652,
+      "sha256": "0df9b996822cbab394c0a5ccc4934bf57514f12701e0af47584032434c3f69f2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_elevator_car_LOD1.fbx",
+      "file_name": "SM_elevator_car_LOD1.fbx",
+      "size_bytes": 62764,
+      "sha256": "0c92eb276915f8a9f2082988a33c75419d8b1f9f20550529e0151d4feba0717d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_tank_LOD1.fbx",
+      "file_name": "SM_tank_LOD1.fbx",
+      "size_bytes": 64716,
+      "sha256": "86bd9c24a2903413d7ddee2b0091a9e5690c794d8afc1ee8382ed8a05ee8fbcd",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_workbench_LOD1.fbx",
+      "file_name": "SM_workbench_LOD1.fbx",
+      "size_bytes": 62796,
+      "sha256": "bd79b587f82edb59073a67440ffd38ed4b748aeef3e3bc84d8eb47b74b9c6d67",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_chair_LOD1.fbx",
+      "file_name": "SM_chair_LOD1.fbx",
+      "size_bytes": 62508,
+      "sha256": "7d4092218cd2cd624b9bd02628e25b8c4a5d317b75fc1b0a94063ca2ba72de00",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_sign_LOD1.fbx",
+      "file_name": "SM_sign_LOD1.fbx",
+      "size_bytes": 62412,
+      "sha256": "78aea9efcca15f645787863d5c7ae9e6a6aa7431975d323b85407c8da20bf689",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_cable_tray_LOD1.fbx",
+      "file_name": "SM_cable_tray_LOD1.fbx",
+      "size_bytes": 62652,
+      "sha256": "9b074d58a3047488687d2b4ad72a059470c9bee6066ead3fd1b0f993e4b0046d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_car_LOD1.fbx",
+      "file_name": "SM_car_LOD1.fbx",
+      "size_bytes": 64412,
+      "sha256": "af1f94510a0da89276ea0b2bacff7a58251d1a8ce883d855228fcff5cb47661b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_toy_animal_LOD1.fbx",
+      "file_name": "SM_toy_animal_LOD1.fbx",
+      "size_bytes": 62764,
+      "sha256": "fde6deb41b3aa2a56d34b2034f378d3e4b68c181add083052baf787f8b2c4839",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_bed_LOD1.fbx",
+      "file_name": "SM_bed_LOD1.fbx",
+      "size_bytes": 63036,
+      "sha256": "f9062c8e5f0b9eb9919cdd65eca9e7d745d79ca09e5a26e56ca07f728de42d9a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_gurney_LOD1.fbx",
+      "file_name": "SM_gurney_LOD1.fbx",
+      "size_bytes": 63404,
+      "sha256": "8e47b1cde682ac0bc614bcc4031311214125858c0b6bd30476fc5dd1a2be2b0d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_showroom_shelf_LOD1.fbx",
+      "file_name": "SM_showroom_shelf_LOD1.fbx",
+      "size_bytes": 63836,
+      "sha256": "24d0b8a723c9f6aa0e82e3ae56495eba7fdfda215d9047c6b2a32fcadde4de8a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_fence_LOD1.fbx",
+      "file_name": "SM_fence_LOD1.fbx",
+      "size_bytes": 63564,
+      "sha256": "daf213eefda728bfe749e5189fed6586fcd0911362e47d7853f12f62b78e66c8",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_sink_LOD1.fbx",
+      "file_name": "SM_sink_LOD1.fbx",
+      "size_bytes": 62556,
+      "sha256": "064be9df73051f6524ac07c047f2d2e3658ce22d1b536c7f18ffa96c68134e91",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/assets_fbx_lod/LOD1/SM_crate_LOD1.fbx",
+      "file_name": "SM_crate_LOD1.fbx",
+      "size_bytes": 62316,
+      "sha256": "1ce897ed4d6b83d7cdb0b0da30f237440f070c294b1eb15a399223fb15ebd32a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/blend/ModularAssets.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/connectors/CH1_Connectors_upgraded.fbx",
+      "file_name": "CH1_Connectors_upgraded.fbx",
+      "size_bytes": 876716,
+      "sha256": "cc88da2cf8cf934bb56e64a601528c072f86735212401ace14ce56663895e67b",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH1_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/connectors/CH3_Connectors_upgraded.fbx",
+      "file_name": "CH3_Connectors_upgraded.fbx",
+      "size_bytes": 1258732,
+      "sha256": "770c6d55b3569748a39bb0be380ffab00e5eb6ee7a050f65e85b8239d80655e8",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH3_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/connectors/CH2_Connectors_upgraded.fbx",
+      "file_name": "CH2_Connectors_upgraded.fbx",
+      "size_bytes": 782428,
+      "sha256": "c868b3392f951e73e347094d15192957713a1570a7c1afbbaa880af31c428f38",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH2_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/connectors/CH4_Connectors_upgraded.fbx",
+      "file_name": "CH4_Connectors_upgraded.fbx",
+      "size_bytes": 1058764,
+      "sha256": "e379e19aca38fc64f2e193b2dfd90561285c063852a5ad247aa931c1ef4868ff",
+      "intended_ue_folder": "/Game/TheForgotten/Connectors/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH4_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A16_Flooded_upgraded.fbx",
+      "file_name": "A16_Flooded_upgraded.fbx",
+      "size_bytes": 474300,
+      "sha256": "a18d54bd74c2b08d0c36baef4db147f8c1177f7f289e34d7df70f58ff6c189b7",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A16_Flooded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A20_Chambers_upgraded.fbx",
+      "file_name": "A20_Chambers_upgraded.fbx",
+      "size_bytes": 509676,
+      "sha256": "a86cc3541d2f0f02d5df6a3e01afcd9941d2db090b935a071c571eb9b99b76c1",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A20_Chambers.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A07_Showroom_upgraded.fbx",
+      "file_name": "A07_Showroom_upgraded.fbx",
+      "size_bytes": 418012,
+      "sha256": "d61ce62d903c8ec2a9e6b56e9755235966a3b7fb9c2be77c9bf6d724c2962e58",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A07_Showroom.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A10_Warehouse_upgraded.fbx",
+      "file_name": "A10_Warehouse_upgraded.fbx",
+      "size_bytes": 555532,
+      "sha256": "67de0b20db9bfa381fed2934b3871ae2d94ed365c1abc0f677109b53f2540fca",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A10_Warehouse.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A04_Dock_upgraded.fbx",
+      "file_name": "A04_Dock_upgraded.fbx",
+      "size_bytes": 463436,
+      "sha256": "114a03da5b287a3c9593565b6b132e86c8ba8e8c40bcff2cc7f71c6f0a20d5a9",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A04_Dock.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A11_Arena_upgraded.fbx",
+      "file_name": "A11_Arena_upgraded.fbx",
+      "size_bytes": 413916,
+      "sha256": "a4faef16542acde70fdc88b3804a08238a593c873aeef1b2856d63983ba6a905",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A11_Arena.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A13_Power_upgraded.fbx",
+      "file_name": "A13_Power_upgraded.fbx",
+      "size_bytes": 497628,
+      "sha256": "70fbd941a1fdffb3de34c4bfd415449b1dd23417e7c81a1b022cfe8c1c71855d",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A13_Power.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A19_Research_upgraded.fbx",
+      "file_name": "A19_Research_upgraded.fbx",
+      "size_bytes": 540908,
+      "sha256": "ee80de440e4e94de737f490420f65bf62beb8d926dc86ea108a17d9181b34647",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A19_Research.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A21_Medical_upgraded.fbx",
+      "file_name": "A21_Medical_upgraded.fbx",
+      "size_bytes": 459164,
+      "sha256": "56d746e9d12d9874ca5dbf757a3633708f28e66588b697052f0ad87d696583f1",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A21_Medical.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A06_Office_upgraded.fbx",
+      "file_name": "A06_Office_upgraded.fbx",
+      "size_bytes": 438172,
+      "sha256": "1725af4388a8640b8fdd8c1b89b7e209de10882959a41aec5d91beec38c82ffc",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A06_Office.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A22_Archive_upgraded.fbx",
+      "file_name": "A22_Archive_upgraded.fbx",
+      "size_bytes": 525436,
+      "sha256": "46cf319c81482b125a9554edff9655e8c2efc8f2f3e6030de4a7fe4dd0f2e31a",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A22_Archive.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A03_Checkpoint_upgraded.fbx",
+      "file_name": "A03_Checkpoint_upgraded.fbx",
+      "size_bytes": 340476,
+      "sha256": "bcbc1904d644ef76eb3e4997123da98880afa2fbed4bd8d0f103886f3cfe7452",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A03_Checkpoint.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A09_Packaging_upgraded.fbx",
+      "file_name": "A09_Packaging_upgraded.fbx",
+      "size_bytes": 480780,
+      "sha256": "b5f686c36e0a1dfa7f9072be9e77c37ecc79eddab23487c0cad42f01eff4217e",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A09_Packaging.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A18_Storage_upgraded.fbx",
+      "file_name": "A18_Storage_upgraded.fbx",
+      "size_bytes": 476460,
+      "sha256": "1b29b7a9633dc6ce6cb0f1529032fe23f930eab3021909d198d011ca1a467948",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A18_Storage.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A01_Forest_upgraded.fbx",
+      "file_name": "A01_Forest_upgraded.fbx",
+      "size_bytes": 268492,
+      "sha256": "8706f22643b273b7f925d0b2c7f340ec3e16aa2954c85a536e63856f05bdfaad",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A01_Forest.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A24_Core_upgraded.fbx",
+      "file_name": "A24_Core_upgraded.fbx",
+      "size_bytes": 525308,
+      "sha256": "0eda5373947ee8ade61b465c681bfed978de8e78344923331ff6e157ddb5011d",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A24_Core.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A15_Water_upgraded.fbx",
+      "file_name": "A15_Water_upgraded.fbx",
+      "size_bytes": 489980,
+      "sha256": "1be9cd53e6dd4226eed867c059f60f6fc5c250979716a5b3d9ca43d6de4259da",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A15_Water.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A17_Elevator_upgraded.fbx",
+      "file_name": "A17_Elevator_upgraded.fbx",
+      "size_bytes": 343564,
+      "sha256": "74f6b6e22229014c4335a82da76f1c69029304bd9f4b05ce1034437288479ba0",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A17_Elevator.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A05_Reception_upgraded.fbx",
+      "file_name": "A05_Reception_upgraded.fbx",
+      "size_bytes": 387820,
+      "sha256": "6448e2548475860ecfb948e2983430fed3a1d205d3b63c03bda9b7a6ff08e2dc",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A05_Reception.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A23_Control_upgraded.fbx",
+      "file_name": "A23_Control_upgraded.fbx",
+      "size_bytes": 447548,
+      "sha256": "a58e852d22a95220c393e67967f1cff89c966b72855d100ba266b5599ac6b9f7",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A23_Control.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A02_Parking_upgraded.fbx",
+      "file_name": "A02_Parking_upgraded.fbx",
+      "size_bytes": 267900,
+      "sha256": "7de26540dbab219be5016ae6efc74b35972599afea4a86ec022e59feeb958366",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A02_Parking.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A12_Workshop_upgraded.fbx",
+      "file_name": "A12_Workshop_upgraded.fbx",
+      "size_bytes": 478092,
+      "sha256": "7da401bccb8689d0eead7f0e17b3650535547e8be7f910db0d3ea44765f53e8c",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A12_Workshop.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A14_Pipes_upgraded.fbx",
+      "file_name": "A14_Pipes_upgraded.fbx",
+      "size_bytes": 451164,
+      "sha256": "90614491c0f0eb2ad7fc745761fb1d9df7620e30b31345c398db10bf7e0a88c0",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A14_Pipes.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/areas/A08_Assembly_upgraded.fbx",
+      "file_name": "A08_Assembly_upgraded.fbx",
+      "size_bytes": 484444,
+      "sha256": "bd826b77a7f3a56e69296b29c9a81fc6083503fe53903c0b88279217fdd74bca",
+      "intended_ue_folder": "/Game/TheForgotten/Areas/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A08_Assembly.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A17_upgrade.fbx",
+      "file_name": "COL_A17_upgrade.fbx",
+      "size_bytes": 11900,
+      "sha256": "555e00ee2609c6437067b1088454e9e77aecccd85544fd370c6c864503ad6d18",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A17_Elevator.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A20_upgrade.fbx",
+      "file_name": "COL_A20_upgrade.fbx",
+      "size_bytes": 12732,
+      "sha256": "67ba0ca775791e829be8750885c8cc4df3d16c82ebf3537e6648e7d532c21558",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A20_Chambers.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A18_upgrade.fbx",
+      "file_name": "COL_A18_upgrade.fbx",
+      "size_bytes": 12572,
+      "sha256": "61e0a445bf80f823d276a912cef4ffdd7a2a1942f33db753593f3b08baf76ab1",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A18_Storage.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A14_upgrade.fbx",
+      "file_name": "COL_A14_upgrade.fbx",
+      "size_bytes": 12012,
+      "sha256": "cc129ba189efc8508eacb8cece17b9980912e65ffc2c7d06c9a2feecda4593c6",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A14_Pipes.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A03_upgrade.fbx",
+      "file_name": "COL_A03_upgrade.fbx",
+      "size_bytes": 12188,
+      "sha256": "d413ebc2ef2795a7f3b86d78b7c20cac8c5be9b0ebb1fd3289bb1acc73ba591a",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A03_Checkpoint.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A10_upgrade.fbx",
+      "file_name": "COL_A10_upgrade.fbx",
+      "size_bytes": 12588,
+      "sha256": "84ab7fb262e7d9ac6ef8e9f09a11c7a6208a87b258ebc765b8c67e037aac9d22",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A10_Warehouse.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A11_upgrade.fbx",
+      "file_name": "COL_A11_upgrade.fbx",
+      "size_bytes": 12268,
+      "sha256": "bfbc5236761d4fd044c1e384da25a90a422f0b5073f93a1493848a9254569fb8",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A11_Arena.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A15_upgrade.fbx",
+      "file_name": "COL_A15_upgrade.fbx",
+      "size_bytes": 12156,
+      "sha256": "82dfdc05445e8bd562bca9b3315e846d6c2385d9abc6e1380fe41cff64aaf857",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A15_Water.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A01_upgrade.fbx",
+      "file_name": "COL_A01_upgrade.fbx",
+      "size_bytes": 12188,
+      "sha256": "9e2863774b4929a8b769720fe9a362f7e24ef9dc5137c6944ef19a5b8bf2e478",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A01_Forest.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_CH1_upgrade.fbx",
+      "file_name": "COL_CH1_upgrade.fbx",
+      "size_bytes": 12892,
+      "sha256": "3a1e58afb684f9b672d0a5fa9312860f3c4935ff7bfaac4d926aea0487388612",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH1_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A21_upgrade.fbx",
+      "file_name": "COL_A21_upgrade.fbx",
+      "size_bytes": 12348,
+      "sha256": "1dc22562a957a6860245251bb1f69930fa9c74e1a950afd4880e980aa345528a",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A21_Medical.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A04_upgrade.fbx",
+      "file_name": "COL_A04_upgrade.fbx",
+      "size_bytes": 12284,
+      "sha256": "0135490ac9f8c792ca3a6656e8baeb85697e6fee40038dedecf0971a7d1b1c43",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A04_Dock.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A06_upgrade.fbx",
+      "file_name": "COL_A06_upgrade.fbx",
+      "size_bytes": 12668,
+      "sha256": "a617a7414e2fc09c1ff4218395fa6ede8ffec078277507d855050b0da88f854c",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A06_Office.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A22_upgrade.fbx",
+      "file_name": "COL_A22_upgrade.fbx",
+      "size_bytes": 12556,
+      "sha256": "6e4a91c306e7a923e3e934fbf7aac1487b33e4181ad19f6a3de8f6298518acda",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A22_Archive.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A16_upgrade.fbx",
+      "file_name": "COL_A16_upgrade.fbx",
+      "size_bytes": 12028,
+      "sha256": "61d3a7774177b3e72ed085ec1cbbb0cde234c536846a0a0639645c3aeced8772",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A16_Flooded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A24_upgrade.fbx",
+      "file_name": "COL_A24_upgrade.fbx",
+      "size_bytes": 12444,
+      "sha256": "f5a66f3e0b5b5f790ff967bffab6f1e49537d5966baf71c386eb608927b16750",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A24_Core.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A07_upgrade.fbx",
+      "file_name": "COL_A07_upgrade.fbx",
+      "size_bytes": 12364,
+      "sha256": "01d35820b4248ddf13af93e8683d2f462fa90ed566f97313295b9361aa81d3e2",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A07_Showroom.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A05_upgrade.fbx",
+      "file_name": "COL_A05_upgrade.fbx",
+      "size_bytes": 12588,
+      "sha256": "6f49ff61d14d98150de5646585c60455eb9cc5c7335ebcb2ccbafc9c6f1b3211",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A05_Reception.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_CH2_upgrade.fbx",
+      "file_name": "COL_CH2_upgrade.fbx",
+      "size_bytes": 12780,
+      "sha256": "f5c6ea76149d9401a0f25c0fa5708aac614c6d2dafcbb6195671ac15f020e328",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH2_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_CH3_upgrade.fbx",
+      "file_name": "COL_CH3_upgrade.fbx",
+      "size_bytes": 12540,
+      "sha256": "a47fca1d2a77bb8623a4516edad5168dfa694bf3dec9b5ea14844102d958c216",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH3_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A09_upgrade.fbx",
+      "file_name": "COL_A09_upgrade.fbx",
+      "size_bytes": 12892,
+      "sha256": "36446243c085d3f21bdde36801ebbe2a29fc798c2148364b0e2eb9ddc69d9c50",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A09_Packaging.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A19_upgrade.fbx",
+      "file_name": "COL_A19_upgrade.fbx",
+      "size_bytes": 12668,
+      "sha256": "711cb8de664550338ae7e2c83fbebf4f8fcd8534de63524192da2e2cc696543d",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A19_Research.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A12_upgrade.fbx",
+      "file_name": "COL_A12_upgrade.fbx",
+      "size_bytes": 12364,
+      "sha256": "25c71a11ed5e7acf779f5775d0c0382371d17fb0c32ec1aa13f18873cfaf4a90",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A12_Workshop.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A08_upgrade.fbx",
+      "file_name": "COL_A08_upgrade.fbx",
+      "size_bytes": 12588,
+      "sha256": "abcdfa6e8a1dae5cf45acb7c16648413c3a7db589c0b34c2c2abc7f279a6ae6a",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A08_Assembly.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A13_upgrade.fbx",
+      "file_name": "COL_A13_upgrade.fbx",
+      "size_bytes": 12284,
+      "sha256": "80fd666be3994c68d70f4d76833889e7e8dd00992cbabc4107883279284184e5",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A13_Power.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A23_upgrade.fbx",
+      "file_name": "COL_A23_upgrade.fbx",
+      "size_bytes": 12460,
+      "sha256": "d066769f60a489b860690d216162d43524accd74e909c14ffb0e5e962ef1f8dd",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A23_Control.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_A02_upgrade.fbx",
+      "file_name": "COL_A02_upgrade.fbx",
+      "size_bytes": 12300,
+      "sha256": "795bed98845cecde5338aa81f58144aa0912ff6baeff3d9188fe4e50956613dd",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/areas/A02_Parking.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/fbx/collision/COL_CH4_upgrade.fbx",
+      "file_name": "COL_CH4_upgrade.fbx",
+      "size_bytes": 13276,
+      "sha256": "55079f10edb25a4e4ecb617550665ad041614f05a5fe288c4d479d36628f83d9",
+      "intended_ue_folder": "/Game/TheForgotten/Collision/Upgraded",
+      "source_blender": "exports/upgraded/blend/connectors/CH4_Connectors_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_fuse_item.fbx",
+      "file_name": "SMU_fuse_item.fbx",
+      "size_bytes": 23900,
+      "sha256": "6c3986ee6bf7571dc136e5cd8cf232909bdfbe41a9c465b936023ccf021c7fa7",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_teddy_bear.fbx",
+      "file_name": "SMU_teddy_bear.fbx",
+      "size_bytes": 27228,
+      "sha256": "721368aa361fe6ad0ab7944bb19e601cbf20eaca4b8ee1f002b8586b40873ee6",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_paper_scatter.fbx",
+      "file_name": "SMU_paper_scatter.fbx",
+      "size_bytes": 22428,
+      "sha256": "a819d93efa928a689c5229ed94539696b8ea6bdd7484d7629d845ae456a717b0",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_clue_board_sequence.fbx",
+      "file_name": "SMU_clue_board_sequence.fbx",
+      "size_bytes": 34284,
+      "sha256": "f0f2345fda691191cdf3c38401b5b718ca5397179d76c22fbeb18570e380558f",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_warning_board.fbx",
+      "file_name": "SMU_warning_board.fbx",
+      "size_bytes": 24268,
+      "sha256": "cbd823cc8e1dcb58b6b14321d2e89d37fe809c50dea47e025dc36e5f4a2079c2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_experiment_container_blue.fbx",
+      "file_name": "SMU_experiment_container_blue.fbx",
+      "size_bytes": 36700,
+      "sha256": "cc28eec199bd506caca7588673074fb318e65661d1cf34abb1e0d185d3147351",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_switchboard.fbx",
+      "file_name": "SMU_switchboard.fbx",
+      "size_bytes": 41964,
+      "sha256": "68c9172c2b1a7c58f0bacb86a184e6fa430ea555a61f09de1be3d6d150c8c45a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_pressure_gauge.fbx",
+      "file_name": "SMU_pressure_gauge.fbx",
+      "size_bytes": 34156,
+      "sha256": "5262e286989c33c8532fb644104cdb66b826b78cbe1e5009ee397f52b38bf3f3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_showroom_display.fbx",
+      "file_name": "SMU_showroom_display.fbx",
+      "size_bytes": 33932,
+      "sha256": "89f30122fe4cbc19f84e2e3a845c7167fd17af5446f4e57dc3dd81b32a82d44b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_experiment_container_red.fbx",
+      "file_name": "SMU_experiment_container_red.fbx",
+      "size_bytes": 36700,
+      "sha256": "d3d26e283a92df0270536f2dce005fbcd21c78e5998fe53bd0f2955c85ef6584",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_experiment_container.fbx",
+      "file_name": "SMU_experiment_container.fbx",
+      "size_bytes": 36700,
+      "sha256": "3b5ff2c48b3484d7eb5326d3527643f30999d35af4114a2d43e15e2ff61722cb",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_emergency_light.fbx",
+      "file_name": "SMU_emergency_light.fbx",
+      "size_bytes": 21500,
+      "sha256": "793f02cc0ee6aa30fc8cdf6efd726c2f7dded4788af887edf519c3dcae1a027c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_hanging_cables.fbx",
+      "file_name": "SMU_hanging_cables.fbx",
+      "size_bytes": 29308,
+      "sha256": "ba14da6e527e0f5a7ec598ac922c3e4c7af18f425976eb8e49dcf7b9b00a5374",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_iv_stand.fbx",
+      "file_name": "SMU_iv_stand.fbx",
+      "size_bytes": 26860,
+      "sha256": "302d3f02070a12e443ef2c489ee00b084d3e48bf622fe13a46bee4bc57b1a677",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_clue_board_symbols.fbx",
+      "file_name": "SMU_clue_board_symbols.fbx",
+      "size_bytes": 36060,
+      "sha256": "86209998a677916ed121620e27dab1a9ae62136a2f7a55fbdde495eaaf0f7336",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_employee_board.fbx",
+      "file_name": "SMU_employee_board.fbx",
+      "size_bytes": 35212,
+      "sha256": "fba5044516d9b70767f2478aa1b0fb48dcea200a9702e792147edf11b93e03b3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_ceiling_fan.fbx",
+      "file_name": "SMU_ceiling_fan.fbx",
+      "size_bytes": 28620,
+      "sha256": "c069395be9b92f5d2e2276e0b955bb42246dc1139bb555b4e4ab4ca293c66a97",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_symbol_box_green.fbx",
+      "file_name": "SMU_symbol_box_green.fbx",
+      "size_bytes": 24524,
+      "sha256": "697a0f1ebaafc99ac3f929792c67c5dd934aa88419664986761f74d725c3fcb2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_symbol_box_yellow.fbx",
+      "file_name": "SMU_symbol_box_yellow.fbx",
+      "size_bytes": 24716,
+      "sha256": "5569cb8facd0051bf251e96e71cc54df965d144cc03605de796e54ce479e0e22",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_clue_board_experiment.fbx",
+      "file_name": "SMU_clue_board_experiment.fbx",
+      "size_bytes": 34620,
+      "sha256": "cca3f360d442abe514e6b6ed49dbf4e6c9650af84a7a404163fd43fb336c361d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_filing_cabinet.fbx",
+      "file_name": "SMU_filing_cabinet.fbx",
+      "size_bytes": 29244,
+      "sha256": "3545507274de0fe0c9a93119fb696bd80ba0218dfc1dc41790f5b25d1448b4ca",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_memory_archive.fbx",
+      "file_name": "SMU_memory_archive.fbx",
+      "size_bytes": 27804,
+      "sha256": "3fa9a42c6c51814e8b8a7e9b3d78169ee4b98ce0dc7d1170bab5213fd1b55cd9",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_fuse_panel.fbx",
+      "file_name": "SMU_fuse_panel.fbx",
+      "size_bytes": 41052,
+      "sha256": "274e35a7f85d1d1c0481eddc21f8faa7451d4c0eeb10145e85c83b82195bdaca",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_cardboard_box.fbx",
+      "file_name": "SMU_cardboard_box.fbx",
+      "size_bytes": 22252,
+      "sha256": "bb4887cf61f9cc4e57e8c17a280b4029c290071e908df86277135f3e30e72605",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_crt_monitor.fbx",
+      "file_name": "SMU_crt_monitor.fbx",
+      "size_bytes": 27324,
+      "sha256": "600a18799ee242eb734e92ad5642306453f239583d0bd9b7c97fa830df61ac12",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_valve_manifold.fbx",
+      "file_name": "SMU_valve_manifold.fbx",
+      "size_bytes": 43884,
+      "sha256": "e804ab26ca90fc74679ad9d8f408d1aa01d24d22a5f8cddb6a337979eb265a15",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_broken_chair.fbx",
+      "file_name": "SMU_broken_chair.fbx",
+      "size_bytes": 22316,
+      "sha256": "e816b7fdb99c81eda4b76da2d8fc7bc6f3fb3dea4a4c6ecf7ff220fffc4ccbb1",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_symbol_box_blue.fbx",
+      "file_name": "SMU_symbol_box_blue.fbx",
+      "size_bytes": 24796,
+      "sha256": "fa0f1d286ca1e9475be1f6deec43d74413cf8f6ff79b460543c3b491e8a0bd27",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_glass_partition.fbx",
+      "file_name": "SMU_glass_partition.fbx",
+      "size_bytes": 24348,
+      "sha256": "9082b80cbb2fd7e78bcc678fcbb89381dc6fec00966b7d857432ec083c2d29d7",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_machine_console.fbx",
+      "file_name": "SMU_machine_console.fbx",
+      "size_bytes": 39452,
+      "sha256": "07d605e7a908a7a8af4255f9effe04339235b8ad8bfcc10c3837b5fcbc37f35a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_computer_workstation.fbx",
+      "file_name": "SMU_computer_workstation.fbx",
+      "size_bytes": 36012,
+      "sha256": "8888192f34e9c53d834dcc024b46ee3024d9cf9ccdbaaa80bb4f0225effa6469",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_clue_board_gauges.fbx",
+      "file_name": "SMU_clue_board_gauges.fbx",
+      "size_bytes": 38604,
+      "sha256": "2d4339762b9fb579078c000ea46a89b6b59d84667a47531a70b9f6aae3796b4f",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_lab_console.fbx",
+      "file_name": "SMU_lab_console.fbx",
+      "size_bytes": 37500,
+      "sha256": "c2f1edecb9a3319c2f6db91500000c5b4cc60615d722f870ed11e39f979cb2d4",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_toy_parts.fbx",
+      "file_name": "SMU_toy_parts.fbx",
+      "size_bytes": 28428,
+      "sha256": "8ec01844810d3dd5675f3da065e2781cff9115837ad0016df73049ad70057df2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_keycard_reader.fbx",
+      "file_name": "SMU_keycard_reader.fbx",
+      "size_bytes": 24844,
+      "sha256": "3664a8b55eb071388d768e7298479be983c36645096fb27caea1ce56758be33c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_hidden_document.fbx",
+      "file_name": "SMU_hidden_document.fbx",
+      "size_bytes": 23164,
+      "sha256": "6fcc955145700906bc25cc3d7a11945b91a69851cbf99e0aa140231981762158",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_security_camera.fbx",
+      "file_name": "SMU_security_camera.fbx",
+      "size_bytes": 27340,
+      "sha256": "9a8c2936aefd66018cd02e68bacfdac74f0dac49d72f64ec5b10ce172db38e8c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_symbol_box_red.fbx",
+      "file_name": "SMU_symbol_box_red.fbx",
+      "size_bytes": 24508,
+      "sha256": "dc59fb976c635fbeb078ae1c1c4b3f5c8723a8018f9389009bc82f2630d7d082",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_toy_doll.fbx",
+      "file_name": "SMU_toy_doll.fbx",
+      "size_bytes": 26812,
+      "sha256": "797f364e8346c18fa627a7e0cbf5c415bb80ab664b66adccb3c60e3eb67fb8ec",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_fire_extinguisher.fbx",
+      "file_name": "SMU_fire_extinguisher.fbx",
+      "size_bytes": 30188,
+      "sha256": "de5d1b358cb62a3f7cb6dec0b603e5c2571dbb0f2a071d5b915b46625de39eaa",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_puddle.fbx",
+      "file_name": "SMU_puddle.fbx",
+      "size_bytes": 20140,
+      "sha256": "3bc88ef4317d82ebe7ffd6ed0ce6f055f524037f0d5132365a414c5ef70905ad",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_junction_box.fbx",
+      "file_name": "SMU_junction_box.fbx",
+      "size_bytes": 31116,
+      "sha256": "cbbd7e738f4b9934f0c73c82f1166126c10f93fa22c7f2340bcd7a1e66bda07b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_lab_glassware.fbx",
+      "file_name": "SMU_lab_glassware.fbx",
+      "size_bytes": 29500,
+      "sha256": "cca5544d51dd4b0d0d9718f0986813a3521086e0c7cb9066a9163f02cdc19e02",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_clue_board_switches.fbx",
+      "file_name": "SMU_clue_board_switches.fbx",
+      "size_bytes": 37820,
+      "sha256": "d71dec5ba11cbd40b0a6262afb9608d4234cca957c1dd768f94ffa8a62296820",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_medical_monitor.fbx",
+      "file_name": "SMU_medical_monitor.fbx",
+      "size_bytes": 25900,
+      "sha256": "d8e7e1bd2066697b9444667164a547c1d81e76fc2185075e837ede943fb633f7",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_pallet_stack.fbx",
+      "file_name": "SMU_pallet_stack.fbx",
+      "size_bytes": 27004,
+      "sha256": "3cb8bb4fe7850002e2e799370df8d0843b780eaa47b1b7d5dcc449f8a8577748",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_archive_box.fbx",
+      "file_name": "SMU_archive_box.fbx",
+      "size_bytes": 24236,
+      "sha256": "0d7729127656cfb2d26396d0dbc4b7fd20136e74e1ac51d100c49253bfe1b81f",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_shrine_lamp.fbx",
+      "file_name": "SMU_shrine_lamp.fbx",
+      "size_bytes": 29772,
+      "sha256": "9289e01ad8379c4d5e1d6408a01d4b5fbe95197d282efa20e0fc34e9576216fe",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_access_panel.fbx",
+      "file_name": "SMU_access_panel.fbx",
+      "size_bytes": 34348,
+      "sha256": "e9c3c894b24e35b108ad51192fba619b383db4f4ba8d65a3e4ca382e6c9f2db3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx/SMU_toy_display.fbx",
+      "file_name": "SMU_toy_display.fbx",
+      "size_bytes": 34300,
+      "sha256": "b2be17671b31cb6ff94d825345ce43b253faea349566ce9993e056618f73ab64",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/Upgraded",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_switchboard_LOD2.fbx",
+      "file_name": "SMU_switchboard_LOD2.fbx",
+      "size_bytes": 38652,
+      "sha256": "dd386d5f895374bf11283a613392937c579bdce2dda9f02b4b5fef242142941a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_security_camera_LOD2.fbx",
+      "file_name": "SMU_security_camera_LOD2.fbx",
+      "size_bytes": 26588,
+      "sha256": "a3f5f62fb64fe214fc59e7f805cd5a19ab7371e8eb174c55cf214c14f96b8a59",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_glass_partition_LOD2.fbx",
+      "file_name": "SMU_glass_partition_LOD2.fbx",
+      "size_bytes": 23676,
+      "sha256": "2fe5f9d56fb4a547271686313ab625fa1148c22c88c1170caa7e2a2bb9bad423",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_paper_scatter_LOD2.fbx",
+      "file_name": "SMU_paper_scatter_LOD2.fbx",
+      "size_bytes": 21820,
+      "sha256": "37a8cb93bedf76592b9e136b71da6e9094c480622904302eb19b7a4f99a7efad",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_hanging_cables_LOD2.fbx",
+      "file_name": "SMU_hanging_cables_LOD2.fbx",
+      "size_bytes": 26764,
+      "sha256": "fc26e2640f92f2a87b753a547572ec1f9565346f3e483f9739149aedfee2333d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_filing_cabinet_LOD2.fbx",
+      "file_name": "SMU_filing_cabinet_LOD2.fbx",
+      "size_bytes": 28204,
+      "sha256": "f622ff4dcb5352463da3ae8cce0be310000a87060976574c77ef78497465a97d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_experiment_container_red_LOD2.fbx",
+      "file_name": "SMU_experiment_container_red_LOD2.fbx",
+      "size_bytes": 34188,
+      "sha256": "277325f7cb7884eb80d82aab37365066aed8dc338665ee45a99c2a303a906e15",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_iv_stand_LOD2.fbx",
+      "file_name": "SMU_iv_stand_LOD2.fbx",
+      "size_bytes": 25900,
+      "sha256": "0b361950b2a852480d01d095b747b4330eba8227db40de94c76fc4d705d5dae0",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_warning_board_LOD2.fbx",
+      "file_name": "SMU_warning_board_LOD2.fbx",
+      "size_bytes": 23612,
+      "sha256": "26c7529c1b0ecc9307c982bd45e996528e309206a664dcc0af74dd42b71393b3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_archive_box_LOD2.fbx",
+      "file_name": "SMU_archive_box_LOD2.fbx",
+      "size_bytes": 23820,
+      "sha256": "e979c0e93e0b128da4315efe7bdc3393576830ae59c4b920e2769af65500cfa2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_lab_console_LOD2.fbx",
+      "file_name": "SMU_lab_console_LOD2.fbx",
+      "size_bytes": 35148,
+      "sha256": "df027c56140af8e4c23664eb543ac6d2f43930debb02be58e1995a13701302ee",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_experiment_LOD2.fbx",
+      "file_name": "SMU_clue_board_experiment_LOD2.fbx",
+      "size_bytes": 31596,
+      "sha256": "ad210feef8bcf2d8282cb8c4144517bb1e6cc3aba31d7e6a8fa754962ae3e0ac",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_valve_manifold_LOD2.fbx",
+      "file_name": "SMU_valve_manifold_LOD2.fbx",
+      "size_bytes": 38428,
+      "sha256": "cf3a6b7baca44f2ba4dc6ec95991cd398d8abd8b722cdbb7e856d00e921e3be5",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_gauges_LOD2.fbx",
+      "file_name": "SMU_clue_board_gauges_LOD2.fbx",
+      "size_bytes": 34796,
+      "sha256": "88efbd2ac746322fe05859ba62405d561189fc5bdd69065548f64ea4ae8d7dff",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_teddy_bear_LOD2.fbx",
+      "file_name": "SMU_teddy_bear_LOD2.fbx",
+      "size_bytes": 25212,
+      "sha256": "9474fbc60d9d57e122f9cdf9ed8ce6b9386dc74c7efaa60e77d5d125ba857d8e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_experiment_container_blue_LOD2.fbx",
+      "file_name": "SMU_experiment_container_blue_LOD2.fbx",
+      "size_bytes": 34188,
+      "sha256": "225823e29e3c355c0a1a1476ae01e7c62e0647ab722ced0ad013a621d9d49b9d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_symbols_LOD2.fbx",
+      "file_name": "SMU_clue_board_symbols_LOD2.fbx",
+      "size_bytes": 32892,
+      "sha256": "83a28129e0e530057b60135e315c8ec52988a07b9c99449045048c5788aab124",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_medical_monitor_LOD2.fbx",
+      "file_name": "SMU_medical_monitor_LOD2.fbx",
+      "size_bytes": 24972,
+      "sha256": "9703e1c7168e559b1b51816a4c9aeba548f79e8519a18b315a7798c7f9c774c3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_fuse_panel_LOD2.fbx",
+      "file_name": "SMU_fuse_panel_LOD2.fbx",
+      "size_bytes": 39228,
+      "sha256": "b110cfac1a27194eed83ae085ac1c45258b1613448b028427c5a12d941d15955",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_crt_monitor_LOD2.fbx",
+      "file_name": "SMU_crt_monitor_LOD2.fbx",
+      "size_bytes": 26620,
+      "sha256": "98147f26df9c288b007f432cd2f97dd49c06cc5b9775b2dcec0fa9045dc26939",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_junction_box_LOD2.fbx",
+      "file_name": "SMU_junction_box_LOD2.fbx",
+      "size_bytes": 29756,
+      "sha256": "bf36e98fe99f7c73f08524de42eea853fd9c445a883054f41c788078c7591e38",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_access_panel_LOD2.fbx",
+      "file_name": "SMU_access_panel_LOD2.fbx",
+      "size_bytes": 33532,
+      "sha256": "66f7886607918ca9c29a88656c0f148bf012a9a6f8d3f254ee9d008718019ace",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_yellow_LOD2.fbx",
+      "file_name": "SMU_symbol_box_yellow_LOD2.fbx",
+      "size_bytes": 24028,
+      "sha256": "38b8032225165e1bbfa1f5bc8c2c8b1fd03b446ff17ac716b8695d41d9aee72a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_red_LOD2.fbx",
+      "file_name": "SMU_symbol_box_red_LOD2.fbx",
+      "size_bytes": 23788,
+      "sha256": "43bc794f864635890ee2bc1db827d512435eb5a641a0ec60cea38a9ace9de663",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_toy_display_LOD2.fbx",
+      "file_name": "SMU_toy_display_LOD2.fbx",
+      "size_bytes": 32092,
+      "sha256": "790f9808ba7e944714ab340a5b73b84d82df923ac01c2de4adc8fd2ba073d43c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_switches_LOD2.fbx",
+      "file_name": "SMU_clue_board_switches_LOD2.fbx",
+      "size_bytes": 35436,
+      "sha256": "acc7097028bad745a96da4c20a3429003dd382f49416bed1b6cc3a1e5d361765",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_fire_extinguisher_LOD2.fbx",
+      "file_name": "SMU_fire_extinguisher_LOD2.fbx",
+      "size_bytes": 29036,
+      "sha256": "c0577900a2f83e78c3e78f76854652f7601ccbefec5d72d5e7de28cb0a1572c2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_pallet_stack_LOD2.fbx",
+      "file_name": "SMU_pallet_stack_LOD2.fbx",
+      "size_bytes": 25388,
+      "sha256": "7bbaa8e3a9902a73b2abfff3bac0a33a98a79e66ee720e2abd27332a3bad8609",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_shrine_lamp_LOD2.fbx",
+      "file_name": "SMU_shrine_lamp_LOD2.fbx",
+      "size_bytes": 29116,
+      "sha256": "e0e96d3a3134628a22f6c35a0ba536c117cc297b88e6b7a55b201dc61e3dc459",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_sequence_LOD2.fbx",
+      "file_name": "SMU_clue_board_sequence_LOD2.fbx",
+      "size_bytes": 32060,
+      "sha256": "b779754abdaa29124e2aa1eaf900932b2cd436c289872c61f7594a886a25f1d2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_employee_board_LOD2.fbx",
+      "file_name": "SMU_employee_board_LOD2.fbx",
+      "size_bytes": 33596,
+      "sha256": "cdd0888ce5d5a5c19cfe34ad9857395aabd6ceb0677fe2467754e4faf0a3256d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_puddle_LOD2.fbx",
+      "file_name": "SMU_puddle_LOD2.fbx",
+      "size_bytes": 19724,
+      "sha256": "c4449aba2e98eb45912e4193c761a0a3a5c0677ffb4ed4a42dc2d62a9cc94447",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_computer_workstation_LOD2.fbx",
+      "file_name": "SMU_computer_workstation_LOD2.fbx",
+      "size_bytes": 34460,
+      "sha256": "5ba35fc1818b61e0de2990b6767a5df176bddedbe266778fee88c57b1e3b15f3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_toy_parts_LOD2.fbx",
+      "file_name": "SMU_toy_parts_LOD2.fbx",
+      "size_bytes": 27500,
+      "sha256": "c32e9984cea969e026298f50240f2801423bb035bca2f2b7bdd7e7560c554f94",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_showroom_display_LOD2.fbx",
+      "file_name": "SMU_showroom_display_LOD2.fbx",
+      "size_bytes": 31948,
+      "sha256": "7217cef83bd5c3efcdc042210c02beee1027e5ea2da8e513b5a445a1db3a0e0b",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_machine_console_LOD2.fbx",
+      "file_name": "SMU_machine_console_LOD2.fbx",
+      "size_bytes": 37852,
+      "sha256": "230dbf0a6e554e992a109b365f83a0b512bd17488035c5835c3895311e766810",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_toy_doll_LOD2.fbx",
+      "file_name": "SMU_toy_doll_LOD2.fbx",
+      "size_bytes": 25004,
+      "sha256": "e0d7a815a2de2eadcee617e04f88639967de6b1339e7835679e0b55f181d61c9",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_experiment_container_LOD2.fbx",
+      "file_name": "SMU_experiment_container_LOD2.fbx",
+      "size_bytes": 34188,
+      "sha256": "5d9894901454052e657e83aef457ddedec98eae037766ce5381a718681190a8f",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_green_LOD2.fbx",
+      "file_name": "SMU_symbol_box_green_LOD2.fbx",
+      "size_bytes": 23900,
+      "sha256": "11470bd63a4e020b9c7a7099dac25370235e4acd98b333760311e2ca770f07f8",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_ceiling_fan_LOD2.fbx",
+      "file_name": "SMU_ceiling_fan_LOD2.fbx",
+      "size_bytes": 27292,
+      "sha256": "e5d4ea9b26c7de698625450586506c0866c101de8890ce8261e9f8614e0bfe62",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_hidden_document_LOD2.fbx",
+      "file_name": "SMU_hidden_document_LOD2.fbx",
+      "size_bytes": 22716,
+      "sha256": "915f89cbb4d829e906edde90017bc2a6484cd9c22309e4b939efd715e45238c4",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_pressure_gauge_LOD2.fbx",
+      "file_name": "SMU_pressure_gauge_LOD2.fbx",
+      "size_bytes": 31500,
+      "sha256": "9395270cdcb596ccda75edb16fa8969c0d157e08a9f55c51ea202ee6dcc89df6",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_broken_chair_LOD2.fbx",
+      "file_name": "SMU_broken_chair_LOD2.fbx",
+      "size_bytes": 21628,
+      "sha256": "25e22567534f6ea88b6f0a3e6352d3ef4cb58982c7fbd868ab4cfc63e6e32453",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_fuse_item_LOD2.fbx",
+      "file_name": "SMU_fuse_item_LOD2.fbx",
+      "size_bytes": 23516,
+      "sha256": "17ff1c9ea3b58824fb78d9e760a87141924b6d54a64e9b96e0dd4c89045a57ba",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_blue_LOD2.fbx",
+      "file_name": "SMU_symbol_box_blue_LOD2.fbx",
+      "size_bytes": 24012,
+      "sha256": "50146c4e7e45235d33767885d7a5920a7a3ea6bbfa92f02ca07b5e8bdbb98fc0",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_memory_archive_LOD2.fbx",
+      "file_name": "SMU_memory_archive_LOD2.fbx",
+      "size_bytes": 26332,
+      "sha256": "8331a346681aa71645d0c4b4519029b5b4b1684a890c5b70ace301a24fa914aa",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_keycard_reader_LOD2.fbx",
+      "file_name": "SMU_keycard_reader_LOD2.fbx",
+      "size_bytes": 24620,
+      "sha256": "3399ea1c30ba2216d8694f1282c51af5b1d7aef4988bc426aceae509690354cc",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_emergency_light_LOD2.fbx",
+      "file_name": "SMU_emergency_light_LOD2.fbx",
+      "size_bytes": 20716,
+      "sha256": "3ab4ab5db6ffed53da72106291b9f2ac5433e44510024294a5f7d901383f702c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_cardboard_box_LOD2.fbx",
+      "file_name": "SMU_cardboard_box_LOD2.fbx",
+      "size_bytes": 21516,
+      "sha256": "83425c0bd890c1372725c4b8e7a824d70a6864512eec1ee38c8cbb21203a4321",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD2/SMU_lab_glassware_LOD2.fbx",
+      "file_name": "SMU_lab_glassware_LOD2.fbx",
+      "size_bytes": 28060,
+      "sha256": "b898f488a769f1a2d5878283233163787707698e12853806389b284771071d26",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD2",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_blue_LOD1.fbx",
+      "file_name": "SMU_symbol_box_blue_LOD1.fbx",
+      "size_bytes": 24252,
+      "sha256": "9b0a857a523aa15495276ebac0390bc2c11c9cb7486b174a27bd843cc27912cf",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_puddle_LOD1.fbx",
+      "file_name": "SMU_puddle_LOD1.fbx",
+      "size_bytes": 19836,
+      "sha256": "e40c3406e57feab7bbcb587a4318cdd8e403d9d303e554c56b00dd897ac37b64",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_valve_manifold_LOD1.fbx",
+      "file_name": "SMU_valve_manifold_LOD1.fbx",
+      "size_bytes": 40428,
+      "sha256": "fc690ab1928ea7b209daa4ff223b138202514c7dde91e752010114cc9f2aae08",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_lab_console_LOD1.fbx",
+      "file_name": "SMU_lab_console_LOD1.fbx",
+      "size_bytes": 36972,
+      "sha256": "819a605b5633cc471a457da4f7739f4ace6aff2ef951424c5d1dd1679f451939",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_experiment_LOD1.fbx",
+      "file_name": "SMU_clue_board_experiment_LOD1.fbx",
+      "size_bytes": 33228,
+      "sha256": "4bf8cd8ef519c582a66c6c541ef9ba24efc6bf9418c5a6a29f4129304198943d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_symbols_LOD1.fbx",
+      "file_name": "SMU_clue_board_symbols_LOD1.fbx",
+      "size_bytes": 34172,
+      "sha256": "568d4273908251d085e3085f3720cc88822e990587f922928744233c8b1e27a3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_archive_box_LOD1.fbx",
+      "file_name": "SMU_archive_box_LOD1.fbx",
+      "size_bytes": 23836,
+      "sha256": "1b39ba7b62decc7a4fdafb8dbad99ae7c9758bbca0ad2c8da45a497b91d33d6d",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_crt_monitor_LOD1.fbx",
+      "file_name": "SMU_crt_monitor_LOD1.fbx",
+      "size_bytes": 26956,
+      "sha256": "493b1b2b857f00c8317a7e6bb0b2c8224604dae45c8960a0716897c43910a81a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_ceiling_fan_LOD1.fbx",
+      "file_name": "SMU_ceiling_fan_LOD1.fbx",
+      "size_bytes": 27468,
+      "sha256": "fadd723508bc825b9426ee9b6456b4999351e5bf6fffe965b403930f404bd9fd",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_pressure_gauge_LOD1.fbx",
+      "file_name": "SMU_pressure_gauge_LOD1.fbx",
+      "size_bytes": 32668,
+      "sha256": "ac50a97499982d9a3af619cf572807b72397ab225b59364040f512f32980e740",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_glass_partition_LOD1.fbx",
+      "file_name": "SMU_glass_partition_LOD1.fbx",
+      "size_bytes": 23916,
+      "sha256": "dbaff0690a5b6e6e7f8477453bf6347a1f861bbd9b3cff7891c86bb3949b7e7c",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_yellow_LOD1.fbx",
+      "file_name": "SMU_symbol_box_yellow_LOD1.fbx",
+      "size_bytes": 24396,
+      "sha256": "681a61c419bd129565b4da3b5c58240ada260125ec4dd67b6b1c6450ac7f586a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_sequence_LOD1.fbx",
+      "file_name": "SMU_clue_board_sequence_LOD1.fbx",
+      "size_bytes": 32828,
+      "sha256": "3bf3cca1c45c55bf45b9196e4f9779881335a9c867dc11c7808f1834d4fdc669",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_pallet_stack_LOD1.fbx",
+      "file_name": "SMU_pallet_stack_LOD1.fbx",
+      "size_bytes": 26012,
+      "sha256": "83e995da4c5c4dccc43831697d87ff3d230e1bbd06a0726bae63b17c4356c149",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_experiment_container_LOD1.fbx",
+      "file_name": "SMU_experiment_container_LOD1.fbx",
+      "size_bytes": 35308,
+      "sha256": "ad823eab49789688bd900af5d1382b98c45a94d467f91a73a3290902624ef632",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_showroom_display_LOD1.fbx",
+      "file_name": "SMU_showroom_display_LOD1.fbx",
+      "size_bytes": 33164,
+      "sha256": "73d67f011517c69281d3c79b52fee18cc053953dadc52324ff85786e4e6b5c51",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_lab_glassware_LOD1.fbx",
+      "file_name": "SMU_lab_glassware_LOD1.fbx",
+      "size_bytes": 29260,
+      "sha256": "33e296f8faa928d84ed4e4ee0e9a580e171a72f2b12f32c0d22b0297ebfedb73",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_fuse_item_LOD1.fbx",
+      "file_name": "SMU_fuse_item_LOD1.fbx",
+      "size_bytes": 23932,
+      "sha256": "9f1b8015db93e72e10eac0dd4669379a0b993f3bab1105d4b7e15613646e6f4e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_toy_display_LOD1.fbx",
+      "file_name": "SMU_toy_display_LOD1.fbx",
+      "size_bytes": 33276,
+      "sha256": "bd4ce7bfea91b6dcd0b7cb6caa2dff95493c72b32d2d52e896c454e9d35ba2a8",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_fuse_panel_LOD1.fbx",
+      "file_name": "SMU_fuse_panel_LOD1.fbx",
+      "size_bytes": 39900,
+      "sha256": "992f6a4d5077eb4403f17ac7ba9c693cfc3defc5d88fb423f9289090851803a1",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_gauges_LOD1.fbx",
+      "file_name": "SMU_clue_board_gauges_LOD1.fbx",
+      "size_bytes": 36380,
+      "sha256": "5f0206dac1cfbb03be99b0c305f08a2f211d02e6374a7e64984b4fe67d6f9a4e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_toy_doll_LOD1.fbx",
+      "file_name": "SMU_toy_doll_LOD1.fbx",
+      "size_bytes": 25932,
+      "sha256": "c23d58121477f098fd19a3ff6d9c0d4d34593506fd1fbc6da38b32567a8180a3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_switchboard_LOD1.fbx",
+      "file_name": "SMU_switchboard_LOD1.fbx",
+      "size_bytes": 40508,
+      "sha256": "3b30038e08aba3e016ba60735ef7a4bc338a85bc4dbcf5f4a54c8930784d1e37",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_paper_scatter_LOD1.fbx",
+      "file_name": "SMU_paper_scatter_LOD1.fbx",
+      "size_bytes": 22348,
+      "sha256": "21023c9a3b7d4dde1cac8ff85516398ae3afcf86d1e6a9c04d832185baef2f60",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_access_panel_LOD1.fbx",
+      "file_name": "SMU_access_panel_LOD1.fbx",
+      "size_bytes": 33900,
+      "sha256": "4d132f049d1def61f4f9e3ed6d15e08dcadd47ebe2657ebaf54d64fb7c9c479f",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_experiment_container_red_LOD1.fbx",
+      "file_name": "SMU_experiment_container_red_LOD1.fbx",
+      "size_bytes": 35308,
+      "sha256": "668b124f64dd226a4f55d548a445b5d80412fa965bb2e820263caba77ec27e1a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_computer_workstation_LOD1.fbx",
+      "file_name": "SMU_computer_workstation_LOD1.fbx",
+      "size_bytes": 35084,
+      "sha256": "139de5c7697a8ffa5c2a056382e488986abc6ae2c90a14c118a8be772f0ad668",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_fire_extinguisher_LOD1.fbx",
+      "file_name": "SMU_fire_extinguisher_LOD1.fbx",
+      "size_bytes": 29468,
+      "sha256": "9ecfb2d1932e6788e6a7f12c920fc55d2c6d62877ebd127cb38706cd5b411ae6",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_teddy_bear_LOD1.fbx",
+      "file_name": "SMU_teddy_bear_LOD1.fbx",
+      "size_bytes": 26108,
+      "sha256": "b7d0d0c5deb9043024b7c12f5cabb433883a0d0bcdae5d0e6ae49e2bb79616b6",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_keycard_reader_LOD1.fbx",
+      "file_name": "SMU_keycard_reader_LOD1.fbx",
+      "size_bytes": 24412,
+      "sha256": "4db0a83b3b585ad62686101be47a220cde748ee9ca97a90888b2eea776f46856",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_employee_board_LOD1.fbx",
+      "file_name": "SMU_employee_board_LOD1.fbx",
+      "size_bytes": 33836,
+      "sha256": "dd944617e6d4258e632b559d77f1f3fbc46a453651f5b7f477a92610d5c9a1ef",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_broken_chair_LOD1.fbx",
+      "file_name": "SMU_broken_chair_LOD1.fbx",
+      "size_bytes": 21884,
+      "sha256": "2c4f50ff9113645bb32ddbfbaed6169806f39474f0cbb56b0a1978008834add9",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_hanging_cables_LOD1.fbx",
+      "file_name": "SMU_hanging_cables_LOD1.fbx",
+      "size_bytes": 28252,
+      "sha256": "e661d85a188fab57b95e4aa40e37efcee4da9d12755d71a748b4293780426104",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_experiment_container_blue_LOD1.fbx",
+      "file_name": "SMU_experiment_container_blue_LOD1.fbx",
+      "size_bytes": 35308,
+      "sha256": "026634530818794e5457eee130df25f5aa083643efd2f338302250ad2f842bc0",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_cardboard_box_LOD1.fbx",
+      "file_name": "SMU_cardboard_box_LOD1.fbx",
+      "size_bytes": 21836,
+      "sha256": "a8365cf497fd87d07cddbc88dc9a4f74541196a197dd4809c1593e767f051ff7",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_warning_board_LOD1.fbx",
+      "file_name": "SMU_warning_board_LOD1.fbx",
+      "size_bytes": 23852,
+      "sha256": "137d6bcc47e945a9a9c6bc4d4c878993cae0a4ea887005fc1217019e78cfc3ad",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_junction_box_LOD1.fbx",
+      "file_name": "SMU_junction_box_LOD1.fbx",
+      "size_bytes": 30236,
+      "sha256": "007178ca0c99ed60ab78c0af4bd977f87bc8a001ee2dcc9f1c2098b252426592",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_hidden_document_LOD1.fbx",
+      "file_name": "SMU_hidden_document_LOD1.fbx",
+      "size_bytes": 22732,
+      "sha256": "fc46427b62c695525955605a633532c7c6316d39790f276a297f728ec28f9387",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_filing_cabinet_LOD1.fbx",
+      "file_name": "SMU_filing_cabinet_LOD1.fbx",
+      "size_bytes": 28444,
+      "sha256": "63e08b552565fae3f294b1b7549ec85e73121ca11a89be2b0b63a66fc2b2337a",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_security_camera_LOD1.fbx",
+      "file_name": "SMU_security_camera_LOD1.fbx",
+      "size_bytes": 27132,
+      "sha256": "86c01b5656babf36892503dcbf2e27914426a7712fc4f0e35e6f2cbb2e0bfa00",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_switches_LOD1.fbx",
+      "file_name": "SMU_clue_board_switches_LOD1.fbx",
+      "size_bytes": 36876,
+      "sha256": "1eb23d8faa9dcae4a2a4f754fdf27338828d5721c5864b7214450535df4876fd",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_shrine_lamp_LOD1.fbx",
+      "file_name": "SMU_shrine_lamp_LOD1.fbx",
+      "size_bytes": 29308,
+      "sha256": "555742ee4b3da547fea2fcfd3669951a49530a64147584fa1d5347cae52753df",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_green_LOD1.fbx",
+      "file_name": "SMU_symbol_box_green_LOD1.fbx",
+      "size_bytes": 24204,
+      "sha256": "6e6d41acc215088084d4cc65956381f8c1da0a446eeb2480a5f35f91a8a759d3",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_medical_monitor_LOD1.fbx",
+      "file_name": "SMU_medical_monitor_LOD1.fbx",
+      "size_bytes": 25372,
+      "sha256": "83c553eb5a3545ade8c8e24654ea0efc2269af00fe0a20a6d4a66f8e3b122389",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_machine_console_LOD1.fbx",
+      "file_name": "SMU_machine_console_LOD1.fbx",
+      "size_bytes": 38540,
+      "sha256": "07314c4ca5b0412b90dd73ca91ef6b6bd849bd61e085a9a5a0a4711b9b95f20e",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_iv_stand_LOD1.fbx",
+      "file_name": "SMU_iv_stand_LOD1.fbx",
+      "size_bytes": 26316,
+      "sha256": "616683b9e1b801ad99ef19eddcba7d45479c960a0f295d8a938b30dc057547e0",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_toy_parts_LOD1.fbx",
+      "file_name": "SMU_toy_parts_LOD1.fbx",
+      "size_bytes": 27948,
+      "sha256": "494bd6989bd26263b1f2e83c6815fe376414f0445a9e4a46f18ab57723327ea2",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_emergency_light_LOD1.fbx",
+      "file_name": "SMU_emergency_light_LOD1.fbx",
+      "size_bytes": 21116,
+      "sha256": "6f88449269181104ccf7cc032883eb44549e99c592fbc28fc3f4e67fe1949b74",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_red_LOD1.fbx",
+      "file_name": "SMU_symbol_box_red_LOD1.fbx",
+      "size_bytes": 24124,
+      "sha256": "178c2f27b625b52af71688b63d292990435cd7a41013fd36c60203a60b95a138",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    },
+    {
+      "asset_file": "exports/upgraded/assets_fbx_lod/LOD1/SMU_memory_archive_LOD1.fbx",
+      "file_name": "SMU_memory_archive_LOD1.fbx",
+      "size_bytes": 26924,
+      "sha256": "bb33557de953c7b5a626a43a9852ab9b436ad38be532b305c3933c1fc53453ac",
+      "intended_ue_folder": "/Game/TheForgotten/Assets/LOD1",
+      "source_blender": "exports/upgraded/blend/ModularAssets_upgraded.blend",
+      "source_blend_exists": true
+    }
+  ]
+}

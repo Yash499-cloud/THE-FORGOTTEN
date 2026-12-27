@@ -1,0 +1,3238 @@
+{
+ "project": "THE FORGOTTEN",
+ "engine": "Unity 6 LTS (URP)",
+ "generated": "2026-12-22",
+ "note": "Positions for optional prop re-instantiation / prefab placement. The upgraded area FBX meshes already contain these props. unity_pos = [-x, z, -y], rot_y = -rot.",
+ "source": "exports/upgraded/placement/placements_CH*.json",
+ "areas": {
+  "C01": {
+   "id": "C01",
+   "placed": [
+    {
+     "kind": "toy_parts",
+     "pos_unity": [
+      2.4,
+      0,
+      -2.1
+     ],
+     "rot_y": -90.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C01",
+     "pos_source": [
+      -2.4,
+      2.1,
+      0
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      2.45,
+      0,
+      -3.72
+     ],
+     "rot_y": -90.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C01",
+     "pos_source": [
+      -2.45,
+      3.72,
+      0
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      -0.0,
+      0.0,
+      -3.4
+     ],
+     "rot_y": -0.0,
+     "scale": 1.2,
+     "collider": false,
+     "tag": "C01",
+     "pos_source": [
+      0.0,
+      3.4,
+      0.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 0,
+     "edge": "W",
+     "t": 0.55,
+     "z": 2.7,
+     "size": [
+      1.4,
+      1.1
+     ]
+    },
+    {
+     "cell": 2,
+     "edge": "E",
+     "t": 0.35,
+     "z": 2.7,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C02": {
+   "id": "C02",
+   "placed": [
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      -30.6,
+      0,
+      -45.25
+     ],
+     "rot_y": -0.0,
+     "scale": 0.75,
+     "collider": true,
+     "tag": "C02",
+     "pos_source": [
+      30.6,
+      45.25,
+      0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      -27.4,
+      0,
+      -42.8
+     ],
+     "rot_y": -180.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C02",
+     "pos_source": [
+      27.4,
+      42.8,
+      0
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      -29.96,
+      0,
+      -42.65
+     ],
+     "rot_y": -180.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C02",
+     "pos_source": [
+      29.96,
+      42.65,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 4,
+     "edge": "N",
+     "t": 0.4,
+     "z": 2.8,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 1,
+     "edge": "S",
+     "t": 0.7,
+     "z": 2.8,
+     "size": [
+      1.0,
+      0.8
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C03": {
+   "id": "C03",
+   "placed": [
+    {
+     "kind": "keycard_reader",
+     "pos_unity": [
+      -39.1,
+      0,
+      -54.88
+     ],
+     "rot_y": -270.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C03",
+     "pos_source": [
+      39.1,
+      54.88,
+      0
+     ]
+    },
+    {
+     "kind": "emergency_light",
+     "pos_unity": [
+      -40.0,
+      0,
+      -55.2
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C03",
+     "pos_source": [
+      40.0,
+      55.2,
+      0
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      -37.65,
+      0,
+      -54.4
+     ],
+     "rot_y": -180.0,
+     "scale": 0.7,
+     "collider": true,
+     "tag": "C03",
+     "pos_source": [
+      37.65,
+      54.4,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 2,
+     "edge": "E",
+     "t": 0.7,
+     "z": 2.9,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 4,
+     "edge": "W",
+     "t": 0.75,
+     "z": 2.9,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C04": {
+   "id": "C04",
+   "placed": [
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      -7.5,
+      4.42,
+      -74.4
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C04",
+     "pos_source": [
+      7.5,
+      74.4,
+      4.42
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      -9.5,
+      0,
+      -75.2
+     ],
+     "rot_y": -0.0,
+     "scale": 0.8,
+     "collider": true,
+     "tag": "C04",
+     "pos_source": [
+      9.5,
+      75.2,
+      0
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      -10.65,
+      0,
+      -75.25
+     ],
+     "rot_y": -0.0,
+     "scale": 0.65,
+     "collider": true,
+     "tag": "C04",
+     "pos_source": [
+      10.65,
+      75.25,
+      0
+     ]
+    },
+    {
+     "kind": "junction_box",
+     "pos_unity": [
+      -7.0,
+      0,
+      -74.4
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C04",
+     "pos_source": [
+      7.0,
+      74.4,
+      0
+     ]
+    },
+    {
+     "kind": "fire_extinguisher",
+     "pos_unity": [
+      -6.0,
+      0,
+      -75.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "C04",
+     "pos_source": [
+      6.0,
+      75.0,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 7,
+     "edge": "N",
+     "t": 0.45,
+     "z": 3.1,
+     "size": [
+      1.1,
+      0.8
+     ]
+    },
+    {
+     "cell": 2,
+     "edge": "S",
+     "t": 0.72,
+     "z": 3.1,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C05": {
+   "id": "C05",
+   "placed": [
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      7.8,
+      0,
+      -90.8
+     ],
+     "rot_y": -270.0,
+     "scale": 0.9,
+     "collider": true,
+     "tag": "C05",
+     "pos_source": [
+      -7.8,
+      90.8,
+      0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      10.2,
+      0,
+      -88.8
+     ],
+     "rot_y": -90.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C05",
+     "pos_source": [
+      -10.2,
+      88.8,
+      0
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      9.4,
+      0,
+      -86.65
+     ],
+     "rot_y": -180.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C05",
+     "pos_source": [
+      -9.4,
+      86.65,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 15,
+     "edge": "W",
+     "t": 0.6,
+     "z": 2.9,
+     "size": [
+      1.0,
+      1.3
+     ]
+    },
+    {
+     "cell": 6,
+     "edge": "E",
+     "t": 0.3,
+     "z": 2.9,
+     "size": [
+      1.1,
+      1.3
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C06": {
+   "id": "C06",
+   "placed": [
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      46.35,
+      0,
+      -107.8
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C06",
+     "pos_source": [
+      -46.35,
+      107.8,
+      0
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      41.5,
+      4.42,
+      -108.5
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C06",
+     "pos_source": [
+      -41.5,
+      108.5,
+      4.42
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 15,
+     "edge": "N",
+     "t": 0.4,
+     "z": 2.9,
+     "size": [
+      1.0,
+      1.2
+     ]
+    },
+    {
+     "cell": 1,
+     "edge": "S",
+     "t": 0.7,
+     "z": 2.9,
+     "size": [
+      1.0,
+      0.8
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "S01": {
+   "id": "S01",
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "pos_unity": [
+      33.0,
+      0.0,
+      -124.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S01",
+     "pos_source": [
+      -33.0,
+      124.0,
+      0.0
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      36.15,
+      0,
+      -122.4
+     ],
+     "rot_y": -90.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S01",
+     "pos_source": [
+      -36.15,
+      122.4,
+      0
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      36.15,
+      0,
+      -124.96
+     ],
+     "rot_y": -90.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S01",
+     "pos_source": [
+      -36.15,
+      124.96,
+      0
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      29.85,
+      0,
+      -124.96
+     ],
+     "rot_y": -270.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S01",
+     "pos_source": [
+      -29.85,
+      124.96,
+      0
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      35.0,
+      0,
+      -127.05
+     ],
+     "rot_y": -0.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "S01",
+     "pos_source": [
+      -35.0,
+      127.05,
+      0
+     ]
+    },
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      31.0,
+      0,
+      -127.05
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S01",
+     "pos_source": [
+      -31.0,
+      127.05,
+      0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      30.0,
+      0,
+      -122.0
+     ],
+     "rot_y": -270.0,
+     "scale": 0.9,
+     "collider": true,
+     "tag": "S01",
+     "pos_source": [
+      -30.0,
+      122.0,
+      0
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      33.0,
+      3.42,
+      -124.0
+     ],
+     "rot_y": -0.0,
+     "scale": 0.8,
+     "collider": false,
+     "tag": "S01",
+     "pos_source": [
+      -33.0,
+      124.0,
+      3.42
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 15,
+     "edge": "N",
+     "t": 0.55,
+     "z": 2.5,
+     "size": [
+      1.0,
+      1.3
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "N",
+     "t": 0.2,
+     "z": 2.5,
+     "size": [
+      0.9,
+      0.9
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C07": {
+   "id": "C07",
+   "placed": [
+    {
+     "kind": "toy_parts",
+     "pos_unity": [
+      64.8,
+      0,
+      -129.35
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C07",
+     "pos_source": [
+      -64.8,
+      129.35,
+      0
+     ]
+    },
+    {
+     "kind": "teddy_bear",
+     "pos_unity": [
+      65.72,
+      0,
+      -124.7
+     ],
+     "rot_y": -180.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C07",
+     "pos_source": [
+      -65.72,
+      124.7,
+      0
+     ]
+    },
+    {
+     "kind": "toy_doll",
+     "pos_unity": [
+      63.8,
+      0,
+      -129.4
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C07",
+     "pos_source": [
+      -63.8,
+      129.4,
+      0
+     ]
+    }
+   ],
+   "signs": [],
+   "stains": [],
+   "billboards": []
+  },
+  "C08": {
+   "id": "C08",
+   "placed": [
+    {
+     "kind": "junction_box",
+     "pos_unity": [
+      108.2,
+      0,
+      -149.6
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C08",
+     "pos_source": [
+      -108.2,
+      149.6,
+      0
+     ]
+    },
+    {
+     "kind": "pipe_cluster",
+     "pos_unity": [
+      109.4,
+      0.18,
+      -148.7
+     ],
+     "rot_y": -0.0,
+     "scale": 0.8,
+     "collider": false,
+     "tag": "C08",
+     "pos_source": [
+      -109.4,
+      148.7,
+      0.18
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      110.44,
+      0,
+      -148.8
+     ],
+     "rot_y": -180.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C08",
+     "pos_source": [
+      -110.44,
+      148.8,
+      0
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      106.76,
+      0,
+      -151.35
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C08",
+     "pos_source": [
+      -106.76,
+      151.35,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 9,
+     "edge": "N",
+     "t": 0.38,
+     "z": 3.0,
+     "size": [
+      1.3,
+      1.3
+     ]
+    },
+    {
+     "cell": 2,
+     "edge": "S",
+     "t": 0.7,
+     "z": 3.0,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C09": {
+   "id": "C09",
+   "placed": [
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      126.2,
+      0,
+      -102.4
+     ],
+     "rot_y": -90.0,
+     "scale": 0.8,
+     "collider": true,
+     "tag": "C09",
+     "pos_source": [
+      -126.2,
+      102.4,
+      0
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      123.8,
+      0,
+      -105.6
+     ],
+     "rot_y": -270.0,
+     "scale": 0.75,
+     "collider": true,
+     "tag": "C09",
+     "pos_source": [
+      -123.8,
+      105.6,
+      0
+     ]
+    },
+    {
+     "kind": "toy_parts",
+     "pos_unity": [
+      126.35,
+      0,
+      -104.96
+     ],
+     "rot_y": -90.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C09",
+     "pos_source": [
+      -126.35,
+      104.96,
+      0
+     ]
+    },
+    {
+     "kind": "pallet_stack",
+     "pos_unity": [
+      123.95,
+      0,
+      -102.8
+     ],
+     "rot_y": -270.0,
+     "scale": 0.75,
+     "collider": true,
+     "tag": "C09",
+     "pos_source": [
+      -123.95,
+      102.8,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 10,
+     "edge": "W",
+     "t": 0.5,
+     "z": 3.0,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 0,
+     "edge": "E",
+     "t": 0.5,
+     "z": 3.1,
+     "size": [
+      1.4,
+      1.1
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C10": {
+   "id": "C10",
+   "placed": [
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      167.8,
+      0,
+      -77.3
+     ],
+     "rot_y": -0.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C10",
+     "pos_source": [
+      -167.8,
+      77.3,
+      0
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      170.6,
+      0,
+      -74.75
+     ],
+     "rot_y": -180.0,
+     "scale": 0.75,
+     "collider": true,
+     "tag": "C10",
+     "pos_source": [
+      -170.6,
+      74.75,
+      0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      170.2,
+      0,
+      -77.2
+     ],
+     "rot_y": -0.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C10",
+     "pos_source": [
+      -170.2,
+      77.2,
+      0
+     ]
+    },
+    {
+     "kind": "pallet_stack",
+     "pos_unity": [
+      167.55,
+      0,
+      -74.95
+     ],
+     "rot_y": -180.0,
+     "scale": 0.75,
+     "collider": true,
+     "tag": "C10",
+     "pos_source": [
+      -167.55,
+      74.95,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 10,
+     "edge": "N",
+     "t": 0.45,
+     "z": 3.1,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 0,
+     "edge": "S",
+     "t": 0.5,
+     "z": 3.1,
+     "size": [
+      1.4,
+      1.1
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C11": {
+   "id": "C11",
+   "placed": [
+    {
+     "kind": "toy_doll",
+     "pos_unity": [
+      189.8,
+      0,
+      -101.4
+     ],
+     "rot_y": -0.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C11",
+     "pos_source": [
+      -189.8,
+      101.4,
+      0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      190.32,
+      0,
+      -96.5
+     ],
+     "rot_y": -180.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C11",
+     "pos_source": [
+      -190.32,
+      96.5,
+      0
+     ]
+    },
+    {
+     "kind": "toy_parts",
+     "pos_unity": [
+      188.4,
+      0,
+      -101.35
+     ],
+     "rot_y": -0.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C11",
+     "pos_source": [
+      -188.4,
+      101.35,
+      0
+     ]
+    },
+    {
+     "kind": "emergency_light",
+     "pos_unity": [
+      189.6,
+      0,
+      -97.1
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C11",
+     "pos_source": [
+      -189.6,
+      97.1,
+      0
+     ]
+    }
+   ],
+   "signs": [],
+   "stains": [],
+   "billboards": []
+  },
+  "S02": {
+   "id": "S02",
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "pos_unity": [
+      128.6,
+      0.0,
+      -43.6
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S02",
+     "pos_source": [
+      -128.6,
+      43.6,
+      0.0
+     ]
+    },
+    {
+     "kind": "pallet_stack",
+     "pos_unity": [
+      135.7,
+      0,
+      -42.2
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S02",
+     "pos_source": [
+      -135.7,
+      42.2,
+      0
+     ]
+    },
+    {
+     "kind": "pallet_stack",
+     "pos_unity": [
+      122.3,
+      0,
+      -47.8
+     ],
+     "rot_y": -270.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S02",
+     "pos_source": [
+      -122.3,
+      47.8,
+      0
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      133.8,
+      0,
+      -50.9
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": true,
+     "tag": "S02",
+     "pos_source": [
+      -133.8,
+      50.9,
+      0
+     ]
+    },
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      125.8,
+      0,
+      -50.9
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S02",
+     "pos_source": [
+      -125.8,
+      50.9,
+      0
+     ]
+    },
+    {
+     "kind": "teddy_bear",
+     "pos_unity": [
+      130.8,
+      0.0,
+      -43.6
+     ],
+     "rot_y": -70.0,
+     "scale": 1.1,
+     "collider": false,
+     "tag": "S02",
+     "pos_source": [
+      -130.8,
+      43.6,
+      0.0
+     ]
+    },
+    {
+     "kind": "toy_doll",
+     "pos_unity": [
+      127.0,
+      0.0,
+      -43.2
+     ],
+     "rot_y": -140.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S02",
+     "pos_source": [
+      -127.0,
+      43.2,
+      0.0
+     ]
+    },
+    {
+     "kind": "toy_parts",
+     "pos_unity": [
+      129.0,
+      0.0,
+      -42.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.3,
+     "collider": false,
+     "tag": "S02",
+     "pos_source": [
+      -129.0,
+      42.2,
+      0.0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      133.0,
+      0,
+      -39.2
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S02",
+     "pos_source": [
+      -133.0,
+      39.2,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 0,
+     "edge": "N",
+     "t": 0.419,
+     "z": 3.0,
+     "size": [
+      1.7,
+      1.4
+     ]
+    },
+    {
+     "cell": 10,
+     "edge": "S",
+     "t": 0.65,
+     "z": 2.8,
+     "size": [
+      1.1,
+      1.1
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "E",
+     "t": 0.5,
+     "z": 2.8,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C12": {
+   "id": "C12",
+   "placed": [
+    {
+     "kind": "emergency_light",
+     "pos_unity": [
+      236.6,
+      -1.0,
+      -126.81
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C12",
+     "pos_source": [
+      -236.6,
+      126.81,
+      -1.0
+     ]
+    },
+    {
+     "kind": "emergency_light",
+     "pos_unity": [
+      228.2,
+      -2.0,
+      -107.19
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C12",
+     "pos_source": [
+      -228.2,
+      107.19,
+      -2.0
+     ]
+    },
+    {
+     "kind": "junction_box",
+     "pos_unity": [
+      231.8,
+      0.0,
+      -126.81
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C12",
+     "pos_source": [
+      -231.8,
+      126.81,
+      0.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 2,
+     "edge": "N",
+     "t": 0.35,
+     "z": -2.5,
+     "size": [
+      1.3,
+      1.3
+     ]
+    },
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.68,
+     "z": -3.0,
+     "size": [
+      1.4,
+      1.4
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C13": {
+   "id": "C13",
+   "placed": [
+    {
+     "kind": "pipe_cluster",
+     "pos_unity": [
+      268.3,
+      -8.82,
+      -140.0
+     ],
+     "rot_y": -90.0,
+     "scale": 0.8,
+     "collider": false,
+     "tag": "C13",
+     "pos_source": [
+      -268.3,
+      140.0,
+      -8.82
+     ]
+    },
+    {
+     "kind": "junction_box",
+     "pos_unity": [
+      267.32,
+      -9,
+      -141.7
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C13",
+     "pos_source": [
+      -267.32,
+      141.7,
+      -9
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      267.0,
+      -9.0,
+      -140.4
+     ],
+     "rot_y": -0.0,
+     "scale": 1.3,
+     "collider": false,
+     "tag": "C13",
+     "pos_source": [
+      -267.0,
+      140.4,
+      -9.0
+     ]
+    }
+   ],
+   "signs": [],
+   "stains": [],
+   "billboards": []
+  },
+  "C14": {
+   "id": "C14",
+   "placed": [
+    {
+     "kind": "pressure_gauge",
+     "pos_unity": [
+      305.47,
+      -9,
+      -163.22
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": true,
+     "tag": "C14",
+     "pos_source": [
+      -305.47,
+      163.22,
+      -9
+     ]
+    },
+    {
+     "kind": "valve_manifold",
+     "pos_unity": [
+      306.1,
+      -9,
+      -160.85
+     ],
+     "rot_y": -180.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C14",
+     "pos_source": [
+      -306.1,
+      160.85,
+      -9
+     ]
+    },
+    {
+     "kind": "pipe_cluster",
+     "pos_unity": [
+      307.4,
+      -8.82,
+      -163.3
+     ],
+     "rot_y": -0.0,
+     "scale": 0.8,
+     "collider": false,
+     "tag": "C14",
+     "pos_source": [
+      -307.4,
+      163.3,
+      -8.82
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      307.0,
+      -9.0,
+      -162.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.5,
+     "collider": false,
+     "tag": "C14",
+     "pos_source": [
+      -307.0,
+      162.2,
+      -9.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.38,
+     "z": -5.9,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 2,
+     "edge": "S",
+     "t": 0.42,
+     "z": -5.9,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C15": {
+   "id": "C15",
+   "placed": [
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      333.0,
+      -9.0,
+      -138.3
+     ],
+     "rot_y": -0.0,
+     "scale": 1.5,
+     "collider": false,
+     "tag": "C15",
+     "pos_source": [
+      -333.0,
+      138.3,
+      -9.0
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      333.0,
+      -9.0,
+      -136.8
+     ],
+     "rot_y": -0.0,
+     "scale": 1.1,
+     "collider": false,
+     "tag": "C15",
+     "pos_source": [
+      -333.0,
+      136.8,
+      -9.0
+     ]
+    },
+    {
+     "kind": "pipe_cluster",
+     "pos_unity": [
+      334.3,
+      -8.82,
+      -138.0
+     ],
+     "rot_y": -90.0,
+     "scale": 0.8,
+     "collider": false,
+     "tag": "C15",
+     "pos_source": [
+      -334.3,
+      138.0,
+      -8.82
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      334.2,
+      -9,
+      -140.64
+     ],
+     "rot_y": -90.0,
+     "scale": 0.7,
+     "collider": true,
+     "tag": "C15",
+     "pos_source": [
+      -334.2,
+      140.64,
+      -9
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "W",
+     "t": 0.4,
+     "z": -5.8,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 7,
+     "edge": "E",
+     "t": 0.62,
+     "z": -5.8,
+     "size": [
+      1.1,
+      0.8
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C16": {
+   "id": "C16",
+   "placed": [
+    {
+     "kind": "pipe_cluster",
+     "pos_unity": [
+      379.0,
+      -8.82,
+      -119.3
+     ],
+     "rot_y": -0.0,
+     "scale": 0.8,
+     "collider": false,
+     "tag": "C16",
+     "pos_source": [
+      -379.0,
+      119.3,
+      -8.82
+     ]
+    },
+    {
+     "kind": "valve_manifold",
+     "pos_unity": [
+      378.1,
+      -9,
+      -119.18
+     ],
+     "rot_y": -0.0,
+     "scale": 0.8,
+     "collider": true,
+     "tag": "C16",
+     "pos_source": [
+      -378.1,
+      119.18,
+      -9
+     ]
+    },
+    {
+     "kind": "toy_parts",
+     "pos_unity": [
+      379.8,
+      -9,
+      -116.65
+     ],
+     "rot_y": -180.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C16",
+     "pos_source": [
+      -379.8,
+      116.65,
+      -9
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      379.0,
+      -9.0,
+      -118.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.6,
+     "collider": false,
+     "tag": "C16",
+     "pos_source": [
+      -379.0,
+      118.2,
+      -9.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.38,
+     "z": -6.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.58,
+     "z": -6.0,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "ELEV": {
+   "id": "ELEV",
+   "placed": [
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      392.0,
+      -5.88,
+      -114.8
+     ],
+     "rot_y": -0.0,
+     "scale": 1.4,
+     "collider": false,
+     "tag": "ELEV",
+     "pos_source": [
+      -392.0,
+      114.8,
+      -5.88
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 2,
+     "edge": "N",
+     "t": 0.5,
+     "z": -17.0,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.5,
+     "z": -11.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "PELEV": {
+   "id": "PELEV",
+   "placed": [
+    {
+     "kind": "warning_board",
+     "pos_unity": [
+      397.93,
+      -21,
+      -120.65
+     ],
+     "rot_y": -0.0,
+     "scale": 0.75,
+     "collider": true,
+     "tag": "PELEV",
+     "pos_source": [
+      -397.93,
+      120.65,
+      -21
+     ]
+    },
+    {
+     "kind": "cardboard_box",
+     "pos_unity": [
+      397.88,
+      -21,
+      -114.8
+     ],
+     "rot_y": -180.0,
+     "scale": 0.7,
+     "collider": true,
+     "tag": "PELEV",
+     "pos_source": [
+      -397.88,
+      114.8,
+      -21
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      397.0,
+      -21.0,
+      -118.4
+     ],
+     "rot_y": -0.0,
+     "scale": 1.3,
+     "collider": false,
+     "tag": "PELEV",
+     "pos_source": [
+      -397.0,
+      118.4,
+      -21.0
+     ]
+    },
+    {
+     "kind": "emergency_light",
+     "pos_unity": [
+      397.6,
+      -21,
+      -119.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "PELEV",
+     "pos_source": [
+      -397.6,
+      119.2,
+      -21
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 1,
+     "edge": "S",
+     "t": 0.55,
+     "z": -18.1,
+     "size": [
+      1.1,
+      0.8
+     ]
+    },
+    {
+     "cell": 7,
+     "edge": "N",
+     "t": 0.45,
+     "z": -18.1,
+     "size": [
+      1.1,
+      0.8
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C18": {
+   "id": "C18",
+   "placed": [
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      454.0,
+      -21,
+      -121.2
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C18",
+     "pos_source": [
+      -454.0,
+      121.2,
+      -21
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      449.8,
+      -21,
+      -118.85
+     ],
+     "rot_y": -180.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C18",
+     "pos_source": [
+      -449.8,
+      118.85,
+      -21
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      449.8,
+      -21,
+      -121.35
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C18",
+     "pos_source": [
+      -449.8,
+      121.35,
+      -21
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 0,
+     "edge": "N",
+     "t": 0.5,
+     "z": -18.0,
+     "size": [
+      1.4,
+      1.1
+     ]
+    },
+    {
+     "cell": 7,
+     "edge": "S",
+     "t": 0.42,
+     "z": -18.0,
+     "size": [
+      1.1,
+      0.8
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "S03": {
+   "id": "S03",
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "pos_unity": [
+      350.4,
+      -9.0,
+      -96.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -350.4,
+      96.0,
+      -9.0
+     ]
+    },
+    {
+     "kind": "shrine_lamp",
+     "pos_unity": [
+      354.0,
+      -9.0,
+      -95.8
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -354.0,
+      95.8,
+      -9.0
+     ]
+    },
+    {
+     "kind": "shrine_lamp",
+     "pos_unity": [
+      352.0,
+      -9.0,
+      -96.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -352.0,
+      96.2,
+      -9.0
+     ]
+    },
+    {
+     "kind": "shrine_lamp",
+     "pos_unity": [
+      350.0,
+      -9.0,
+      -95.8
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -350.0,
+      95.8,
+      -9.0
+     ]
+    },
+    {
+     "kind": "pressure_gauge",
+     "pos_unity": [
+      348.08,
+      -9,
+      -102.8
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": true,
+     "tag": "S03",
+     "pos_source": [
+      -348.08,
+      102.8,
+      -9
+     ]
+    },
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      357.9,
+      -9,
+      -93.2
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -357.9,
+      93.2,
+      -9
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      346.2,
+      -9,
+      -92.3
+     ],
+     "rot_y": -270.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S03",
+     "pos_source": [
+      -346.2,
+      92.3,
+      -9
+     ]
+    },
+    {
+     "kind": "teddy_bear",
+     "pos_unity": [
+      352.0,
+      -9.0,
+      -94.6
+     ],
+     "rot_y": -0.0,
+     "scale": 1.1,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -352.0,
+      94.6,
+      -9.0
+     ]
+    },
+    {
+     "kind": "toy_parts",
+     "pos_unity": [
+      353.6,
+      -9.0,
+      -92.8
+     ],
+     "rot_y": -0.0,
+     "scale": 1.1,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -353.6,
+      92.8,
+      -9.0
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      350.4,
+      -9.0,
+      -92.6
+     ],
+     "rot_y": -0.0,
+     "scale": 1.1,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -350.4,
+      92.6,
+      -9.0
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      349.2,
+      -9.0,
+      -92.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.8,
+     "collider": false,
+     "tag": "S03",
+     "pos_source": [
+      -349.2,
+      92.0,
+      -9.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 11,
+     "edge": "N",
+     "t": 0.35,
+     "z": -6.2,
+     "size": [
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "N",
+     "t": 0.407,
+     "z": -7.65,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 15,
+     "edge": "S",
+     "t": 0.7,
+     "z": -6.2,
+     "size": [
+      1.0,
+      1.2
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C19": {
+   "id": "C19",
+   "placed": [
+    {
+     "kind": "lab_glassware",
+     "pos_unity": [
+      489.2,
+      -21,
+      -145.35
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C19",
+     "pos_source": [
+      -489.2,
+      145.35,
+      -21
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      490.64,
+      -21,
+      -140.65
+     ],
+     "rot_y": -180.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C19",
+     "pos_source": [
+      -490.64,
+      140.65,
+      -21
+     ]
+    },
+    {
+     "kind": "junction_box",
+     "pos_unity": [
+      490.72,
+      -21,
+      -143.6
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C19",
+     "pos_source": [
+      -490.72,
+      143.6,
+      -21
+     ]
+    }
+   ],
+   "signs": [],
+   "stains": [],
+   "billboards": []
+  },
+  "C20": {
+   "id": "C20",
+   "placed": [
+    {
+     "kind": "emergency_light",
+     "pos_unity": [
+      516.0,
+      -21,
+      -163.8
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C20",
+     "pos_source": [
+      -516.0,
+      163.8,
+      -21
+     ]
+    },
+    {
+     "kind": "warning_board",
+     "pos_unity": [
+      514.56,
+      -21,
+      -163.78
+     ],
+     "rot_y": -180.0,
+     "scale": 0.75,
+     "collider": true,
+     "tag": "C20",
+     "pos_source": [
+      -514.56,
+      163.78,
+      -21
+     ]
+    },
+    {
+     "kind": "lab_glassware",
+     "pos_unity": [
+      517.28,
+      -21,
+      -166.35
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C20",
+     "pos_source": [
+      -517.28,
+      166.35,
+      -21
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      516.0,
+      -21.0,
+      -165.4
+     ],
+     "rot_y": -0.0,
+     "scale": 1.2,
+     "collider": false,
+     "tag": "C20",
+     "pos_source": [
+      -516.0,
+      165.4,
+      -21.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 13,
+     "edge": "N",
+     "t": 0.45,
+     "z": -18.0,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.4,
+     "z": -18.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C21": {
+   "id": "C21",
+   "placed": [
+    {
+     "kind": "iv_stand",
+     "pos_unity": [
+      539.2,
+      -21,
+      -146.2
+     ],
+     "rot_y": -90.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C21",
+     "pos_source": [
+      -539.2,
+      146.2,
+      -21
+     ]
+    },
+    {
+     "kind": "lab_glassware",
+     "pos_unity": [
+      536.65,
+      -21,
+      -148.8
+     ],
+     "rot_y": -270.0,
+     "scale": 0.85,
+     "collider": false,
+     "tag": "C21",
+     "pos_source": [
+      -536.65,
+      148.8,
+      -21
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      539.35,
+      -21,
+      -149.0
+     ],
+     "rot_y": -90.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C21",
+     "pos_source": [
+      -539.35,
+      149.0,
+      -21
+     ]
+    },
+    {
+     "kind": "fire_extinguisher",
+     "pos_unity": [
+      537.0,
+      -21,
+      -145.0
+     ],
+     "rot_y": -270.0,
+     "scale": 0.9,
+     "collider": true,
+     "tag": "C21",
+     "pos_source": [
+      -537.0,
+      145.0,
+      -21
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 7,
+     "edge": "W",
+     "t": 0.55,
+     "z": -17.8,
+     "size": [
+      1.1,
+      0.8
+     ]
+    },
+    {
+     "cell": 15,
+     "edge": "E",
+     "t": 0.42,
+     "z": -17.8,
+     "size": [
+      1.0,
+      1.2
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C22": {
+   "id": "C22",
+   "placed": [
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      575.2,
+      -21,
+      -127.2
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "C22",
+     "pos_source": [
+      -575.2,
+      127.2,
+      -21
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      572.4,
+      -21,
+      -124.85
+     ],
+     "rot_y": -180.0,
+     "scale": 0.85,
+     "collider": true,
+     "tag": "C22",
+     "pos_source": [
+      -572.4,
+      124.85,
+      -21
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      572.0,
+      -21,
+      -127.35
+     ],
+     "rot_y": -0.0,
+     "scale": 0.95,
+     "collider": false,
+     "tag": "C22",
+     "pos_source": [
+      -572.0,
+      127.35,
+      -21
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      574.0,
+      -16.58,
+      -126.3
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C22",
+     "pos_source": [
+      -574.0,
+      126.3,
+      -16.58
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 14,
+     "edge": "N",
+     "t": 0.5,
+     "z": -17.9,
+     "size": [
+      1.4,
+      1.1
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.4,
+     "z": -17.9,
+     "size": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "C23": {
+   "id": "C23",
+   "placed": [
+    {
+     "kind": "junction_box",
+     "pos_unity": [
+      595.56,
+      -21,
+      -142.3
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C23",
+     "pos_source": [
+      -595.56,
+      142.3,
+      -21
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      594.7,
+      -16.58,
+      -146.6
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "C23",
+     "pos_source": [
+      -594.7,
+      146.6,
+      -16.58
+     ]
+    },
+    {
+     "kind": "pipe_cluster",
+     "pos_unity": [
+      593.7,
+      -20.82,
+      -144.2
+     ],
+     "rot_y": -90.0,
+     "scale": 0.8,
+     "collider": false,
+     "tag": "C23",
+     "pos_source": [
+      -593.7,
+      144.2,
+      -20.82
+     ]
+    }
+   ],
+   "signs": [],
+   "stains": [],
+   "billboards": []
+  },
+  "S04": {
+   "id": "S04",
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "pos_unity": [
+      501.0,
+      -21.0,
+      -97.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S04",
+     "pos_source": [
+      -501.0,
+      97.0,
+      -21.0
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      506.1,
+      -21,
+      -93.4
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S04",
+     "pos_source": [
+      -506.1,
+      93.4,
+      -21
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      506.1,
+      -21,
+      -99.16
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S04",
+     "pos_source": [
+      -506.1,
+      99.16,
+      -21
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      495.9,
+      -21,
+      -98.8
+     ],
+     "rot_y": -270.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S04",
+     "pos_source": [
+      -495.9,
+      98.8,
+      -21
+     ]
+    },
+    {
+     "kind": "lab_console",
+     "pos_unity": [
+      499.56,
+      -21,
+      -89.3
+     ],
+     "rot_y": -180.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S04",
+     "pos_source": [
+      -499.56,
+      89.3,
+      -21
+     ]
+    },
+    {
+     "kind": "experiment_container_blue",
+     "pos_unity": [
+      504.12,
+      -21,
+      -104.6
+     ],
+     "rot_y": -0.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S04",
+     "pos_source": [
+      -504.12,
+      104.6,
+      -21
+     ]
+    },
+    {
+     "kind": "lab_glassware",
+     "pos_unity": [
+      503.4,
+      -21.0,
+      -95.6
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S04",
+     "pos_source": [
+      -503.4,
+      95.6,
+      -21.0
+     ]
+    },
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      498.36,
+      -21,
+      -104.85
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S04",
+     "pos_source": [
+      -498.36,
+      104.85,
+      -21
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      499.6,
+      -21.0,
+      -98.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.2,
+     "collider": false,
+     "tag": "S04",
+     "pos_source": [
+      -499.6,
+      98.2,
+      -21.0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      496.1,
+      -21,
+      -92.5
+     ],
+     "rot_y": -270.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S04",
+     "pos_source": [
+      -496.1,
+      92.5,
+      -21
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      501.0,
+      -17.58,
+      -97.9
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "S04",
+     "pos_source": [
+      -501.0,
+      97.9,
+      -17.58
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 13,
+     "edge": "N",
+     "t": 0.608,
+     "z": -18.1,
+     "size": [
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "N",
+     "t": 0.82,
+     "z": -18.3,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 14,
+     "edge": "S",
+     "t": 0.2,
+     "z": -18.3,
+     "size": [
+      1.1,
+      0.9
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "S05": {
+   "id": "S05",
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "pos_unity": [
+      562.0,
+      -21.0,
+      -101.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S05",
+     "pos_source": [
+      -562.0,
+      101.2,
+      -21.0
+     ]
+    },
+    {
+     "kind": "memory_archive",
+     "pos_unity": [
+      558.16,
+      -21,
+      -108.2
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S05",
+     "pos_source": [
+      -558.16,
+      108.2,
+      -21
+     ]
+    },
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      568.7,
+      -21,
+      -91.8
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S05",
+     "pos_source": [
+      -568.7,
+      91.8,
+      -21
+     ]
+    },
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      568.7,
+      -21,
+      -95.7
+     ],
+     "rot_y": -90.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "S05",
+     "pos_source": [
+      -568.7,
+      95.7,
+      -21
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      555.2,
+      -21,
+      -91.8
+     ],
+     "rot_y": -270.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S05",
+     "pos_source": [
+      -555.2,
+      91.8,
+      -21
+     ]
+    },
+    {
+     "kind": "filing_cabinet",
+     "pos_unity": [
+      555.2,
+      -21,
+      -96.48
+     ],
+     "rot_y": -270.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S05",
+     "pos_source": [
+      -555.2,
+      96.48,
+      -21
+     ]
+    },
+    {
+     "kind": "experiment_container_blue",
+     "pos_unity": [
+      565.2,
+      -21,
+      -85.6
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S05",
+     "pos_source": [
+      -565.2,
+      85.6,
+      -21
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      562.0,
+      -21.0,
+      -95.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.3,
+     "collider": false,
+     "tag": "S05",
+     "pos_source": [
+      -562.0,
+      95.0,
+      -21.0
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      559.12,
+      -21,
+      -85.4
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S05",
+     "pos_source": [
+      -559.12,
+      85.4,
+      -21
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      561.0,
+      -17.08,
+      -97.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S05",
+     "pos_source": [
+      -561.0,
+      97.0,
+      -17.08
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      564.0,
+      -17.08,
+      -102.72
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "S05",
+     "pos_source": [
+      -564.0,
+      102.72,
+      -17.08
+     ]
+    },
+    {
+     "kind": "puddle",
+     "pos_unity": [
+      560.0,
+      -21.0,
+      -99.0
+     ],
+     "rot_y": -0.0,
+     "scale": 1.5,
+     "collider": false,
+     "tag": "S05",
+     "pos_source": [
+      -560.0,
+      99.0,
+      -21.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 14,
+     "edge": "N",
+     "t": 0.22,
+     "z": -17.8,
+     "size": [
+      1.6,
+      1.3
+     ]
+    },
+    {
+     "cell": 13,
+     "edge": "S",
+     "t": 0.62,
+     "z": -18.0,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "E",
+     "t": 0.7,
+     "z": -18.0,
+     "size": [
+      1.1,
+      1.1
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  },
+  "S06": {
+   "id": "S06",
+   "placed": [
+    {
+     "kind": "hidden_document",
+     "pos_unity": [
+      571.2,
+      -21.0,
+      -147.4
+     ],
+     "rot_y": -0.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S06",
+     "pos_source": [
+      -571.2,
+      147.4,
+      -21.0
+     ]
+    },
+    {
+     "kind": "switchboard",
+     "pos_unity": [
+      569.6,
+      -21,
+      -150.8
+     ],
+     "rot_y": -0.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S06",
+     "pos_source": [
+      -569.6,
+      150.8,
+      -21
+     ]
+    },
+    {
+     "kind": "machine_console",
+     "pos_unity": [
+      574.4,
+      -21,
+      -143.2
+     ],
+     "rot_y": -180.0,
+     "scale": 0.95,
+     "collider": true,
+     "tag": "S06",
+     "pos_source": [
+      -574.4,
+      143.2,
+      -21
+     ]
+    },
+    {
+     "kind": "archive_box",
+     "pos_unity": [
+      577.0,
+      -21,
+      -146.0
+     ],
+     "rot_y": -90.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S06",
+     "pos_source": [
+      -577.0,
+      146.0,
+      -21
+     ]
+    },
+    {
+     "kind": "broken_chair",
+     "pos_unity": [
+      570.4,
+      -21.0,
+      -146.0
+     ],
+     "rot_y": -60.0,
+     "scale": 1.0,
+     "collider": true,
+     "tag": "S06",
+     "pos_source": [
+      -570.4,
+      146.0,
+      -21.0
+     ]
+    },
+    {
+     "kind": "paper_scatter",
+     "pos_unity": [
+      573.4,
+      -21.0,
+      -145.8
+     ],
+     "rot_y": -0.0,
+     "scale": 1.1,
+     "collider": false,
+     "tag": "S06",
+     "pos_source": [
+      -573.4,
+      145.8,
+      -21.0
+     ]
+    },
+    {
+     "kind": "shrine_lamp",
+     "pos_unity": [
+      574.2,
+      -21.0,
+      -148.6
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "S06",
+     "pos_source": [
+      -574.2,
+      148.6,
+      -21.0
+     ]
+    },
+    {
+     "kind": "hanging_cables",
+     "pos_unity": [
+      572.0,
+      -17.08,
+      -147.0
+     ],
+     "rot_y": -0.0,
+     "scale": 0.9,
+     "collider": false,
+     "tag": "S06",
+     "pos_source": [
+      -572.0,
+      147.0,
+      -17.08
+     ]
+    },
+    {
+     "kind": "fire_extinguisher",
+     "pos_unity": [
+      569.36,
+      -20.0,
+      -151.81
+     ],
+     "rot_y": -180.0,
+     "scale": 1.0,
+     "collider": false,
+     "tag": "S06",
+     "pos_source": [
+      -569.36,
+      151.81,
+      -20.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "cell": 12,
+     "edge": "N",
+     "t": 0.3,
+     "z": -18.2,
+     "size": [
+      1.2,
+      1.2
+     ]
+    },
+    {
+     "cell": 3,
+     "edge": "S",
+     "t": 0.68,
+     "z": -18.3,
+     "size": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "cell": 14,
+     "edge": "E",
+     "t": 0.55,
+     "z": -18.3,
+     "size": [
+      1.1,
+      0.9
+     ]
+    }
+   ],
+   "stains": [],
+   "billboards": []
+  }
+ }
+}

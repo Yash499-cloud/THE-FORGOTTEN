@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_glass_partition.fbx",
+ "output": "/content/tf_out/glb/SMU_glass_partition.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 84,
+ "vertices": 56,
+ "materials": [
+  "U_steel_white",
+  "U_glass_dirty",
+  "U_steel"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  18.75,
+  9.915,
+  -0.0
+ ],
+ "bounds_max": [
+  21.25,
+  10.06,
+  2.6
+ ],
+ "nodes": [
+  {
+   "name": "SMU_glass_partition",
+   "tris": 84,
+   "materials": [
+    "U_steel_white",
+    "U_glass_dirty",
+    "U_steel"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  2.5,
+  0.145,
+  2.6
+ ],
+ "glb_bytes": 8840
+}

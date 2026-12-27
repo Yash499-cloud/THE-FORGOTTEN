@@ -1,0 +1,800 @@
+{
+ "project": "THE FORGOTTEN",
+ "generated": "2026-12-23",
+ "note": "Reference manifest only. Puzzle objects are physical set-dressing inside the area FBX; no gameplay logic, triggers or inventory code exists. FBX object names were verified by scanning the Unity project FBX files.",
+ "counts": {
+  "puzzles": 8,
+  "puzzle_locations": 9,
+  "secret_rooms": 6,
+  "hidden_documents": 6
+ },
+ "puzzles": [
+  {
+   "id": "PZ01",
+   "name": "Colour-Coded Security Access",
+   "scene": "Puzzle_PZ01_Colour_Coded_Security_Access",
+   "preview": [
+    "PZ01_Colour_Coded_Security_Access.png"
+   ],
+   "locations": [
+    {
+     "area": "A03",
+     "area_name": "Security Checkpoint",
+     "role": "Puzzle setup",
+     "area_scene": "Area_A03_Security_Checkpoint",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A03_Checkpoint_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      36.25,
+      46.25,
+      0.4
+     ],
+     "required": [
+      {
+       "kind": "access_panel",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A03_access_panel_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_access_panel",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_sequence",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A03_clue_board_sequence_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_sequence",
+       "interactive": true,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "PZ02",
+   "name": "Missing Fuse / Reception Bus",
+   "scene": "Puzzle_PZ02_Missing_Fuse_Reception_Bus",
+   "preview": [
+    "PZ02_Missing_Fuse___Reception_Bus.png"
+   ],
+   "locations": [
+    {
+     "area": "A05",
+     "area_name": "Main Reception",
+     "role": "Puzzle setup",
+     "area_scene": "Area_A05_Main_Reception",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A05_Reception_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -9.0,
+      75.47,
+      0.4
+     ],
+     "required": [
+      {
+       "kind": "fuse_panel",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A05_fuse_panel_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_fuse_panel",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "fuse_item",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A05_fuse_item_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_fuse_item",
+       "interactive": true,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_sequence",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A05_clue_board_sequence_2"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_sequence",
+       "interactive": true,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "PZ03",
+   "name": "Toy Display Sequence",
+   "scene": "Puzzle_PZ03_Toy_Display_Sequence",
+   "preview": [
+    "PZ03_Toy_Display_Sequence.png"
+   ],
+   "locations": [
+    {
+     "area": "A07",
+     "area_name": "Toy Showroom",
+     "role": "Puzzle setup",
+     "area_scene": "Area_A07_Toy_Showroom",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A07_Showroom_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -67.32,
+      108.8,
+      0.4
+     ],
+     "required": [
+      {
+       "kind": "toy_display",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A07_toy_display_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_toy_display",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_sequence",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A07_clue_board_sequence_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_sequence",
+       "interactive": true,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "PZ04",
+   "name": "Assembly Machine Sequence",
+   "scene": "Puzzle_PZ04_Assembly_Machine_Sequence",
+   "preview": [
+    "PZ04_Assembly_Machine_Sequence.png"
+   ],
+   "locations": [
+    {
+     "area": "A08",
+     "area_name": "Assembly Hall",
+     "role": "Puzzle setup",
+     "area_scene": "Area_A08_Assembly_Hall",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A08_Assembly_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -72.95,
+      151.49,
+      0.4
+     ],
+     "required": [
+      {
+       "kind": "machine_console",
+       "placed_count": 3,
+       "fbx_objects": [
+        "UPG_A08_machine_console_0",
+        "UPG_A08_machine_console_2",
+        "UPG_A08_machine_console_3"
+       ],
+       "fbx_object_count": 3,
+       "asset": "SMU_machine_console",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_sequence",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A08_clue_board_sequence_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_sequence",
+       "interactive": true,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "PZ05",
+   "name": "Symbol and Box Matching",
+   "scene": "Puzzle_PZ05_Symbol_and_Box_Matching",
+   "preview": [
+    "PZ05_Symbol_and_Box_Matching.png"
+   ],
+   "locations": [
+    {
+     "area": "A09",
+     "area_name": "Packaging Hall",
+     "role": "Puzzle setup",
+     "area_scene": "Area_A09_Packaging_Hall",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A09_Packaging_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -125.0,
+      135.65,
+      0.4
+     ],
+     "required": [
+      {
+       "kind": "clue_board_symbols",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A09_clue_board_symbols_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_symbols",
+       "interactive": true,
+       "ok": true
+      },
+      {
+       "kind": "symbol_box_red",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A09_symbol_box_red_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_symbol_box_red",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "symbol_box_blue",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A09_symbol_box_blue_2"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_symbol_box_blue",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "symbol_box_yellow",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A09_symbol_box_yellow_3"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_symbol_box_yellow",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "symbol_box_green",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A09_symbol_box_green_4"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_symbol_box_green",
+       "interactive": false,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "PZ06",
+   "name": "Valve and Pressure Gauge",
+   "scene": "Puzzle_PZ06_Valve_and_Pressure_Gauge",
+   "preview": [
+    "PZ06_Valve_and_Pressure_Gauge.png"
+   ],
+   "locations": [
+    {
+     "area": "A12",
+     "area_name": "Maintenance Workshop",
+     "role": "Puzzle setup",
+     "area_scene": "Area_A12_Maintenance_Workshop",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A12_Workshop_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -204.58,
+      116.08,
+      0.4
+     ],
+     "required": [
+      {
+       "kind": "valve_manifold",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A12_valve_manifold_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_valve_manifold",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "pressure_gauge",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A12_pressure_gauge_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_pressure_gauge",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_gauges",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A12_clue_board_gauges_2"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_gauges",
+       "interactive": true,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "PZ07",
+   "name": "Power Switch Arrangement",
+   "scene": "Puzzle_PZ07_Power_Switch_Arrangement",
+   "preview": [
+    "PZ07_Power_Switch_Arrangement.png"
+   ],
+   "locations": [
+    {
+     "area": "A13",
+     "area_name": "Power Station",
+     "role": "Puzzle setup",
+     "area_scene": "Area_A13_Power_Station",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A13_Power_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -269.5,
+      116.6,
+      -8.6
+     ],
+     "required": [
+      {
+       "kind": "switchboard",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A13_switchboard_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_switchboard",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_switches",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A13_clue_board_switches_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_switches",
+       "interactive": true,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "PZ08",
+   "name": "Experiment ID and Archive Access",
+   "scene": "Puzzle_PZ08_Experiment_ID_and_Archive_Access",
+   "preview": [
+    "PZ08_A19_Experiment_identification.png"
+   ],
+   "locations": [
+    {
+     "area": "A19",
+     "area_name": "Research Wing",
+     "role": "Experiment identification",
+     "area_scene": "Area_A19_Research_Wing",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A19_Research_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -482.47,
+      124.86,
+      -20.6
+     ],
+     "required": [
+      {
+       "kind": "lab_console",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A19_lab_console_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_lab_console",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_experiment",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A19_clue_board_experiment_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_experiment",
+       "interactive": true,
+       "ok": true
+      },
+      {
+       "kind": "experiment_container",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A19_experiment_container_2"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_experiment_container",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "experiment_container_blue",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A19_experiment_container_blue_3"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_experiment_container_blue",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "experiment_container_red",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A19_experiment_container_red_4"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_experiment_container_red",
+       "interactive": false,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "area": "A22",
+     "area_name": "Memory Archive",
+     "role": "Memory archive access",
+     "area_scene": "Area_A22_Memory_Archive",
+     "fbx": "Assets/THE_FORGOTTEN/Environment/Architecture/A22_Archive_upgraded.fbx",
+     "puzzle_focus_source_m": [
+      -548.73,
+      126.6,
+      -20.6
+     ],
+     "required": [
+      {
+       "kind": "memory_archive",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A22_memory_archive_0"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_memory_archive",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "lab_console",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A22_lab_console_1"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_lab_console",
+       "interactive": false,
+       "ok": true
+      },
+      {
+       "kind": "clue_board_experiment",
+       "placed_count": 1,
+       "fbx_objects": [
+        "UPG_A22_clue_board_experiment_2"
+       ],
+       "fbx_object_count": 1,
+       "asset": "SMU_clue_board_experiment",
+       "interactive": true,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "checks": {},
+   "ok": true
+  }
+ ],
+ "secret_rooms": [
+  {
+   "id": "S01",
+   "name": "Office Storage Room",
+   "parent_area": "A06",
+   "parent_area_name": "Office Wing",
+   "chapter": 1,
+   "scene": "Secret_S01_Office_Storage_Room",
+   "theme": "Whistleblower's filing cache",
+   "story": "A dusty filing cache with a hidden memo and shift evidence under a single cold inspection lamp.",
+   "preview": "exports/upgraded/previews/secrets/S01_Office_Storage_Room_interior.png",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S01_Office_Storage_Room_upgraded.fbx",
+   "hidden_document": {
+    "placed_count": 1,
+    "fbx_objects": [
+     "UPG_S01_hidden_document_0"
+    ],
+    "position_source_m": [
+     -33.0,
+     124.0,
+     0.0
+    ],
+    "position_unity": [
+     33.0,
+     0.0,
+     -124.0
+    ],
+    "focal_source_m": [
+     -33.0,
+     124.0,
+     0.25
+    ]
+   },
+   "portal": {
+    "id": "P48",
+    "kind": "hidden",
+    "from": "A06",
+    "to": "S01"
+   },
+   "lights": 2,
+   "props_placed": 8,
+   "parent_connected": true,
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "S02",
+   "name": "Warehouse Vault",
+   "parent_area": "A10",
+   "parent_area_name": "Main Warehouse",
+   "chapter": 2,
+   "scene": "Secret_S02_Warehouse_Vault",
+   "theme": "Smuggler's toy vault",
+   "story": "A hidden toy cache: pallets, a lone teddy and a smugglers' manifest under warm amber light.",
+   "preview": "exports/upgraded/previews/secrets/S02_Warehouse_Vault_interior.png",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S02_Warehouse_Vault_upgraded.fbx",
+   "hidden_document": {
+    "placed_count": 1,
+    "fbx_objects": [
+     "UPG_S02_hidden_document_0"
+    ],
+    "position_source_m": [
+     -128.6,
+     43.6,
+     0.0
+    ],
+    "position_unity": [
+     128.6,
+     0.0,
+     -43.6
+    ],
+    "focal_source_m": [
+     -129.0,
+     43.2,
+     0.6
+    ]
+   },
+   "portal": {
+    "id": "P49",
+    "kind": "hidden",
+    "from": "A10",
+    "to": "S02"
+   },
+   "lights": 2,
+   "props_placed": 9,
+   "parent_connected": true,
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "S03",
+   "name": "Tunnel Shrine",
+   "parent_area": "A16",
+   "parent_area_name": "Flooded Tunnels",
+   "chapter": 3,
+   "scene": "Secret_S03_Tunnel_Shrine",
+   "theme": "Maintenance workers' shrine",
+   "story": "Lanterns, a valve gauge and personal offerings make a quiet shrine in the flooded tunnels.",
+   "preview": "exports/upgraded/previews/secrets/S03_Tunnel_Shrine_interior.png",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S03_Tunnel_Shrine_upgraded.fbx",
+   "hidden_document": {
+    "placed_count": 1,
+    "fbx_objects": [
+     "UPG_S03_hidden_document_0"
+    ],
+    "position_source_m": [
+     -350.4,
+     96.0,
+     -9.0
+    ],
+    "position_unity": [
+     350.4,
+     -9.0,
+     -96.0
+    ],
+    "focal_source_m": [
+     -352.0,
+     95.8,
+     -8.5
+    ]
+   },
+   "portal": {
+    "id": "P50",
+    "kind": "hidden",
+    "from": "A16",
+    "to": "S03"
+   },
+   "lights": 2,
+   "props_placed": 11,
+   "parent_connected": true,
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "S04",
+   "name": "Research File Room",
+   "parent_area": "A19",
+   "parent_area_name": "Research Wing",
+   "chapter": 4,
+   "scene": "Secret_S04_Research_File_Room",
+   "theme": "Experiment 07 file room",
+   "story": "A sealed file room with a lab console, specimen container and a hidden experiment report.",
+   "preview": "exports/upgraded/previews/secrets/S04_Research_File_Room_interior.png",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S04_Research_File_Room_upgraded.fbx",
+   "hidden_document": {
+    "placed_count": 1,
+    "fbx_objects": [
+     "UPG_S04_hidden_document_0"
+    ],
+    "position_source_m": [
+     -501.0,
+     97.0,
+     -21.0
+    ],
+    "position_unity": [
+     501.0,
+     -21.0,
+     -97.0
+    ],
+    "focal_source_m": [
+     -501.0,
+     97.5,
+     -20.0
+    ]
+   },
+   "portal": {
+    "id": "P51",
+    "kind": "hidden",
+    "from": "A19",
+    "to": "S04"
+   },
+   "lights": 2,
+   "props_placed": 11,
+   "parent_connected": true,
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "S05",
+   "name": "Archive Vault",
+   "parent_area": "A22",
+   "parent_area_name": "Memory Archive",
+   "chapter": 4,
+   "scene": "Secret_S05_Archive_Vault",
+   "theme": "Memory Archive vault",
+   "story": "Blue glowing memory stacks, archive crates and a restricted backup terminal.",
+   "preview": "exports/upgraded/previews/secrets/S05_Archive_Vault_interior.png",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S05_Archive_Vault_upgraded.fbx",
+   "hidden_document": {
+    "placed_count": 1,
+    "fbx_objects": [
+     "UPG_S05_hidden_document_0"
+    ],
+    "position_source_m": [
+     -562.0,
+     101.2,
+     -21.0
+    ],
+    "position_unity": [
+     562.0,
+     -21.0,
+     -101.2
+    ],
+    "focal_source_m": [
+     -562.0,
+     101.0,
+     -19.5
+    ]
+   },
+   "portal": {
+    "id": "P52",
+    "kind": "hidden",
+    "from": "A22",
+    "to": "S05"
+   },
+   "lights": 2,
+   "props_placed": 12,
+   "parent_connected": true,
+   "checks": {},
+   "ok": true
+  },
+  {
+   "id": "S06",
+   "name": "Core Alcove",
+   "parent_area": "A24",
+   "parent_area_name": "The Core",
+   "chapter": 4,
+   "scene": "Secret_S06_Core_Alcove",
+   "theme": "Core technician's last post",
+   "story": "A cramped control nook with a switchboard, dead console and a final handwritten log.",
+   "preview": "exports/upgraded/previews/secrets/S06_Core_Alcove_interior.png",
+   "fbx": "Assets/THE_FORGOTTEN/Environment/SecretRooms/S06_Core_Alcove_upgraded.fbx",
+   "hidden_document": {
+    "placed_count": 1,
+    "fbx_objects": [
+     "UPG_S06_hidden_document_0"
+    ],
+    "position_source_m": [
+     -571.2,
+     147.4,
+     -21.0
+    ],
+    "position_unity": [
+     571.2,
+     -21.0,
+     -147.4
+    ],
+    "focal_source_m": [
+     -572.0,
+     148.8,
+     -20.0
+    ]
+   },
+   "portal": {
+    "id": "P53",
+    "kind": "hidden",
+    "from": "A24",
+    "to": "S06"
+   },
+   "lights": 2,
+   "props_placed": 9,
+   "parent_connected": true,
+   "checks": {},
+   "ok": true
+  }
+ ]
+}

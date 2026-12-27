@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_tile_D.png" id="1_oqgwb"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_tile_N.png" id="2_kfr1k"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_tile_R.png" id="3_dy05s"]
+
+[resource]
+resource_name = "M_tile"
+albedo_texture = ExtResource("1_oqgwb")
+metallic = 0.15
+roughness = 0.75
+roughness_texture = ExtResource("3_dy05s")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_scale = 1.15
+normal_texture = ExtResource("2_kfr1k")
+texture_filter = 5

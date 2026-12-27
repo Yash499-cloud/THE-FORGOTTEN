@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_fuse_item_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_fuse_item_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 46,
+ "vertices": 32,
+ "materials": [
+  "U_cream",
+  "U_steel",
+  "U_em_amber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  11.875,
+  9.9408,
+  0.065
+ ],
+ "bounds_max": [
+  12.125,
+  10.055,
+  0.1748
+ ],
+ "nodes": [
+  {
+   "name": "SMU_fuse_item_LOD1",
+   "tris": 46,
+   "materials": [
+    "U_cream",
+    "U_steel",
+    "U_em_amber"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.25,
+  0.1142,
+  0.1098
+ ],
+ "glb_bytes": 6916
+}

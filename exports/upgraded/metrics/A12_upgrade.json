@@ -1,0 +1,90 @@
+{
+ "id": "A12",
+ "name": "Maintenance Workshop",
+ "chapter": 2,
+ "style": "workshop",
+ "theme": "Maintenance Workshop - valve and pressure puzzle",
+ "story": "Workers tracked pressure by colour. A three-valve manifold, a large gauge and a gauge clue board remain in the centre of the shop.",
+ "palette": {
+  "band": "dirty_teal",
+  "stripe": "rust_orange",
+  "floor": "dark_grey"
+ },
+ "upgrade_objects": 43,
+ "upgrade_tris": 3608,
+ "base_tris": 5180,
+ "total_tris": 8788,
+ "base_objects": 87,
+ "colliders_added": 8,
+ "collision_tris_added": 96,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_teal",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_wood"
+ ],
+ "material_count": 27,
+ "signs": 4,
+ "placed_count": 18,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 16,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A12_0",
+  "flicker": true,
+  "mood": "Maintenance Workshop - valve and pressure puzzle",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -219.5,
+   103.3,
+   2.25
+  ],
+  "target": [
+   -204.22,
+   116.03,
+   1.27
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {
+  "PZ06": [
+   -204.58,
+   116.08,
+   0.4
+  ]
+ },
+ "flicker": true,
+ "fbx": "fbx/areas/A12_Workshop_upgraded.fbx",
+ "blend": "blend/areas/A12_Workshop.blend",
+ "preview": "previews/areas/A12_Workshop_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A12_upgrade.fbx",
+ "build_s": 0.3
+}

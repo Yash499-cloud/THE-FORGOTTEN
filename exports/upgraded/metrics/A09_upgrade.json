@@ -1,0 +1,88 @@
+{
+ "id": "A09",
+ "name": "Packaging Hall",
+ "chapter": 2,
+ "style": "packaging",
+ "theme": "Packaging Hall - symbol and box matching line",
+ "story": "Four symbol boxes were packed in a deliberate order. A matching board, stacked cartons and dropped paperwork point to what happened on the line.",
+ "palette": {
+  "band": "faded_yellow",
+  "stripe": "toy_red",
+  "floor": "dark_grey"
+ },
+ "upgrade_objects": 48,
+ "upgrade_tris": 2494,
+ "base_tris": 4748,
+ "total_tris": 7242,
+ "base_objects": 107,
+ "colliders_added": 13,
+ "collision_tris_added": 156,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_wood"
+ ],
+ "material_count": 25,
+ "signs": 4,
+ "placed_count": 20,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 19,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A09_0",
+  "flicker": false,
+  "mood": "Packaging Hall - symbol and box matching line",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -114.3,
+   109.5,
+   2.7
+  ],
+  "target": [
+   -125.0,
+   135.87,
+   1.27
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {
+  "PZ05": [
+   -125.0,
+   135.65,
+   0.4
+  ]
+ },
+ "flicker": false,
+ "fbx": "fbx/areas/A09_Packaging_upgraded.fbx",
+ "blend": "blend/areas/A09_Packaging.blend",
+ "preview": "previews/areas/A09_Packaging_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A09_upgrade.fbx",
+ "build_s": 0.2
+}

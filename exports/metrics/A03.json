@@ -1,0 +1,25 @@
+{
+ "id": "A03",
+ "name": "Security Checkpoint",
+ "chapter": 1,
+ "style": "checkpoint",
+ "tris": 1080,
+ "collision_tris": 240,
+ "collision_boxes": 20,
+ "objects": 38,
+ "pillars": 0,
+ "props": 10,
+ "lights": 4,
+ "materials": [
+  "concrete",
+  "metal",
+  "tile"
+ ],
+ "material_count": 3,
+ "fbx_bytes": 177372,
+ "collision_fbx_bytes": 13388,
+ "blend_bytes": 1087236,
+ "render_ms": 33575,
+ "render_exists": true,
+ "build_s": 33.7
+}

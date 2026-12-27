@@ -1,0 +1,235 @@
+{
+ "id": "A05",
+ "theme": "Main Reception - NOVA TOYS staff lobby, evacuation notice",
+ "placed": [
+  {
+   "kind": "fuse_panel",
+   "x": -7.5,
+   "y": 75.8,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "fuse_item",
+   "x": -8.3,
+   "y": 74.6,
+   "z": 0.0,
+   "rot": 35,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "clue_board_sequence",
+   "x": -11.2,
+   "y": 76.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "computer_workstation",
+   "x": -19.8,
+   "y": 71.15,
+   "z": 0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "employee_board",
+   "x": -3.72,
+   "y": 84.9,
+   "z": 0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": 1.8,
+   "y": 70.6,
+   "z": 0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": 0.7,
+   "y": 76.54,
+   "z": 0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -4.45,
+   "y": 71.45,
+   "z": 0.0,
+   "rot": 50,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -13.55,
+   "y": 70.45,
+   "z": 0.0,
+   "rot": 140,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": -16.2,
+   "y": 65.2,
+   "z": 0,
+   "rot": 180,
+   "scale": 0.9,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -6.5,
+   "y": 72.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.4,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": -20.81,
+   "y": 67.3,
+   "z": 1.0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -10.9,
+   "y": 85.81,
+   "z": 2.2,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": 2.81,
+   "y": 71.7,
+   "z": 4.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "security_camera",
+   "x": 2.81,
+   "y": 77.64,
+   "z": 4.2,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "warning_board",
+   "x": -15.0,
+   "y": 70.0,
+   "z": 0.0,
+   "rot": 15,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 0,
+   "edge": "N",
+   "t": 0.14,
+   "z": 4.0,
+   "size": [
+    2.2,
+    1.8
+   ]
+  },
+  {
+   "cell": 5,
+   "edge": "W",
+   "t": 0.72,
+   "z": 3.2,
+   "size": [
+    1.2,
+    1.2
+   ]
+  },
+  {
+   "cell": 6,
+   "edge": "E",
+   "t": 0.75,
+   "z": 3.3,
+   "size": [
+    1.0,
+    1.4
+   ]
+  },
+  {
+   "cell": 15,
+   "edge": "S",
+   "t": 0.6,
+   "z": 3.2,
+   "size": [
+    1.1,
+    1.4
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A05_Upper_N_0",
+  "UPG_A05_Band_N_0",
+  "UPG_A05_Stripe_N_0",
+  "UPG_A05_Upper_N_1",
+  "UPG_A05_Band_N_1",
+  "UPG_A05_Stripe_N_1",
+  "UPG_A05_Upper_E_0",
+  "UPG_A05_Band_E_0",
+  "UPG_A05_Stripe_E_0",
+  "UPG_A05_Upper_E_1",
+  "UPG_A05_Band_E_1",
+  "UPG_A05_Stripe_E_1",
+  "UPG_A05_Upper_S_0",
+  "UPG_A05_Band_S_0",
+  "UPG_A05_Stripe_S_0",
+  "UPG_A05_Upper_W_0",
+  "UPG_A05_Band_W_0",
+  "UPG_A05_Stripe_W_0",
+  "UPG_A05_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A05_Stain_0",
+  "UPG_A05_Stain_1",
+  "UPG_A05_Stain_2"
+ ]
+}

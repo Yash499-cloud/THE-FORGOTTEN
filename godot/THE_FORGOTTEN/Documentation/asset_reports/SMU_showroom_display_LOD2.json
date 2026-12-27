@@ -1,0 +1,52 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_showroom_display_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_showroom_display_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 39,
+ "vertices": 53,
+ "materials": [
+  "U_cream",
+  "U_toy_yellow",
+  "U_company_blue",
+  "U_toy_red",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  18.98,
+  19.53,
+  0.01
+ ],
+ "bounds_max": [
+  21.02,
+  20.47,
+  1.71
+ ],
+ "nodes": [
+  {
+   "name": "SMU_showroom_display_LOD2",
+   "tris": 39,
+   "materials": [
+    "U_cream",
+    "U_toy_yellow",
+    "U_company_blue",
+    "U_toy_red",
+    "U_toy_blue",
+    "U_toy_green",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 7,
+ "size": [
+  2.04,
+  0.94,
+  1.7
+ ],
+ "glb_bytes": 9992
+}

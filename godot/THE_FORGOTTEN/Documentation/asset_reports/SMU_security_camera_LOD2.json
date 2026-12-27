@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_security_camera_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_security_camera_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 14,
+ "vertices": 20,
+ "materials": [
+  "U_steel_dark",
+  "U_steel",
+  "U_steel_white",
+  "U_plastic_dark",
+  "U_em_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  15.915,
+  20.01,
+  -0.07
+ ],
+ "bounds_max": [
+  16.085,
+  20.68,
+  0.135
+ ],
+ "nodes": [
+  {
+   "name": "SMU_security_camera_LOD2",
+   "tris": 14,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_steel_white",
+    "U_plastic_dark",
+    "U_em_red"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.17,
+  0.67,
+  0.205
+ ],
+ "glb_bytes": 6368
+}

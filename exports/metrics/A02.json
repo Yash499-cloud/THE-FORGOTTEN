@@ -1,0 +1,24 @@
+{
+ "id": "A02",
+ "name": "Abandoned Parking Lot",
+ "chapter": 1,
+ "style": "parking",
+ "tris": 12472,
+ "collision_tris": 996,
+ "collision_boxes": 83,
+ "objects": 91,
+ "pillars": 0,
+ "props": 39,
+ "lights": 5,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 212748,
+ "collision_fbx_bytes": 19036,
+ "blend_bytes": 1138144,
+ "render_ms": 18224,
+ "render_exists": true,
+ "build_s": 18.3
+}

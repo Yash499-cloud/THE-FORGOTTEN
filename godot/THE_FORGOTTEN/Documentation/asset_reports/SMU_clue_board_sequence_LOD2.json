@@ -1,0 +1,52 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_sequence_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_clue_board_sequence_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 33,
+ "vertices": 77,
+ "materials": [
+  "U_dark_grey",
+  "U_steel_dark",
+  "U_paper",
+  "U_toy_blue",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_toy_green"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  27.15,
+  -0.0633,
+  -0.0
+ ],
+ "bounds_max": [
+  28.85,
+  0.07,
+  1.9
+ ],
+ "nodes": [
+  {
+   "name": "SMU_clue_board_sequence_LOD2",
+   "tris": 33,
+   "materials": [
+    "U_dark_grey",
+    "U_steel_dark",
+    "U_paper",
+    "U_toy_blue",
+    "U_toy_red",
+    "U_toy_yellow",
+    "U_toy_green"
+   ]
+  }
+ ],
+ "material_count": 7,
+ "size": [
+  1.7,
+  0.1333,
+  1.9
+ ],
+ "glb_bytes": 9052
+}

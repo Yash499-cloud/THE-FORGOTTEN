@@ -1,0 +1,50 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_pressure_gauge_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_pressure_gauge_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 60,
+ "vertices": 69,
+ "materials": [
+  "U_steel_dark",
+  "U_teal",
+  "U_rust",
+  "U_rust_orange",
+  "U_paper",
+  "U_emergency_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  7.61,
+  19.7533,
+  0.04
+ ],
+ "bounds_max": [
+  8.3938,
+  20.225,
+  2.3736
+ ],
+ "nodes": [
+  {
+   "name": "SMU_pressure_gauge_LOD2",
+   "tris": 60,
+   "materials": [
+    "U_steel_dark",
+    "U_teal",
+    "U_rust",
+    "U_rust_orange",
+    "U_paper",
+    "U_emergency_red"
+   ]
+  }
+ ],
+ "material_count": 6,
+ "size": [
+  0.7838,
+  0.4717,
+  2.3336
+ ],
+ "glb_bytes": 10916
+}

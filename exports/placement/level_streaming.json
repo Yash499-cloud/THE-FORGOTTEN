@@ -1,0 +1,1166 @@
+{
+ "meta": {
+  "units": "metres",
+  "coordinate_system": "Z-up, metres",
+  "ue_cm_factor": 100,
+  "strategy": "Chapter-based streaming with portal-driven neighbour loading. Load current area + directly connected areas; unload non-visible chapters."
+ },
+ "areas": [
+  {
+   "id": "A01",
+   "name": "Forgotten Forest Road",
+   "chapter": 1,
+   "style": "forest",
+   "bounds_min": [
+    -7,
+    -60,
+    0
+   ],
+   "bounds_max": [
+    7,
+    0,
+    18
+   ],
+   "center": [
+    0.0,
+    -30.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 18,
+   "connected": [
+    "C01"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "id": "A02",
+   "name": "Abandoned Parking Lot",
+   "chapter": 1,
+   "style": "parking",
+   "bounds_min": [
+    -25,
+    6,
+    0
+   ],
+   "bounds_max": [
+    25,
+    50,
+    10
+   ],
+   "center": [
+    0.0,
+    28.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 10,
+   "connected": [
+    "C01",
+    "C02"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "id": "A03",
+   "name": "Security Checkpoint",
+   "chapter": 1,
+   "style": "checkpoint",
+   "bounds_min": [
+    33,
+    36,
+    0
+   ],
+   "bounds_max": [
+    45,
+    52,
+    4.5
+   ],
+   "center": [
+    39.0,
+    44.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 4.5,
+   "connected": [
+    "C02",
+    "C03"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "id": "A04",
+   "name": "Loading Dock",
+   "chapter": 1,
+   "style": "dock",
+   "bounds_min": [
+    13,
+    60,
+    0
+   ],
+   "bounds_max": [
+    57,
+    88,
+    11
+   ],
+   "center": [
+    35.0,
+    74.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 11,
+   "connected": [
+    "C03",
+    "C04"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "id": "A05",
+   "name": "Main Reception",
+   "chapter": 1,
+   "style": "reception",
+   "bounds_min": [
+    -21,
+    64,
+    0
+   ],
+   "bounds_max": [
+    3,
+    86,
+    5.5
+   ],
+   "center": [
+    -9.0,
+    75.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 5.5,
+   "connected": [
+    "C04",
+    "C05"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "id": "A06",
+   "name": "Office Wing",
+   "chapter": 1,
+   "style": "office",
+   "bounds_min": [
+    -37,
+    94,
+    0
+   ],
+   "bounds_max": [
+    -1,
+    120,
+    4.2
+   ],
+   "center": [
+    -19.0,
+    107.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 4.2,
+   "connected": [
+    "C05",
+    "C06",
+    "S01"
+   ],
+   "stream_group": "CH1"
+  },
+  {
+   "id": "A07",
+   "name": "Toy Showroom",
+   "chapter": 2,
+   "style": "showroom",
+   "bounds_min": [
+    -83,
+    92,
+    0
+   ],
+   "bounds_max": [
+    -47,
+    124,
+    6.5
+   ],
+   "center": [
+    -65.0,
+    108.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 6.5,
+   "connected": [
+    "C06",
+    "C07"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "id": "A08",
+   "name": "Assembly Hall",
+   "chapter": 2,
+   "style": "assembly",
+   "bounds_min": [
+    -105,
+    130,
+    0
+   ],
+   "bounds_max": [
+    -41,
+    172,
+    12
+   ],
+   "center": [
+    -73.0,
+    151.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 12,
+   "connected": [
+    "C07",
+    "C08"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "id": "A09",
+   "name": "Packaging Hall",
+   "chapter": 2,
+   "style": "packaging",
+   "bounds_min": [
+    -137,
+    108,
+    0
+   ],
+   "bounds_max": [
+    -113,
+    164,
+    9
+   ],
+   "center": [
+    -125.0,
+    136.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 9,
+   "connected": [
+    "C08",
+    "C09"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "id": "A10",
+   "name": "Main Warehouse",
+   "chapter": 2,
+   "style": "warehouse",
+   "bounds_min": [
+    -165,
+    52,
+    0
+   ],
+   "bounds_max": [
+    -97,
+    100,
+    13
+   ],
+   "center": [
+    -131.0,
+    76.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 13,
+   "connected": [
+    "C09",
+    "C10",
+    "S02"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "id": "A11",
+   "name": "Toy Testing Arena",
+   "chapter": 2,
+   "style": "arena",
+   "bounds_min": [
+    -197,
+    60,
+    0
+   ],
+   "bounds_max": [
+    -173,
+    94,
+    8
+   ],
+   "center": [
+    -185.0,
+    77.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 8,
+   "connected": [
+    "C10",
+    "C11"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "id": "A12",
+   "name": "Maintenance Workshop",
+   "chapter": 2,
+   "style": "workshop",
+   "bounds_min": [
+    -221,
+    102,
+    0
+   ],
+   "bounds_max": [
+    -187,
+    130,
+    7
+   ],
+   "center": [
+    -204.0,
+    116.0,
+    0
+   ],
+   "floor_z": 0,
+   "height": 7,
+   "connected": [
+    "C11",
+    "C12"
+   ],
+   "stream_group": "CH2"
+  },
+  {
+   "id": "A13",
+   "name": "Power Station",
+   "chapter": 3,
+   "style": "power",
+   "bounds_min": [
+    -289,
+    98,
+    -9
+   ],
+   "bounds_max": [
+    -245,
+    136,
+    1
+   ],
+   "center": [
+    -267.0,
+    117.0,
+    -9
+   ],
+   "floor_z": -9,
+   "height": 10,
+   "connected": [
+    "C12",
+    "C13"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "id": "A14",
+   "name": "Pipe Network",
+   "chapter": 3,
+   "style": "pipes",
+   "bounds_min": [
+    -303,
+    144,
+    -9
+   ],
+   "bounds_max": [
+    -243,
+    180,
+    -4.5
+   ],
+   "center": [
+    -273.0,
+    162.0,
+    -9
+   ],
+   "floor_z": -9,
+   "height": 4.5,
+   "connected": [
+    "C13",
+    "C14"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "id": "A15",
+   "name": "Water Treatment Facility",
+   "chapter": 3,
+   "style": "water",
+   "bounds_min": [
+    -355,
+    144,
+    -9
+   ],
+   "bounds_max": [
+    -311,
+    188,
+    1
+   ],
+   "center": [
+    -333.0,
+    166.0,
+    -9
+   ],
+   "floor_z": -9,
+   "height": 10,
+   "connected": [
+    "C14",
+    "C15"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "id": "A16",
+   "name": "Flooded Tunnels",
+   "chapter": 3,
+   "style": "flooded",
+   "bounds_min": [
+    -375,
+    104,
+    -9
+   ],
+   "bounds_max": [
+    -305,
+    132,
+    -4
+   ],
+   "center": [
+    -340.0,
+    118.0,
+    -9
+   ],
+   "floor_z": -9,
+   "height": 5,
+   "connected": [
+    "C15",
+    "C16",
+    "S03"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "id": "A17",
+   "name": "Cargo Elevator",
+   "chapter": 3,
+   "style": "elevator",
+   "bounds_min": [
+    -399,
+    108,
+    -9
+   ],
+   "bounds_max": [
+    -383,
+    128,
+    -2
+   ],
+   "center": [
+    -391.0,
+    118.0,
+    -9
+   ],
+   "floor_z": -9,
+   "height": 7,
+   "connected": [
+    "C16",
+    "ELEV"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "id": "A18",
+   "name": "Underground Storage",
+   "chapter": 3,
+   "style": "storage",
+   "bounds_min": [
+    -447,
+    96,
+    -21
+   ],
+   "bounds_max": [
+    -399,
+    144,
+    -13
+   ],
+   "center": [
+    -423.0,
+    120.0,
+    -21
+   ],
+   "floor_z": -21,
+   "height": 8,
+   "connected": [
+    "C18",
+    "PELEV"
+   ],
+   "stream_group": "CH3"
+  },
+  {
+   "id": "A19",
+   "name": "Research Wing",
+   "chapter": 4,
+   "style": "research",
+   "bounds_min": [
+    -507,
+    106,
+    -21
+   ],
+   "bounds_max": [
+    -457,
+    140,
+    -15
+   ],
+   "center": [
+    -482.0,
+    123.0,
+    -21
+   ],
+   "floor_z": -21,
+   "height": 6,
+   "connected": [
+    "C18",
+    "C19",
+    "S04"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "id": "A20",
+   "name": "Experiment Chambers",
+   "chapter": 4,
+   "style": "chambers",
+   "bounds_min": [
+    -512,
+    146,
+    -21
+   ],
+   "bounds_max": [
+    -460,
+    184,
+    -14
+   ],
+   "center": [
+    -486.0,
+    165.0,
+    -21
+   ],
+   "floor_z": -21,
+   "height": 7,
+   "connected": [
+    "C19",
+    "C20"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "id": "A21",
+   "name": "Medical Section",
+   "chapter": 4,
+   "style": "medical",
+   "bounds_min": [
+    -556,
+    152,
+    -21
+   ],
+   "bounds_max": [
+    -520,
+    180,
+    -16
+   ],
+   "center": [
+    -538.0,
+    166.0,
+    -21
+   ],
+   "floor_z": -21,
+   "height": 5,
+   "connected": [
+    "C20",
+    "C21"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "id": "A22",
+   "name": "Memory Archive",
+   "chapter": 4,
+   "style": "archive",
+   "bounds_min": [
+    -570,
+    110,
+    -21
+   ],
+   "bounds_max": [
+    -526,
+    142,
+    -15
+   ],
+   "center": [
+    -548.0,
+    126.0,
+    -21
+   ],
+   "floor_z": -21,
+   "height": 6,
+   "connected": [
+    "C21",
+    "C22",
+    "S05"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "id": "A23",
+   "name": "Security Control Center",
+   "chapter": 4,
+   "style": "control",
+   "bounds_min": [
+    -612,
+    112,
+    -21
+   ],
+   "bounds_max": [
+    -578,
+    140,
+    -15.5
+   ],
+   "center": [
+    -595.0,
+    126.0,
+    -21
+   ],
+   "floor_z": -21,
+   "height": 5.5,
+   "connected": [
+    "C22",
+    "C23"
+   ],
+   "stream_group": "CH4"
+  },
+  {
+   "id": "A24",
+   "name": "The Core",
+   "chapter": 4,
+   "style": "core",
+   "bounds_min": [
+    -625,
+    152,
+    -21
+   ],
+   "bounds_max": [
+    -565,
+    196,
+    -7
+   ],
+   "center": [
+    -595.0,
+    174.0,
+    -21
+   ],
+   "floor_z": -21,
+   "height": 14,
+   "connected": [
+    "C23",
+    "S06"
+   ],
+   "stream_group": "CH4"
+  }
+ ],
+ "portals": [
+  {
+   "id": "P01",
+   "from": "A01",
+   "to": "C01",
+   "axis": "y",
+   "width_m": 5.0,
+   "height_m": 4.5
+  },
+  {
+   "id": "P02",
+   "from": "C01",
+   "to": "A02",
+   "axis": "y",
+   "width_m": 5.0,
+   "height_m": 4.5
+  },
+  {
+   "id": "P03",
+   "from": "A02",
+   "to": "C02",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P04",
+   "from": "C02",
+   "to": "A03",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P05",
+   "from": "A03",
+   "to": "C03",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P06",
+   "from": "C03",
+   "to": "A04",
+   "axis": "y",
+   "width_m": 4.0,
+   "height_m": 4.0
+  },
+  {
+   "id": "P07",
+   "from": "A04",
+   "to": "C04",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P08",
+   "from": "C04",
+   "to": "A05",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P09",
+   "from": "A05",
+   "to": "C05",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P10",
+   "from": "C05",
+   "to": "A06",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P11",
+   "from": "A06",
+   "to": "C06",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P12",
+   "from": "C06",
+   "to": "A07",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P13",
+   "from": "A07",
+   "to": "C07",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P14",
+   "from": "C07",
+   "to": "A08",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P15",
+   "from": "A08",
+   "to": "C08",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P16",
+   "from": "C08",
+   "to": "A09",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P17",
+   "from": "A09",
+   "to": "C09",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P18",
+   "from": "C09",
+   "to": "A10",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P19",
+   "from": "A10",
+   "to": "C10",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P20",
+   "from": "C10",
+   "to": "A11",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P21",
+   "from": "A11",
+   "to": "C11",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P22",
+   "from": "C11",
+   "to": "A12",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P23",
+   "from": "A12",
+   "to": "C12",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P24",
+   "from": "C12",
+   "to": "A13",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P25",
+   "from": "A13",
+   "to": "C13",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P26",
+   "from": "C13",
+   "to": "A14",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P27",
+   "from": "A14",
+   "to": "C14",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P28",
+   "from": "C14",
+   "to": "A15",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P29",
+   "from": "A15",
+   "to": "C15",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P30",
+   "from": "C15",
+   "to": "A16",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P31",
+   "from": "A16",
+   "to": "C16",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P32",
+   "from": "C16",
+   "to": "A17",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P33",
+   "from": "A17",
+   "to": "ELEV",
+   "axis": "z",
+   "width_m": 3.0,
+   "height_m": 3.0
+  },
+  {
+   "id": "P34",
+   "from": "ELEV",
+   "to": "PELEV",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P35",
+   "from": "PELEV",
+   "to": "A18",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P36",
+   "from": "A18",
+   "to": "C18",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P37",
+   "from": "C18",
+   "to": "A19",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P38",
+   "from": "A19",
+   "to": "C19",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P39",
+   "from": "C19",
+   "to": "A20",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P40",
+   "from": "A20",
+   "to": "C20",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P41",
+   "from": "C20",
+   "to": "A21",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P42",
+   "from": "A21",
+   "to": "C21",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P43",
+   "from": "C21",
+   "to": "A22",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P44",
+   "from": "A22",
+   "to": "C22",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P45",
+   "from": "C22",
+   "to": "A23",
+   "axis": "x",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P46",
+   "from": "A23",
+   "to": "C23",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P47",
+   "from": "C23",
+   "to": "A24",
+   "axis": "y",
+   "width_m": 2.4,
+   "height_m": 3.0
+  },
+  {
+   "id": "P48",
+   "from": "A06",
+   "to": "S01",
+   "axis": "y",
+   "width_m": 1.6,
+   "height_m": 2.4
+  },
+  {
+   "id": "P49",
+   "from": "A10",
+   "to": "S02",
+   "axis": "y",
+   "width_m": 1.6,
+   "height_m": 2.4
+  },
+  {
+   "id": "P50",
+   "from": "A16",
+   "to": "S03",
+   "axis": "y",
+   "width_m": 1.6,
+   "height_m": 2.4
+  },
+  {
+   "id": "P51",
+   "from": "A19",
+   "to": "S04",
+   "axis": "y",
+   "width_m": 1.6,
+   "height_m": 2.4
+  },
+  {
+   "id": "P52",
+   "from": "A22",
+   "to": "S05",
+   "axis": "y",
+   "width_m": 1.6,
+   "height_m": 2.4
+  },
+  {
+   "id": "P53",
+   "from": "A24",
+   "to": "S06",
+   "axis": "y",
+   "width_m": 1.6,
+   "height_m": 2.4
+  }
+ ],
+ "groups": [
+  {
+   "group": "CH1",
+   "areas": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+   ],
+   "stream_strategy": "chapter + adjacent portals"
+  },
+  {
+   "group": "CH2",
+   "areas": [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12"
+   ],
+   "stream_strategy": "chapter + adjacent portals"
+  },
+  {
+   "group": "CH3",
+   "areas": [
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "stream_strategy": "chapter + adjacent portals"
+  },
+  {
+   "group": "CH4",
+   "areas": [
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24"
+   ],
+   "stream_strategy": "chapter + adjacent portals"
+  }
+ ],
+ "occlusion": {
+  "method": "per-area bounding boxes + portal visibility",
+  "note": "No engine test performed; data for UE import setup."
+ }
+}

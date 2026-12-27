@@ -1,0 +1,329 @@
+{
+ "id": "A22",
+ "theme": "Memory Archive - glowing archive backup terminal",
+ "placed": [
+  {
+   "kind": "memory_archive",
+   "x": -548.55,
+   "y": 127.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "lab_console",
+   "x": -545.2,
+   "y": 125.4,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "clue_board_experiment",
+   "x": -552.45,
+   "y": 127.4,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "experiment_container_blue",
+   "x": -542.2,
+   "y": 128.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "archive_box",
+   "x": -554.0,
+   "y": 122.0,
+   "z": -21.0,
+   "rot": 25,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "archive_box",
+   "x": -553.2,
+   "y": 121.6,
+   "z": -21.0,
+   "rot": 10,
+   "scale": 0.9,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "archive_box",
+   "x": -542.0,
+   "y": 130.0,
+   "z": -21.0,
+   "rot": 35,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -568.7,
+   "y": 118.0,
+   "z": -21,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -569.25,
+   "y": 122.89,
+   "z": -21,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -527.3,
+   "y": 133.04,
+   "z": -21,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": -559.0,
+   "y": 111.3,
+   "z": -21,
+   "rot": 180,
+   "scale": 0.9,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -548.0,
+   "y": 122.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.5,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -552.0,
+   "y": 130.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -540.0,
+   "y": 123.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.1,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -556.55,
+   "y": 127.45,
+   "z": -21.0,
+   "rot": 60,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -539.0,
+   "y": 132.0,
+   "z": -21.0,
+   "rot": 140,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -548.0,
+   "y": 141.81,
+   "z": -17.2,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -526.19,
+   "y": 118.96,
+   "z": -19.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "security_camera",
+   "x": -539.9,
+   "y": 141.81,
+   "z": -17.2,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "keycard_reader",
+   "x": -543.6,
+   "y": 141.81,
+   "z": -19.0,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -554.6,
+   "y": 128.0,
+   "z": -15.08,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -539.2,
+   "y": 124.0,
+   "z": -15.08,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "ceiling_fan",
+   "x": -548.0,
+   "y": 126.0,
+   "z": -15.08,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": -569.81,
+   "y": 113.2,
+   "z": -20.0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -548.0,
+   "y": 119.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.8,
+   "col": false,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 14,
+   "edge": "N",
+   "t": 0.55,
+   "z": -17.0,
+   "size": [
+    1.8,
+    1.8
+   ]
+  },
+  {
+   "cell": 13,
+   "edge": "N",
+   "t": 0.2,
+   "z": -17.0,
+   "size": [
+    1.4,
+    1.4
+   ]
+  },
+  {
+   "cell": 3,
+   "edge": "W",
+   "t": 0.75,
+   "z": -17.8,
+   "size": [
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "cell": 2,
+   "edge": "E",
+   "t": 0.4,
+   "z": -17.8,
+   "size": [
+    1.2,
+    1.2
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A22_Upper_N_0",
+  "UPG_A22_Band_N_0",
+  "UPG_A22_Stripe_N_0",
+  "UPG_A22_Upper_N_1",
+  "UPG_A22_Band_N_1",
+  "UPG_A22_Stripe_N_1",
+  "UPG_A22_Upper_E_0",
+  "UPG_A22_Band_E_0",
+  "UPG_A22_Stripe_E_0",
+  "UPG_A22_Upper_S_0",
+  "UPG_A22_Band_S_0",
+  "UPG_A22_Stripe_S_0",
+  "UPG_A22_Upper_S_1",
+  "UPG_A22_Band_S_1",
+  "UPG_A22_Stripe_S_1",
+  "UPG_A22_Upper_W_0",
+  "UPG_A22_Band_W_0",
+  "UPG_A22_Stripe_W_0",
+  "UPG_A22_Upper_W_1",
+  "UPG_A22_Band_W_1",
+  "UPG_A22_Stripe_W_1",
+  "UPG_A22_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A22_Stain_0",
+  "UPG_A22_Stain_1",
+  "UPG_A22_Stain_2",
+  "UPG_A22_Stain_3"
+ ]
+}

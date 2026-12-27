@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_hidden_document_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_hidden_document_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 18,
+ "vertices": 20,
+ "materials": [
+  "U_cream",
+  "U_paper",
+  "U_em_amber"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  27.83,
+  9.85,
+  0.005
+ ],
+ "bounds_max": [
+  28.17,
+  10.13,
+  0.0673
+ ],
+ "nodes": [
+  {
+   "name": "SMU_hidden_document_LOD1",
+   "tris": 18,
+   "materials": [
+    "U_cream",
+    "U_paper",
+    "U_em_amber"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.34,
+  0.28,
+  0.0623
+ ],
+ "glb_bytes": 4580
+}

@@ -1,0 +1,42 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_broken_chair_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_broken_chair_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 7,
+ "vertices": 17,
+ "materials": [
+  "U_company_blue",
+  "U_steel_dark"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  7.69,
+  -0.37,
+  -0.0
+ ],
+ "bounds_max": [
+  8.37,
+  0.2633,
+  0.77
+ ],
+ "nodes": [
+  {
+   "name": "SMU_broken_chair_LOD2",
+   "tris": 7,
+   "materials": [
+    "U_company_blue",
+    "U_steel_dark"
+   ]
+  }
+ ],
+ "material_count": 2,
+ "size": [
+  0.68,
+  0.6333,
+  0.77
+ ],
+ "glb_bytes": 2776
+}

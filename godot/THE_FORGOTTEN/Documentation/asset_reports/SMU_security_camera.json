@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_security_camera.fbx",
+ "output": "/content/tf_out/glb/SMU_security_camera.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 80,
+ "vertices": 50,
+ "materials": [
+  "U_steel_dark",
+  "U_steel",
+  "U_steel_white",
+  "U_plastic_dark",
+  "U_em_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  15.915,
+  19.99,
+  -0.07
+ ],
+ "bounds_max": [
+  16.085,
+  20.68,
+  0.145
+ ],
+ "nodes": [
+  {
+   "name": "SMU_security_camera",
+   "tris": 80,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_steel_white",
+    "U_plastic_dark",
+    "U_em_red"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.17,
+  0.69,
+  0.215
+ ],
+ "glb_bytes": 10528
+}

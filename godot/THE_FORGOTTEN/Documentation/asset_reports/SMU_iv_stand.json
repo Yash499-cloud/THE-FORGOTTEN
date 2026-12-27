@@ -1,0 +1,46 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_iv_stand.fbx",
+ "output": "/content/tf_out/glb/SMU_iv_stand.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 80,
+ "vertices": 52,
+ "materials": [
+  "U_steel",
+  "U_glass_dirty",
+  "U_teal",
+  "U_cream"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -0.25,
+  14.775,
+  0.005
+ ],
+ "bounds_max": [
+  0.31,
+  15.225,
+  1.93
+ ],
+ "nodes": [
+  {
+   "name": "SMU_iv_stand",
+   "tris": 80,
+   "materials": [
+    "U_steel",
+    "U_glass_dirty",
+    "U_teal",
+    "U_cream"
+   ]
+  }
+ ],
+ "material_count": 4,
+ "size": [
+  0.56,
+  0.45,
+  1.925
+ ],
+ "glb_bytes": 9572
+}

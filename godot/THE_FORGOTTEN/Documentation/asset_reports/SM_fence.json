@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_fence.fbx",
+ "output": "/content/tf_out/glb/SM_fence.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 180,
+ "vertices": 120,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.0,
+  9.96,
+  -0.0
+ ],
+ "bounds_max": [
+  7.0,
+  10.04,
+  2.0
+ ],
+ "nodes": [
+  {
+   "name": "SM_fence",
+   "tris": 180,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  4.0,
+  0.08,
+  2.0
+ ],
+ "glb_bytes": 13708
+}

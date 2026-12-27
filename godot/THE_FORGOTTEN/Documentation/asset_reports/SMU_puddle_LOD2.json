@@ -1,0 +1,40 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_puddle_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_puddle_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 15,
+ "vertices": 12,
+ "materials": [
+  "U_water"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  11.4103,
+  19.5851,
+  0.011
+ ],
+ "bounds_max": [
+  12.5897,
+  20.4215,
+  0.017
+ ],
+ "nodes": [
+  {
+   "name": "SMU_puddle_LOD2",
+   "tris": 15,
+   "materials": [
+    "U_water"
+   ]
+  }
+ ],
+ "material_count": 1,
+ "size": [
+  1.1793,
+  0.8364,
+  0.006
+ ],
+ "glb_bytes": 2320
+}

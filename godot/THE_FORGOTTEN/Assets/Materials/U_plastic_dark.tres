@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_rubber_D.png" id="1_csw7o"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_rubber_N.png" id="2_s3mbc"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_rubber_R.png" id="3_82xtl"]
+
+[resource]
+resource_name = "U_plastic_dark"
+albedo_color = Color(0.62, 0.64, 0.68, 1)
+albedo_texture = ExtResource("1_csw7o")
+metallic = 0.05
+roughness = 0.55
+roughness_texture = ExtResource("3_82xtl")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_scale = 1.15
+normal_texture = ExtResource("2_s3mbc")
+texture_filter = 5

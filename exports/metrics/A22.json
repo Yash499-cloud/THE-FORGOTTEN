@@ -1,0 +1,25 @@
+{
+ "id": "A22",
+ "name": "Memory Archive",
+ "chapter": 4,
+ "style": "archive",
+ "tris": 9732,
+ "collision_tris": 780,
+ "collision_boxes": 65,
+ "objects": 102,
+ "pillars": 0,
+ "props": 53,
+ "lights": 8,
+ "materials": [
+  "carpet",
+  "concrete",
+  "metal"
+ ],
+ "material_count": 3,
+ "fbx_bytes": 305724,
+ "collision_fbx_bytes": 17500,
+ "blend_bytes": 1296148,
+ "render_ms": 34380,
+ "render_exists": true,
+ "build_s": 34.6
+}

@@ -1,0 +1,42 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_broken_chair.fbx",
+ "output": "/content/tf_out/glb/SMU_broken_chair.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 60,
+ "vertices": 40,
+ "materials": [
+  "U_company_blue",
+  "U_steel_dark"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  7.69,
+  -0.37,
+  -0.0
+ ],
+ "bounds_max": [
+  8.37,
+  0.29,
+  0.77
+ ],
+ "nodes": [
+  {
+   "name": "SMU_broken_chair",
+   "tris": 60,
+   "materials": [
+    "U_company_blue",
+    "U_steel_dark"
+   ]
+  }
+ ],
+ "material_count": 2,
+ "size": [
+  0.68,
+  0.66,
+  0.77
+ ],
+ "glb_bytes": 6396
+}

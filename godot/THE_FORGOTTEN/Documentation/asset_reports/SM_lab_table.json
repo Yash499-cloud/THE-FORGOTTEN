@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_lab_table.fbx",
+ "output": "/content/tf_out/glb/SM_lab_table.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 96,
+ "vertices": 64,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  18.9,
+  9.55,
+  -0.0
+ ],
+ "bounds_max": [
+  21.1,
+  10.5,
+  1.225
+ ],
+ "nodes": [
+  {
+   "name": "SM_lab_table",
+   "tris": 96,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  2.2,
+  0.95,
+  1.225
+ ],
+ "glb_bytes": 7864
+}

@@ -1,0 +1,52 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_clue_board_experiment_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_clue_board_experiment_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 64,
+ "vertices": 78,
+ "materials": [
+  "U_dark_grey",
+  "U_steel_dark",
+  "U_paper",
+  "U_glass",
+  "U_em_green",
+  "U_em_blue",
+  "U_em_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  19.15,
+  -0.2186,
+  -0.0
+ ],
+ "bounds_max": [
+  20.85,
+  0.0986,
+  1.9
+ ],
+ "nodes": [
+  {
+   "name": "SMU_clue_board_experiment_LOD2",
+   "tris": 64,
+   "materials": [
+    "U_dark_grey",
+    "U_steel_dark",
+    "U_paper",
+    "U_glass",
+    "U_em_green",
+    "U_em_blue",
+    "U_em_red"
+   ]
+  }
+ ],
+ "material_count": 7,
+ "size": [
+  1.7,
+  0.3172,
+  1.9
+ ],
+ "glb_bytes": 12308
+}

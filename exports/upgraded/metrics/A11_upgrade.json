@@ -1,0 +1,79 @@
+{
+ "id": "A11",
+ "name": "Toy Testing Arena",
+ "chapter": 2,
+ "style": "arena",
+ "theme": "Toy Testing Arena - safety trials that went wrong",
+ "story": "Pods and oversized toys line a test floor. Safety posters and a console show the trials were rushed, then abandoned mid-test.",
+ "palette": {
+  "band": "toy_green",
+  "stripe": "toy_red",
+  "floor": "toy_blue"
+ },
+ "upgrade_objects": 46,
+ "upgrade_tris": 2506,
+ "base_tris": 3152,
+ "total_tris": 5658,
+ "base_objects": 72,
+ "colliders_added": 7,
+ "collision_tris_added": 84,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust_orange",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water",
+  "U_wood"
+ ],
+ "material_count": 23,
+ "signs": 4,
+ "placed_count": 18,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 19,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 6,
+  "accent_light": "UPG_A11_Accent",
+  "flicker": true,
+  "mood": "Toy Testing Arena - safety trials that went wrong",
+  "point_lights_after": 7
+ },
+ "camera": {
+  "loc": [
+   -174.3,
+   61.5,
+   2.4
+  ],
+  "target": [
+   -185.0,
+   77.0,
+   1.8
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A11_Arena_upgraded.fbx",
+ "blend": "blend/areas/A11_Arena.blend",
+ "preview": "previews/areas/A11_Arena_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A11_upgrade.fbx",
+ "build_s": 0.2
+}

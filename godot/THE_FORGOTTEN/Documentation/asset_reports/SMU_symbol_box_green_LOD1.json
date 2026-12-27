@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_symbol_box_green_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_symbol_box_green_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 28,
+ "vertices": 30,
+ "materials": [
+  "U_cardboard",
+  "U_toy_green",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.64,
+  24.6955,
+  0.01
+ ],
+ "bounds_max": [
+  4.36,
+  25.3,
+  0.495
+ ],
+ "nodes": [
+  {
+   "name": "SMU_symbol_box_green_LOD1",
+   "tris": 28,
+   "materials": [
+    "U_cardboard",
+    "U_toy_green",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.72,
+  0.6045,
+  0.485
+ ],
+ "glb_bytes": 5164
+}

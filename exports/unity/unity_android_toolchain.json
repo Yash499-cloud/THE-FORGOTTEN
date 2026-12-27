@@ -1,0 +1,61 @@
+{
+ "project": "THE FORGOTTEN",
+ "unity_version": "6000.3.10f1",
+ "unity_revision": "e35f0c77bd8e",
+ "target": "Android ARM64 (IL2CPP, ASTC)",
+ "generated": "2026-12-22",
+ "status": "modules installed and toolchain binaries verified on Colab runtime; NOT yet validated inside Unity Editor (blocked by Unity license) and NOT yet used to build an APK",
+ "install_root": "/opt/unity/Editor/Data/PlaybackEngines/AndroidPlayer",
+ "install_method": "Official Unity release data (services.api.unity.com release API and public-cdn.cloud.unity3d.com/hub/prod/releases-linux.json) + official Unity OpenJDK archive + official Google Android SDK/NDK archives; sdkmanager (Google) used for SDK packages and licences. The Android Build Support payload is distributed by Unity as a .pkg (xar archive) even for Linux; extracted with bsdtar (libarchive).",
+ "sources": {
+  "android_build_support_pkg": {
+   "url": "https://download.unity3d.com/download_unity/e35f0c77bd8e/MacEditorTargetInstaller/UnitySetup-Android-Support-for-Editor-6000.3.10f1.pkg",
+   "size_bytes": 2093119153,
+   "official_md5": "69cb13632b3e5f5ef95a88ec3b670b16",
+   "observed_md5": "69cb13632b3e5f5ef95a88ec3b670b16",
+   "md5_match": true,
+   "payload": "TargetSupport.pkg.tmp/Payload: gzip cpio with 960 entries -> AndroidPlayer root (UnityEditor.Android.Extensions.dll, Tools/GradleTemplates, Apk, Bee, Data, Variations, Source, modules.asset)"
+  },
+  "openjdk": {
+   "url": "https://download.unity3d.com/download_unity/open-jdk/open-jdk-linux-x64/jdk17.0.9-9_8d1cbcce56285f3146cf7761353a643fe573b39e45bd94f35590dca39277f667.zip",
+   "size_bytes": 121761411,
+   "destination": "AndroidPlayer/OpenJDK"
+  },
+  "ndk": {
+   "url": "https://dl.google.com/android/repository/android-ndk-r27c-linux.zip",
+   "size_bytes": 663987688,
+   "destination": "AndroidPlayer/NDK"
+  },
+  "cmdline_tools_bootstrap": {
+   "url": "https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip",
+   "size_bytes": 153607504,
+   "destination": "AndroidPlayer/SDK/cmdline-tools/latest"
+  },
+  "sdk_packages": {
+   "manager": "AndroidPlayer/SDK/cmdline-tools/latest/bin/sdkmanager (run with JAVA_HOME=AndroidPlayer/OpenJDK)",
+   "licenses": "accepted with sdkmanager --licenses",
+   "packages": ["platform-tools", "build-tools;36.0.0", "platforms;android-36", "cmdline-tools;16.0"]
+  }
+ },
+ "installed_and_verified": {
+  "OpenJDK": {"version": "17.0.9+9 (Temurin)", "check": "OpenJDK/OpenJDK/bin/java -version", "required_by_unity_docs": "JDK 17 (6000.0+)"},
+  "NDK": {"version": "r27c 27.2.12479018", "check": "NDK/source.properties Pkg.Revision", "required_by_unity_docs": "r27c (27.2.12479018) for 6000.0+"},
+  "SDK_build_tools": {"version": "36.0.0", "check": "SDK/build-tools/36.0.0/source.properties; aapt2 2.20-13193326; apksigner 0.9", "required_by_unity_docs": "36.0.0 for 6000.3.0f1-6000.3.25f1"},
+  "SDK_platform": {"version": "android-36 (API 36, extension 17)", "check": "SDK/platforms/android-36/source.properties", "min_sdk_in_project": "AndroidApiLevel26 (Android 8.0)"},
+  "SDK_cmdline_tools": {"version": "16.0", "installed_dirs": ["SDK/cmdline-tools/16.0", "SDK/cmdline-tools/latest (bootstrap 12.0)"], "required_by_unity_docs": "16.0 for 6000.3.0f1-6000.3.25f1"},
+  "SDK_platform_tools": {"version": "37.0.3 (adb 1.0.41)", "check": "SDK/platform-tools/adb --version", "required_by_unity_docs": "36.0.0 listed for 6000.3.0f1-6000.3.25f1; docs state no exact SDK version requirement; sdkmanager installed the current 37.0.3"},
+  "AndroidPlayer": {"contents": ["UnityEditor.Android.Extensions.dll", "Unity.Android.Gradle.dll", "Unity.Android.Types.dll", "Tools/GradleTemplates", "Tools/bundletool-all-1.17.2.jar", "Tools/sdktools.jar", "Variations/il2cpp (Common, Development, Managed, Release, Release_ThinLTO)", "Variations/mono", "Data", "Bee", "Apk"], "size": "9.2 GB total AndroidPlayer"},
+  "IL2CPP_Linux_Editor": {"path": "/opt/unity/Editor/Data/il2cpp", "present": true},
+  "Unity_editor_version_check": "/opt/unity/Editor/Unity -version -> 6000.3.10f1"
+ },
+ "not_verified": [
+  "Unity Editor did not report the Android module as installed (Editor cannot start without a licence: exit 198).",
+  "No APK/AAB build was run; no IL2CPP/Gradle compile was run; no Android device test, no FPS measurement.",
+  "Unity Embedded Linux / OpenGL libraries untouched."
+ ],
+ "notes": [
+  "The Unity 6000.3 docs table requires NDK r27c, JDK 17, build-tools 36.0.0 and cmdline-tools 16.0 for 6000.3.0f1-6000.3.25f1. Those versions were installed, not the older SDK-tools package listed in the release API sub-module entry.",
+  "On a desktop machine the simplest official route is Unity Hub: install Unity 6000.3.10f1 with Android Build Support + Android SDK & NDK Tools + OpenJDK. Hub supplies the same toolchain automatically.",
+  "All of this lives in the temporary Colab runtime /opt/unity; the local project stores only this record, not the binaries. A licensed machine can reproduce it with the URLs and commands above (see docs/15_UNITY_PREIMPORT_VALIDATION.md)."
+ ]
+}

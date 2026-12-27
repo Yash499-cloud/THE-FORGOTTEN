@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_medical_monitor_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_medical_monitor_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 31,
+ "vertices": 27,
+ "materials": [
+  "U_steel_dark",
+  "U_steel",
+  "U_steel_white",
+  "U_screen_green",
+  "U_em_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  23.74,
+  14.75,
+  0.01
+ ],
+ "bounds_max": [
+  24.26,
+  15.25,
+  1.75
+ ],
+ "nodes": [
+  {
+   "name": "SMU_medical_monitor_LOD1",
+   "tris": 31,
+   "materials": [
+    "U_steel_dark",
+    "U_steel",
+    "U_steel_white",
+    "U_screen_green",
+    "U_em_red"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.52,
+  0.5,
+  1.74
+ ],
+ "glb_bytes": 7572
+}

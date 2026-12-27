@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_concrete_D.png" id="1_8e8km"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_concrete_N.png" id="2_t1cqf"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_concrete_R.png" id="3_2qoof"]
+
+[resource]
+resource_name = "U_hosp_green"
+albedo_color = Color(0.5, 0.68, 0.56, 1)
+albedo_texture = ExtResource("1_8e8km")
+metallic = 0.02
+roughness = 0.74
+roughness_texture = ExtResource("3_2qoof")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_scale = 1.15
+normal_texture = ExtResource("2_t1cqf")
+texture_filter = 5

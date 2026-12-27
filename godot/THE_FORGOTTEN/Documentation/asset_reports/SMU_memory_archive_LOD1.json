@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_memory_archive_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_memory_archive_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 59,
+ "vertices": 54,
+ "materials": [
+  "U_steel_dark",
+  "U_em_blue",
+  "U_screen_blue",
+  "U_steel",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  27.0968,
+  14.5,
+  -0.0
+ ],
+ "bounds_max": [
+  28.9283,
+  15.6296,
+  2.51
+ ],
+ "nodes": [
+  {
+   "name": "SMU_memory_archive_LOD1",
+   "tris": 59,
+   "materials": [
+    "U_steel_dark",
+    "U_em_blue",
+    "U_screen_blue",
+    "U_steel",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  1.8315,
+  1.1296,
+  2.51
+ ],
+ "glb_bytes": 9600
+}

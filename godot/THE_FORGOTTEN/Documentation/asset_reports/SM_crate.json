@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx/SM_crate.fbx",
+ "output": "/content/tf_out/glb/SM_crate.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 36,
+ "vertices": 24,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  19.57,
+  4.57,
+  -0.0
+ ],
+ "bounds_max": [
+  20.43,
+  5.43,
+  0.83
+ ],
+ "nodes": [
+  {
+   "name": "SM_crate",
+   "tris": 36,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.86,
+  0.86,
+  0.83
+ ],
+ "glb_bytes": 3664
+}

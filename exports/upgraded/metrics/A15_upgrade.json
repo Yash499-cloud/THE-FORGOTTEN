@@ -1,0 +1,81 @@
+{
+ "id": "A15",
+ "name": "Water Treatment Facility",
+ "chapter": 3,
+ "style": "water",
+ "theme": "Water Treatment Facility - tanks, catwalks and a leaking control room",
+ "story": "Treatment tanks still hold stagnant water. The control console and gauge were left mid-flush while water pooled across the deck.",
+ "palette": {
+  "band": "dirty_teal",
+  "stripe": "rust_orange",
+  "floor": "wet_floor"
+ },
+ "upgrade_objects": 45,
+ "upgrade_tris": 2896,
+ "base_tris": 6152,
+ "total_tris": 9048,
+ "base_objects": 107,
+ "colliders_added": 5,
+ "collision_tris_added": 60,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_cream",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_screen_blue",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_teal",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water",
+  "U_wood"
+ ],
+ "material_count": 24,
+ "signs": 4,
+ "placed_count": 16,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 19,
+ "stains": 4,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A15_0",
+  "flicker": true,
+  "mood": "Water Treatment Facility - tanks, catwalks and a leaking control room",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -312.3,
+   145.5,
+   -6.0
+  ],
+  "target": [
+   -333.0,
+   166.0,
+   -7.2
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A15_Water_upgraded.fbx",
+ "blend": "blend/areas/A15_Water.blend",
+ "preview": "previews/areas/A15_Water_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A15_upgrade.fbx",
+ "build_s": 0.2
+}

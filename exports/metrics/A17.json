@@ -1,0 +1,24 @@
+{
+ "id": "A17",
+ "name": "Cargo Elevator",
+ "chapter": 3,
+ "style": "elevator",
+ "tris": 956,
+ "collision_tris": 240,
+ "collision_boxes": 20,
+ "objects": 39,
+ "pillars": 0,
+ "props": 9,
+ "lights": 6,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 178988,
+ "collision_fbx_bytes": 13324,
+ "blend_bytes": 1092420,
+ "render_ms": 37538,
+ "render_exists": true,
+ "build_s": 37.6
+}

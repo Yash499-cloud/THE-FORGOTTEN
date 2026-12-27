@@ -1,0 +1,203 @@
+{
+ "id": "A17",
+ "theme": "Cargo Elevator - stalled descent shaft",
+ "placed": [
+  {
+   "kind": "warning_board",
+   "x": -394.0,
+   "y": 114.0,
+   "z": -9.0,
+   "rot": 20,
+   "scale": 1.1,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -383.19,
+   "y": 115.0,
+   "z": -7.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -390.2,
+   "y": 108.19,
+   "z": -5.8,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -398.81,
+   "y": 119.0,
+   "z": -7.9,
+   "rot": 270,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "keycard_reader",
+   "x": -383.19,
+   "y": 122.4,
+   "z": -7.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "security_camera",
+   "x": -383.19,
+   "y": 113.0,
+   "z": -5.6,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -390.4,
+   "y": 118.0,
+   "z": -2.08,
+   "rot": 0,
+   "scale": 1.3,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "pipe_cluster",
+   "x": -398.2,
+   "y": 117.0,
+   "z": -8.82,
+   "rot": 90,
+   "scale": 0.8,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": -386.75,
+   "y": 120.35,
+   "z": -9.0,
+   "rot": 25,
+   "scale": 0.8,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -388.75,
+   "y": 112.95,
+   "z": -9.0,
+   "rot": 50,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -391.0,
+   "y": 113.0,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 1.1,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -390.5,
+   "y": 123.0,
+   "z": -9.0,
+   "rot": 0,
+   "scale": 1.5,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": -396.6,
+   "y": 127.81,
+   "z": -8.0,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 2,
+   "edge": "N",
+   "t": 0.5,
+   "z": -5.6,
+   "size": [
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "cell": 3,
+   "edge": "E",
+   "t": 0.76,
+   "z": -6.0,
+   "size": [
+    1.1,
+    1.1
+   ]
+  },
+  {
+   "cell": 7,
+   "edge": "W",
+   "t": 0.6,
+   "z": -6.0,
+   "size": [
+    1.2,
+    0.9
+   ]
+  },
+  {
+   "cell": 1,
+   "edge": "S",
+   "t": 0.6,
+   "z": -6.0,
+   "size": [
+    1.1,
+    0.8
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A17_Upper_N_0",
+  "UPG_A17_Band_N_0",
+  "UPG_A17_Stripe_N_0",
+  "UPG_A17_Upper_E_0",
+  "UPG_A17_Band_E_0",
+  "UPG_A17_Stripe_E_0",
+  "UPG_A17_Upper_E_1",
+  "UPG_A17_Band_E_1",
+  "UPG_A17_Stripe_E_1",
+  "UPG_A17_Upper_S_0",
+  "UPG_A17_Band_S_0",
+  "UPG_A17_Stripe_S_0",
+  "UPG_A17_Upper_W_0",
+  "UPG_A17_Band_W_0",
+  "UPG_A17_Stripe_W_0",
+  "UPG_A17_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A17_Stain_0",
+  "UPG_A17_Stain_1",
+  "UPG_A17_Stain_2",
+  "UPG_A17_Stain_3"
+ ]
+}

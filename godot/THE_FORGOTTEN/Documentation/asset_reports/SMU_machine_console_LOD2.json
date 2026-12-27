@@ -1,0 +1,60 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_machine_console_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_machine_console_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 25,
+ "vertices": 41,
+ "materials": [
+  "U_steel_blue",
+  "U_plastic_dark",
+  "U_steel_dark",
+  "U_screen_blue",
+  "U_toy_blue",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_toy_green",
+  "U_steel",
+  "U_emergency_red",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  19.275,
+  14.62,
+  0.005
+ ],
+ "bounds_max": [
+  20.725,
+  15.35,
+  1.51
+ ],
+ "nodes": [
+  {
+   "name": "SMU_machine_console_LOD2",
+   "tris": 25,
+   "materials": [
+    "U_steel_blue",
+    "U_plastic_dark",
+    "U_steel_dark",
+    "U_screen_blue",
+    "U_toy_blue",
+    "U_toy_red",
+    "U_toy_yellow",
+    "U_toy_green",
+    "U_steel",
+    "U_emergency_red",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 11,
+ "size": [
+  1.45,
+  0.73,
+  1.505
+ ],
+ "glb_bytes": 12032
+}

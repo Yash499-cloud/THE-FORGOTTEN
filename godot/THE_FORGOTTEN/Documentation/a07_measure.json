@@ -1,0 +1,18 @@
+{
+ "scene": "res://Scenes/Areas/A07_Toy_Showroom.tscn",
+ "renderer": "mobile",
+ "renderer_runtime_banner": "Forward Mobile - Vulkan 1.4.318 - llvmpipe (software, T4 CPU)",
+ "load_ms_in_engine": 1449.768,
+ "mesh_instances": 124,
+ "surfaces": 187,
+ "triangles": 6804,
+ "unique_materials_in_scene": 26,
+ "lights": 13,
+ "shadowed_lights": 4,
+ "draw_calls_frame": 159,
+ "primitives_frame": 26720,
+ "objects_frame": 159,
+ "video_mem_used_bytes": 346508864,
+ "static_mem_bytes": 73799473,
+ "note": "Measured on Colab T4 runtime with software Vulkan (llvmpipe) at 1280x720. Not a phone measurement; no FPS claim."
+}

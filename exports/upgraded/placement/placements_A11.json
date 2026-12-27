@@ -1,0 +1,255 @@
+{
+ "id": "A11",
+ "theme": "Toy Testing Arena - safety trials that went wrong",
+ "placed": [
+  {
+   "kind": "toy_display",
+   "x": -186.1,
+   "y": 76.9,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "machine_console",
+   "x": -195.7,
+   "y": 71.9,
+   "z": 0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "showroom_display",
+   "x": -174.3,
+   "y": 71.9,
+   "z": 0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "toy_doll",
+   "x": -190.0,
+   "y": 75.0,
+   "z": 0.0,
+   "rot": 40,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "toy_doll",
+   "x": -179.5,
+   "y": 79.0,
+   "z": 0.0,
+   "rot": 160,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "teddy_bear",
+   "x": -189.0,
+   "y": 82.0,
+   "z": 0.0,
+   "rot": 75,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "teddy_bear",
+   "x": -181.0,
+   "y": 72.0,
+   "z": 0.0,
+   "rot": 200,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "toy_parts",
+   "x": -184.0,
+   "y": 81.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.6,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "toy_parts",
+   "x": -187.0,
+   "y": 73.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.4,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -177.95,
+   "y": 82.45,
+   "z": 0.0,
+   "rot": 30,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -191.5,
+   "y": 78.0,
+   "z": 0.0,
+   "rot": 160,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "employee_board",
+   "x": -192.75,
+   "y": 92.15,
+   "z": 0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -185.0,
+   "y": 93.81,
+   "z": 3.8,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "security_camera",
+   "x": -173.19,
+   "y": 85.5,
+   "z": 4.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -183.5,
+   "y": 77.0,
+   "z": 7.92,
+   "rot": 0,
+   "scale": 1.1,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -185.0,
+   "y": 72.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.5,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -183.0,
+   "y": 71.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.6,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "warning_board",
+   "x": -190.0,
+   "y": 71.0,
+   "z": 0.0,
+   "rot": 180,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 8,
+   "edge": "N",
+   "t": 0.5,
+   "z": 4.0,
+   "size": [
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "cell": 0,
+   "edge": "N",
+   "t": 0.15,
+   "z": 4.2,
+   "size": [
+    2.1,
+    1.7
+   ]
+  },
+  {
+   "cell": 3,
+   "edge": "W",
+   "t": 0.72,
+   "z": 3.3,
+   "size": [
+    1.2,
+    1.2
+   ]
+  },
+  {
+   "cell": 2,
+   "edge": "E",
+   "t": 0.55,
+   "z": 3.2,
+   "size": [
+    1.2,
+    1.2
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A11_Upper_N_0",
+  "UPG_A11_Band_N_0",
+  "UPG_A11_Stripe_N_0",
+  "UPG_A11_Upper_N_1",
+  "UPG_A11_Band_N_1",
+  "UPG_A11_Stripe_N_1",
+  "UPG_A11_Upper_E_0",
+  "UPG_A11_Band_E_0",
+  "UPG_A11_Stripe_E_0",
+  "UPG_A11_Upper_E_1",
+  "UPG_A11_Band_E_1",
+  "UPG_A11_Stripe_E_1",
+  "UPG_A11_Upper_S_0",
+  "UPG_A11_Band_S_0",
+  "UPG_A11_Stripe_S_0",
+  "UPG_A11_Upper_W_0",
+  "UPG_A11_Band_W_0",
+  "UPG_A11_Stripe_W_0",
+  "UPG_A11_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A11_Stain_0",
+  "UPG_A11_Stain_1",
+  "UPG_A11_Stain_2"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_fuse_panel_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_fuse_panel_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 34,
+ "vertices": 66,
+ "materials": [
+  "U_steel_dark",
+  "U_plastic_dark",
+  "U_cream",
+  "U_steel",
+  "U_rubber",
+  "U_em_green",
+  "U_em_amber",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_rust_orange"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  15.2,
+  9.7558,
+  0.03
+ ],
+ "bounds_max": [
+  16.8,
+  10.22,
+  1.93
+ ],
+ "nodes": [
+  {
+   "name": "SMU_fuse_panel_LOD2",
+   "tris": 34,
+   "materials": [
+    "U_steel_dark",
+    "U_plastic_dark",
+    "U_cream",
+    "U_steel",
+    "U_rubber",
+    "U_em_green",
+    "U_em_amber",
+    "U_em_red",
+    "U_emergency_red",
+    "U_paper",
+    "U_rust_orange"
+   ]
+  }
+ ],
+ "material_count": 11,
+ "size": [
+  1.6,
+  0.4642,
+  1.9
+ ],
+ "glb_bytes": 13448
+}

@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx_lod/LOD2/SM_barrel_LOD2.fbx",
+ "output": "/content/tf_out/glb/SM_barrel_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 20,
+ "vertices": 22,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  4.68,
+  -0.3113,
+  -0.0
+ ],
+ "bounds_max": [
+  5.32,
+  0.3108,
+  0.9035
+ ],
+ "nodes": [
+  {
+   "name": "SM_barrel",
+   "tris": 20,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  0.64,
+  0.6221,
+  0.9035
+ ],
+ "glb_bytes": 2736
+}

@@ -1,0 +1,23 @@
+== old menu rc=0
+[QA_SUMMARY] mode=menu pass=7 fail=0
+== old world rc=1
+[QA] FAIL player.walk_moves | moved=0.04
+[QA] FAIL pause.opens | 
+[QA_SUMMARY] mode=world pass=13 fail=2
+== old opening_auto rc=0
+[QA_SUMMARY] mode=opening_auto pass=8 fail=0
+== export start 05:31:15 JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+export rc=0
+Signed
+
+	export: step 105: Verifying APK...
+export: end
+total 106964
+drwx------ 2 105135684 1001     4096 Dec 27 05:31 .
+drwx------ 3 105135684 1001     4096 Dec 27 02:03 ..
+-rw-r--r-- 1 105135684 1001 54515635 Dec 27 02:17 THE_FORGOTTEN_v1.2_ROOT_CAUSE_FIX.apk
+-rw-r--r-- 1 105135684 1001      139 Dec 27 02:20 THE_FORGOTTEN_v1.2_ROOT_CAUSE_FIX.apk.sha256
+-rw-r--r-- 1 root      root 54561015 Dec 27 05:31 THE_FORGOTTEN_v1.3_GAMEFLOW_FIX.apk
+-rw-r--r-- 1 root      root   436146 Dec 27 05:31 THE_FORGOTTEN_v1.3_GAMEFLOW_FIX.apk.idsig
+6bd63030399864536d2f5ee01aedd6216ce24352f2dba17b145fb4501f0121f2  builds/android/THE_FORGOTTEN_v1.3_GAMEFLOW_FIX.apk
+DONE2

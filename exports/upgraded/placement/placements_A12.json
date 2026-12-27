@@ -1,0 +1,252 @@
+{
+ "id": "A12",
+ "theme": "Maintenance Workshop - valve and pressure puzzle",
+ "placed": [
+  {
+   "kind": "valve_manifold",
+   "x": -205.1,
+   "y": 114.9,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "pressure_gauge",
+   "x": -201.85,
+   "y": 115.95,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "clue_board_gauges",
+   "x": -206.8,
+   "y": 117.4,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "machine_console",
+   "x": -219.6,
+   "y": 110.96,
+   "z": 0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "pipe_cluster",
+   "x": -209.1,
+   "y": 129.2,
+   "z": 0.18,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "pipe_cluster",
+   "x": -187.8,
+   "y": 123.84,
+   "z": 0.18,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -203.32,
+   "y": 102.19,
+   "z": 2.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -220.81,
+   "y": 114.1,
+   "z": 3.6,
+   "rot": 270,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -210.0,
+   "y": 112.0,
+   "z": 0.0,
+   "rot": 60,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -188.4,
+   "y": 117.4,
+   "z": 0,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "pallet_stack",
+   "x": -213.1,
+   "y": 127.5,
+   "z": 0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": -214.2,
+   "y": 103.3,
+   "z": 0,
+   "rot": 180,
+   "scale": 0.9,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -200.0,
+   "y": 112.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.3,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": -187.19,
+   "y": 107.6,
+   "z": 1.1,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -200.6,
+   "y": 118.0,
+   "z": 6.92,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "ceiling_fan",
+   "x": -210.8,
+   "y": 114.0,
+   "z": 6.92,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "toy_parts",
+   "x": -209.0,
+   "y": 121.0,
+   "z": 0.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "archive_box",
+   "x": -198.0,
+   "y": 121.0,
+   "z": 0.0,
+   "rot": 25,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 11,
+   "edge": "N",
+   "t": 0.55,
+   "z": 4.2,
+   "size": [
+    1.8,
+    1.8
+   ]
+  },
+  {
+   "cell": 2,
+   "edge": "W",
+   "t": 0.75,
+   "z": 4.0,
+   "size": [
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "cell": 0,
+   "edge": "E",
+   "t": 0.3,
+   "z": 4.1,
+   "size": [
+    2.2,
+    1.8
+   ]
+  },
+  {
+   "cell": 7,
+   "edge": "S",
+   "t": 0.78,
+   "z": 3.6,
+   "size": [
+    1.2,
+    0.9
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A12_Upper_N_0",
+  "UPG_A12_Band_N_0",
+  "UPG_A12_Stripe_N_0",
+  "UPG_A12_Upper_E_0",
+  "UPG_A12_Band_E_0",
+  "UPG_A12_Stripe_E_0",
+  "UPG_A12_Upper_S_0",
+  "UPG_A12_Band_S_0",
+  "UPG_A12_Stripe_S_0",
+  "UPG_A12_Upper_W_0",
+  "UPG_A12_Band_W_0",
+  "UPG_A12_Stripe_W_0",
+  "UPG_A12_Upper_W_1",
+  "UPG_A12_Band_W_1",
+  "UPG_A12_Stripe_W_1",
+  "UPG_A12_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A12_Stain_0",
+  "UPG_A12_Stain_1",
+  "UPG_A12_Stain_2"
+ ]
+}

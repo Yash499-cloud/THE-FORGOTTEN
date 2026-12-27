@@ -1,0 +1,1566 @@
+[
+ {
+  "asset": "SMU_access_panel",
+  "kind": "access_panel",
+  "fbx": "assets_fbx/SMU_access_panel.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_access_panel_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_access_panel_LOD2.fbx",
+  "tris_lod0": 120,
+  "tris_lod1": 60,
+  "tris_lod2": 30,
+  "bytes": 34348,
+  "size_m": [
+   0.98,
+   0.43,
+   1.65
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_plastic_dark",
+   "U_screen_blue",
+   "U_toy_blue",
+   "U_toy_red",
+   "U_toy_yellow",
+   "U_toy_green",
+   "U_em_green",
+   "U_company_blue"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.78,
+    0.52,
+    0.22,
+    1.56
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_archive_box",
+  "kind": "archive_box",
+  "fbx": "assets_fbx/SMU_archive_box.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_archive_box_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_archive_box_LOD2.fbx",
+  "tris_lod0": 48,
+  "tris_lod1": 24,
+  "tris_lod2": 12,
+  "bytes": 24236,
+  "size_m": [
+   0.53,
+   0.43,
+   0.41
+  ],
+  "materials": [
+   "U_cardboard",
+   "U_paper",
+   "U_cream"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_broken_chair",
+  "kind": "broken_chair",
+  "fbx": "assets_fbx/SMU_broken_chair.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_broken_chair_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_broken_chair_LOD2.fbx",
+  "tris_lod0": 60,
+  "tris_lod1": 30,
+  "tris_lod2": 14,
+  "bytes": 22316,
+  "size_m": [
+   0.68,
+   0.66,
+   0.77
+  ],
+  "materials": [
+   "U_company_blue",
+   "U_steel_dark"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.3,
+    0.32,
+    0.32,
+    0.6
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_cardboard_box",
+  "kind": "cardboard_box",
+  "fbx": "assets_fbx/SMU_cardboard_box.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_cardboard_box_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_cardboard_box_LOD2.fbx",
+  "tris_lod0": 60,
+  "tris_lod1": 30,
+  "tris_lod2": 14,
+  "bytes": 22252,
+  "size_m": [
+   0.72,
+   0.6,
+   0.52
+  ],
+  "materials": [
+   "U_cardboard",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.25,
+    0.36,
+    0.3,
+    0.5
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_ceiling_fan",
+  "kind": "ceiling_fan",
+  "fbx": "assets_fbx/SMU_ceiling_fan.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_ceiling_fan_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_ceiling_fan_LOD2.fbx",
+  "tris_lod0": 200,
+  "tris_lod1": 100,
+  "tris_lod2": 50,
+  "bytes": 28620,
+  "size_m": [
+   1.9,
+   1.9,
+   0.6
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_steel",
+   "U_steel_blue",
+   "U_rubber"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_clue_board_experiment",
+  "kind": "clue_board_experiment",
+  "fbx": "assets_fbx/SMU_clue_board_experiment.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_experiment_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_experiment_LOD2.fbx",
+  "tris_lod0": 336,
+  "tris_lod1": 168,
+  "tris_lod2": 84,
+  "bytes": 34620,
+  "size_m": [
+   1.7,
+   0.28,
+   1.9
+  ],
+  "materials": [
+   "U_dark_grey",
+   "U_steel_dark",
+   "U_paper",
+   "U_glass",
+   "U_em_green",
+   "U_em_blue",
+   "U_em_red"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.95,
+    0.9,
+    0.14,
+    1.9
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_clue_board_gauges",
+  "kind": "clue_board_gauges",
+  "fbx": "assets_fbx/SMU_clue_board_gauges.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_gauges_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_gauges_LOD2.fbx",
+  "tris_lod0": 408,
+  "tris_lod1": 204,
+  "tris_lod2": 102,
+  "bytes": 38604,
+  "size_m": [
+   1.7,
+   0.17,
+   1.9
+  ],
+  "materials": [
+   "U_dark_grey",
+   "U_steel_dark",
+   "U_paper",
+   "U_rust_orange",
+   "U_plastic_dark",
+   "U_teal",
+   "U_emergency_red"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.95,
+    0.9,
+    0.14,
+    1.9
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_clue_board_sequence",
+  "kind": "clue_board_sequence",
+  "fbx": "assets_fbx/SMU_clue_board_sequence.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_sequence_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_sequence_LOD2.fbx",
+  "tris_lod0": 264,
+  "tris_lod1": 132,
+  "tris_lod2": 66,
+  "bytes": 34284,
+  "size_m": [
+   1.7,
+   0.14,
+   1.9
+  ],
+  "materials": [
+   "U_dark_grey",
+   "U_steel_dark",
+   "U_paper",
+   "U_toy_blue",
+   "U_toy_red",
+   "U_toy_yellow",
+   "U_toy_green"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.95,
+    0.9,
+    0.14,
+    1.9
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_clue_board_switches",
+  "kind": "clue_board_switches",
+  "fbx": "assets_fbx/SMU_clue_board_switches.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_switches_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_switches_LOD2.fbx",
+  "tris_lod0": 236,
+  "tris_lod1": 118,
+  "tris_lod2": 58,
+  "bytes": 37820,
+  "size_m": [
+   1.7,
+   0.15,
+   1.9
+  ],
+  "materials": [
+   "U_dark_grey",
+   "U_steel_dark",
+   "U_paper",
+   "U_toy_blue",
+   "U_steel",
+   "U_rust_orange",
+   "U_emergency_red",
+   "U_toy_green",
+   "U_em_amber"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.95,
+    0.9,
+    0.14,
+    1.9
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_clue_board_symbols",
+  "kind": "clue_board_symbols",
+  "fbx": "assets_fbx/SMU_clue_board_symbols.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_clue_board_symbols_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_clue_board_symbols_LOD2.fbx",
+  "tris_lod0": 344,
+  "tris_lod1": 172,
+  "tris_lod2": 86,
+  "bytes": 36060,
+  "size_m": [
+   1.7,
+   0.15,
+   1.9
+  ],
+  "materials": [
+   "U_dark_grey",
+   "U_steel_dark",
+   "U_paper",
+   "U_toy_red",
+   "U_toy_blue",
+   "U_toy_yellow",
+   "U_toy_green"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.95,
+    0.9,
+    0.14,
+    1.9
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_computer_workstation",
+  "kind": "computer_workstation",
+  "fbx": "assets_fbx/SMU_computer_workstation.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_computer_workstation_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_computer_workstation_LOD2.fbx",
+  "tris_lod0": 172,
+  "tris_lod1": 86,
+  "tris_lod2": 42,
+  "bytes": 36012,
+  "size_m": [
+   1.8,
+   0.8,
+   1.22
+  ],
+  "materials": [
+   "U_wood",
+   "U_steel_dark",
+   "U_steel",
+   "U_screen_blue",
+   "U_plastic_dark",
+   "U_paper",
+   "U_em_blue",
+   "U_cream"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.48,
+    0.95,
+    0.45,
+    0.96
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_crt_monitor",
+  "kind": "crt_monitor",
+  "fbx": "assets_fbx/SMU_crt_monitor.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_crt_monitor_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_crt_monitor_LOD2.fbx",
+  "tris_lod0": 60,
+  "tris_lod1": 30,
+  "tris_lod2": 14,
+  "bytes": 27324,
+  "size_m": [
+   0.52,
+   0.53,
+   0.71
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_steel",
+   "U_screen_green",
+   "U_plastic_dark",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.35,
+    0.35,
+    0.28,
+    0.7
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_emergency_light",
+  "kind": "emergency_light",
+  "fbx": "assets_fbx/SMU_emergency_light.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_emergency_light_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_emergency_light_LOD2.fbx",
+  "tris_lod0": 108,
+  "tris_lod1": 54,
+  "tris_lod2": 26,
+  "bytes": 21500,
+  "size_m": [
+   0.6,
+   0.17,
+   0.22
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_em_red"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_employee_board",
+  "kind": "employee_board",
+  "fbx": "assets_fbx/SMU_employee_board.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_employee_board_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_employee_board_LOD2.fbx",
+  "tris_lod0": 192,
+  "tris_lod1": 96,
+  "tris_lod2": 48,
+  "bytes": 35212,
+  "size_m": [
+   1.7,
+   0.12,
+   1.9
+  ],
+  "materials": [
+   "U_wood",
+   "U_steel_dark",
+   "U_emergency_red",
+   "U_paper",
+   "U_toy_red",
+   "U_cream",
+   "U_toy_yellow"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.95,
+    0.9,
+    0.14,
+    1.9
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_experiment_container",
+  "kind": "experiment_container",
+  "fbx": "assets_fbx/SMU_experiment_container.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_experiment_container_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_experiment_container_LOD2.fbx",
+  "tris_lod0": 304,
+  "tris_lod1": 152,
+  "tris_lod2": 76,
+  "bytes": 36700,
+  "size_m": [
+   1.32,
+   1.32,
+   2.51
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_glass_dirty",
+   "U_em_green",
+   "U_rust",
+   "U_rust_orange",
+   "U_steel",
+   "U_paper",
+   "U_em_amber"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    1.15,
+    0.66,
+    0.66,
+    2.3
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_experiment_container_blue",
+  "kind": "experiment_container_blue",
+  "fbx": "assets_fbx/SMU_experiment_container_blue.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_experiment_container_blue_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_experiment_container_blue_LOD2.fbx",
+  "tris_lod0": 304,
+  "tris_lod1": 152,
+  "tris_lod2": 76,
+  "bytes": 36700,
+  "size_m": [
+   1.32,
+   1.32,
+   2.51
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_glass_dirty",
+   "U_em_blue",
+   "U_rust",
+   "U_rust_orange",
+   "U_steel",
+   "U_paper",
+   "U_em_amber"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    1.15,
+    0.66,
+    0.66,
+    2.3
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_experiment_container_red",
+  "kind": "experiment_container_red",
+  "fbx": "assets_fbx/SMU_experiment_container_red.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_experiment_container_red_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_experiment_container_red_LOD2.fbx",
+  "tris_lod0": 304,
+  "tris_lod1": 152,
+  "tris_lod2": 76,
+  "bytes": 36700,
+  "size_m": [
+   1.32,
+   1.32,
+   2.51
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_glass_dirty",
+   "U_em_red",
+   "U_rust",
+   "U_rust_orange",
+   "U_steel",
+   "U_paper",
+   "U_em_amber"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    1.15,
+    0.66,
+    0.66,
+    2.3
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_filing_cabinet",
+  "kind": "filing_cabinet",
+  "fbx": "assets_fbx/SMU_filing_cabinet.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_filing_cabinet_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_filing_cabinet_LOD2.fbx",
+  "tris_lod0": 156,
+  "tris_lod1": 78,
+  "tris_lod2": 38,
+  "bytes": 29244,
+  "size_m": [
+   0.8,
+   0.62,
+   1.75
+  ],
+  "materials": [
+   "U_dark_grey",
+   "U_steel_blue",
+   "U_steel_dark",
+   "U_paper",
+   "U_steel_white"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.9,
+    0.42,
+    0.3,
+    1.8
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_fire_extinguisher",
+  "kind": "fire_extinguisher",
+  "fbx": "assets_fbx/SMU_fire_extinguisher.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_fire_extinguisher_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_fire_extinguisher_LOD2.fbx",
+  "tris_lod0": 108,
+  "tris_lod1": 54,
+  "tris_lod2": 26,
+  "bytes": 30188,
+  "size_m": [
+   0.38,
+   0.3,
+   0.8
+  ],
+  "materials": [
+   "U_emergency_red",
+   "U_steel_dark",
+   "U_steel",
+   "U_rubber",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.35,
+    0.2,
+    0.2,
+    0.7
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_fuse_item",
+  "kind": "fuse_item",
+  "fbx": "assets_fbx/SMU_fuse_item.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_fuse_item_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_fuse_item_LOD2.fbx",
+  "tris_lod0": 96,
+  "tris_lod1": 48,
+  "tris_lod2": 24,
+  "bytes": 23900,
+  "size_m": [
+   0.25,
+   0.12,
+   0.11
+  ],
+  "materials": [
+   "U_cream",
+   "U_steel",
+   "U_em_amber"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_fuse_panel",
+  "kind": "fuse_panel",
+  "fbx": "assets_fbx/SMU_fuse_panel.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_fuse_panel_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_fuse_panel_LOD2.fbx",
+  "tris_lod0": 228,
+  "tris_lod1": 114,
+  "tris_lod2": 56,
+  "bytes": 41052,
+  "size_m": [
+   1.6,
+   0.47,
+   1.93
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_plastic_dark",
+   "U_cream",
+   "U_steel",
+   "U_rubber",
+   "U_em_green",
+   "U_em_amber",
+   "U_em_red",
+   "U_emergency_red",
+   "U_paper",
+   "U_rust_orange"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.98,
+    0.82,
+    0.22,
+    1.96
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_glass_partition",
+  "kind": "glass_partition",
+  "fbx": "assets_fbx/SMU_glass_partition.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_glass_partition_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_glass_partition_LOD2.fbx",
+  "tris_lod0": 84,
+  "tris_lod1": 42,
+  "tris_lod2": 20,
+  "bytes": 24348,
+  "size_m": [
+   2.5,
+   0.14,
+   2.6
+  ],
+  "materials": [
+   "U_steel_white",
+   "U_glass_dirty",
+   "U_steel"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    1.3,
+    1.22,
+    0.1,
+    2.6
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_hanging_cables",
+  "kind": "hanging_cables",
+  "fbx": "assets_fbx/SMU_hanging_cables.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_hanging_cables_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_hanging_cables_LOD2.fbx",
+  "tris_lod0": 192,
+  "tris_lod1": 96,
+  "tris_lod2": 48,
+  "bytes": 29308,
+  "size_m": [
+   0.81,
+   0.29,
+   1.29
+  ],
+  "materials": [
+   "U_rust_orange",
+   "U_steel_dark",
+   "U_rubber"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_hidden_document",
+  "kind": "hidden_document",
+  "fbx": "assets_fbx/SMU_hidden_document.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_hidden_document_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_hidden_document_LOD2.fbx",
+  "tris_lod0": 48,
+  "tris_lod1": 24,
+  "tris_lod2": 12,
+  "bytes": 23164,
+  "size_m": [
+   0.34,
+   0.28,
+   0.07
+  ],
+  "materials": [
+   "U_cream",
+   "U_paper",
+   "U_em_amber"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_iv_stand",
+  "kind": "iv_stand",
+  "fbx": "assets_fbx/SMU_iv_stand.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_iv_stand_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_iv_stand_LOD2.fbx",
+  "tris_lod0": 80,
+  "tris_lod1": 40,
+  "tris_lod2": 20,
+  "bytes": 26860,
+  "size_m": [
+   0.56,
+   0.45,
+   1.93
+  ],
+  "materials": [
+   "U_steel",
+   "U_glass_dirty",
+   "U_teal",
+   "U_cream"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_junction_box",
+  "kind": "junction_box",
+  "fbx": "assets_fbx/SMU_junction_box.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_junction_box_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_junction_box_LOD2.fbx",
+  "tris_lod0": 144,
+  "tris_lod1": 72,
+  "tris_lod2": 36,
+  "bytes": 31116,
+  "size_m": [
+   0.62,
+   0.37,
+   1.7
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_steel_blue",
+   "U_em_red",
+   "U_em_green",
+   "U_rust",
+   "U_rubber"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_keycard_reader",
+  "kind": "keycard_reader",
+  "fbx": "assets_fbx/SMU_keycard_reader.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_keycard_reader_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_keycard_reader_LOD2.fbx",
+  "tris_lod0": 48,
+  "tris_lod1": 24,
+  "tris_lod2": 12,
+  "bytes": 24844,
+  "size_m": [
+   0.18,
+   0.11,
+   0.28
+  ],
+  "materials": [
+   "U_plastic_dark",
+   "U_rubber",
+   "U_em_red",
+   "U_em_green"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_lab_console",
+  "kind": "lab_console",
+  "fbx": "assets_fbx/SMU_lab_console.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_lab_console_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_lab_console_LOD2.fbx",
+  "tris_lod0": 252,
+  "tris_lod1": 126,
+  "tris_lod2": 62,
+  "bytes": 37500,
+  "size_m": [
+   1.9,
+   0.83,
+   1.57
+  ],
+  "materials": [
+   "U_steel_white",
+   "U_steel_dark",
+   "U_screen_blue",
+   "U_plastic_dark",
+   "U_steel",
+   "U_glass",
+   "U_toy_green",
+   "U_toy_blue",
+   "U_toy_red"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.6,
+    0.98,
+    0.42,
+    1.2
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_lab_glassware",
+  "kind": "lab_glassware",
+  "fbx": "assets_fbx/SMU_lab_glassware.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_lab_glassware_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_lab_glassware_LOD2.fbx",
+  "tris_lod0": 180,
+  "tris_lod1": 90,
+  "tris_lod2": 44,
+  "bytes": 29500,
+  "size_m": [
+   1.0,
+   0.55,
+   0.36
+  ],
+  "materials": [
+   "U_steel",
+   "U_glass",
+   "U_toy_green",
+   "U_toy_blue",
+   "U_toy_red"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_machine_console",
+  "kind": "machine_console",
+  "fbx": "assets_fbx/SMU_machine_console.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_machine_console_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_machine_console_LOD2.fbx",
+  "tris_lod0": 156,
+  "tris_lod1": 78,
+  "tris_lod2": 38,
+  "bytes": 39452,
+  "size_m": [
+   1.45,
+   0.75,
+   1.5
+  ],
+  "materials": [
+   "U_steel_blue",
+   "U_plastic_dark",
+   "U_steel_dark",
+   "U_screen_blue",
+   "U_toy_blue",
+   "U_toy_red",
+   "U_toy_yellow",
+   "U_toy_green",
+   "U_steel",
+   "U_emergency_red",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.6,
+    0.72,
+    0.4,
+    1.2
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_medical_monitor",
+  "kind": "medical_monitor",
+  "fbx": "assets_fbx/SMU_medical_monitor.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_medical_monitor_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_medical_monitor_LOD2.fbx",
+  "tris_lod0": 68,
+  "tris_lod1": 34,
+  "tris_lod2": 16,
+  "bytes": 25900,
+  "size_m": [
+   0.52,
+   0.5,
+   1.74
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_steel",
+   "U_steel_white",
+   "U_screen_green",
+   "U_em_red"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.85,
+    0.3,
+    0.22,
+    1.7
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_memory_archive",
+  "kind": "memory_archive",
+  "fbx": "assets_fbx/SMU_memory_archive.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_memory_archive_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_memory_archive_LOD2.fbx",
+  "tris_lod0": 136,
+  "tris_lod1": 68,
+  "tris_lod2": 34,
+  "bytes": 27804,
+  "size_m": [
+   1.87,
+   1.14,
+   2.51
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_em_blue",
+   "U_screen_blue",
+   "U_steel",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    1.15,
+    0.56,
+    0.42,
+    2.3
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_pallet_stack",
+  "kind": "pallet_stack",
+  "fbx": "assets_fbx/SMU_pallet_stack.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_pallet_stack_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_pallet_stack_LOD2.fbx",
+  "tris_lod0": 192,
+  "tris_lod1": 96,
+  "tris_lod2": 48,
+  "bytes": 27004,
+  "size_m": [
+   1.2,
+   1.0,
+   0.97
+  ],
+  "materials": [
+   "U_wood",
+   "U_cardboard",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.48,
+    0.64,
+    0.54,
+    0.96
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_paper_scatter",
+  "kind": "paper_scatter",
+  "fbx": "assets_fbx/SMU_paper_scatter.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_paper_scatter_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_paper_scatter_LOD2.fbx",
+  "tris_lod0": 84,
+  "tris_lod1": 42,
+  "tris_lod2": 20,
+  "bytes": 22428,
+  "size_m": [
+   1.01,
+   0.7,
+   0.01
+  ],
+  "materials": [
+   "U_paper",
+   "U_cream"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_pressure_gauge",
+  "kind": "pressure_gauge",
+  "fbx": "assets_fbx/SMU_pressure_gauge.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_pressure_gauge_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_pressure_gauge_LOD2.fbx",
+  "tris_lod0": 316,
+  "tris_lod1": 158,
+  "tris_lod2": 78,
+  "bytes": 34156,
+  "size_m": [
+   0.82,
+   0.48,
+   2.38
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_teal",
+   "U_rust",
+   "U_rust_orange",
+   "U_paper",
+   "U_emergency_red"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.98,
+    0.26,
+    0.2,
+    1.96
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_puddle",
+  "kind": "puddle",
+  "fbx": "assets_fbx/SMU_puddle.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_puddle_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_puddle_LOD2.fbx",
+  "tris_lod0": 64,
+  "tris_lod1": 32,
+  "tris_lod2": 16,
+  "bytes": 20140,
+  "size_m": [
+   1.18,
+   0.84,
+   0.01
+  ],
+  "materials": [
+   "U_water"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_security_camera",
+  "kind": "security_camera",
+  "fbx": "assets_fbx/SMU_security_camera.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_security_camera_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_security_camera_LOD2.fbx",
+  "tris_lod0": 80,
+  "tris_lod1": 40,
+  "tris_lod2": 20,
+  "bytes": 27340,
+  "size_m": [
+   0.17,
+   0.69,
+   0.21
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_steel",
+   "U_steel_white",
+   "U_plastic_dark",
+   "U_em_red"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_showroom_display",
+  "kind": "showroom_display",
+  "fbx": "assets_fbx/SMU_showroom_display.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_showroom_display_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_showroom_display_LOD2.fbx",
+  "tris_lod0": 220,
+  "tris_lod1": 110,
+  "tris_lod2": 54,
+  "bytes": 33932,
+  "size_m": [
+   2.04,
+   0.94,
+   1.7
+  ],
+  "materials": [
+   "U_cream",
+   "U_toy_yellow",
+   "U_company_blue",
+   "U_toy_red",
+   "U_toy_blue",
+   "U_toy_green",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.5,
+    1.05,
+    0.48,
+    1.0
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_shrine_lamp",
+  "kind": "shrine_lamp",
+  "fbx": "assets_fbx/SMU_shrine_lamp.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_shrine_lamp_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_shrine_lamp_LOD2.fbx",
+  "tris_lod0": 116,
+  "tris_lod1": 58,
+  "tris_lod2": 28,
+  "bytes": 29772,
+  "size_m": [
+   0.3,
+   0.3,
+   0.5
+  ],
+  "materials": [
+   "U_rust",
+   "U_steel_dark",
+   "U_glass",
+   "U_em_green",
+   "U_rust_orange",
+   "U_steel"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_switchboard",
+  "kind": "switchboard",
+  "fbx": "assets_fbx/SMU_switchboard.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_switchboard_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_switchboard_LOD2.fbx",
+  "tris_lod0": 336,
+  "tris_lod1": 168,
+  "tris_lod2": 84,
+  "bytes": 41964,
+  "size_m": [
+   2.0,
+   0.57,
+   2.0
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_plastic_dark",
+   "U_rust_orange",
+   "U_toy_blue",
+   "U_steel",
+   "U_emergency_red",
+   "U_toy_green",
+   "U_em_amber",
+   "U_em_green",
+   "U_em_red",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    1.0,
+    0.98,
+    0.24,
+    2.0
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_symbol_box_blue",
+  "kind": "symbol_box_blue",
+  "fbx": "assets_fbx/SMU_symbol_box_blue.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_blue_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_blue_LOD2.fbx",
+  "tris_lod0": 84,
+  "tris_lod1": 42,
+  "tris_lod2": 20,
+  "bytes": 24796,
+  "size_m": [
+   0.72,
+   0.61,
+   0.48
+  ],
+  "materials": [
+   "U_cardboard",
+   "U_toy_blue",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.25,
+    0.36,
+    0.3,
+    0.5
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_symbol_box_green",
+  "kind": "symbol_box_green",
+  "fbx": "assets_fbx/SMU_symbol_box_green.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_green_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_green_LOD2.fbx",
+  "tris_lod0": 72,
+  "tris_lod1": 36,
+  "tris_lod2": 18,
+  "bytes": 24524,
+  "size_m": [
+   0.72,
+   0.61,
+   0.48
+  ],
+  "materials": [
+   "U_cardboard",
+   "U_toy_green",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.25,
+    0.36,
+    0.3,
+    0.5
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_symbol_box_red",
+  "kind": "symbol_box_red",
+  "fbx": "assets_fbx/SMU_symbol_box_red.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_red_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_red_LOD2.fbx",
+  "tris_lod0": 60,
+  "tris_lod1": 30,
+  "tris_lod2": 14,
+  "bytes": 24508,
+  "size_m": [
+   0.72,
+   0.61,
+   0.48
+  ],
+  "materials": [
+   "U_cardboard",
+   "U_toy_red",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.25,
+    0.36,
+    0.3,
+    0.5
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_symbol_box_yellow",
+  "kind": "symbol_box_yellow",
+  "fbx": "assets_fbx/SMU_symbol_box_yellow.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_symbol_box_yellow_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_symbol_box_yellow_LOD2.fbx",
+  "tris_lod0": 64,
+  "tris_lod1": 32,
+  "tris_lod2": 16,
+  "bytes": 24716,
+  "size_m": [
+   0.72,
+   0.63,
+   0.48
+  ],
+  "materials": [
+   "U_cardboard",
+   "U_toy_yellow",
+   "U_paper"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.25,
+    0.36,
+    0.3,
+    0.5
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_teddy_bear",
+  "kind": "teddy_bear",
+  "fbx": "assets_fbx/SMU_teddy_bear.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_teddy_bear_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_teddy_bear_LOD2.fbx",
+  "tris_lod0": 180,
+  "tris_lod1": 90,
+  "tris_lod2": 44,
+  "bytes": 27228,
+  "size_m": [
+   0.7,
+   0.27,
+   0.7
+  ],
+  "materials": [
+   "U_cardboard",
+   "U_cream",
+   "U_plastic_dark"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_toy_display",
+  "kind": "toy_display",
+  "fbx": "assets_fbx/SMU_toy_display.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_toy_display_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_toy_display_LOD2.fbx",
+  "tris_lod0": 244,
+  "tris_lod1": 122,
+  "tris_lod2": 60,
+  "bytes": 34300,
+  "size_m": [
+   2.44,
+   1.0,
+   1.07
+  ],
+  "materials": [
+   "U_cream",
+   "U_company_blue",
+   "U_toy_yellow",
+   "U_toy_blue",
+   "U_paper",
+   "U_toy_red",
+   "U_toy_green"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.36,
+    1.25,
+    0.52,
+    0.72
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_toy_doll",
+  "kind": "toy_doll",
+  "fbx": "assets_fbx/SMU_toy_doll.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_toy_doll_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_toy_doll_LOD2.fbx",
+  "tris_lod0": 156,
+  "tris_lod1": 78,
+  "tris_lod2": 38,
+  "bytes": 26812,
+  "size_m": [
+   0.5,
+   0.23,
+   0.73
+  ],
+  "materials": [
+   "U_toy_red",
+   "U_cream",
+   "U_plastic_dark"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_toy_parts",
+  "kind": "toy_parts",
+  "fbx": "assets_fbx/SMU_toy_parts.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_toy_parts_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_toy_parts_LOD2.fbx",
+  "tris_lod0": 112,
+  "tris_lod1": 56,
+  "tris_lod2": 28,
+  "bytes": 28428,
+  "size_m": [
+   0.87,
+   0.71,
+   0.17
+  ],
+  "materials": [
+   "U_toy_red",
+   "U_toy_blue",
+   "U_toy_yellow",
+   "U_toy_green",
+   "U_cream"
+  ],
+  "collider_boxes": [],
+  "category": "decor"
+ },
+ {
+  "asset": "SMU_valve_manifold",
+  "kind": "valve_manifold",
+  "fbx": "assets_fbx/SMU_valve_manifold.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_valve_manifold_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_valve_manifold_LOD2.fbx",
+  "tris_lod0": 668,
+  "tris_lod1": 334,
+  "tris_lod2": 166,
+  "bytes": 43884,
+  "size_m": [
+   2.3,
+   0.58,
+   1.78
+  ],
+  "materials": [
+   "U_steel_dark",
+   "U_rust_orange",
+   "U_steel",
+   "U_paper",
+   "U_plastic_dark",
+   "U_teal",
+   "U_emergency_red",
+   "U_rust"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.88,
+    1.15,
+    0.22,
+    1.76
+   ]
+  ],
+  "category": "collidable"
+ },
+ {
+  "asset": "SMU_warning_board",
+  "kind": "warning_board",
+  "fbx": "assets_fbx/SMU_warning_board.fbx",
+  "lod1": "assets_fbx_lod/LOD1/SMU_warning_board_LOD1.fbx",
+  "lod2": "assets_fbx_lod/LOD2/SMU_warning_board_LOD2.fbx",
+  "tris_lod0": 84,
+  "tris_lod1": 42,
+  "tris_lod2": 20,
+  "bytes": 24268,
+  "size_m": [
+   1.15,
+   0.68,
+   1.13
+  ],
+  "materials": [
+   "U_plastic_dark",
+   "U_steel_dark",
+   "U_toy_yellow"
+  ],
+  "collider_boxes": [
+   [
+    0,
+    0,
+    0.55,
+    0.6,
+    0.28,
+    1.1
+   ]
+  ],
+  "category": "collidable"
+ }
+]

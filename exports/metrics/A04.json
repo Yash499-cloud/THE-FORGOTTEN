@@ -1,0 +1,24 @@
+{
+ "id": "A04",
+ "name": "Loading Dock",
+ "chapter": 1,
+ "style": "dock",
+ "tris": 3752,
+ "collision_tris": 660,
+ "collision_boxes": 55,
+ "objects": 91,
+ "pillars": 13,
+ "props": 32,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 286364,
+ "collision_fbx_bytes": 16588,
+ "blend_bytes": 1264804,
+ "render_ms": 36373,
+ "render_exists": true,
+ "build_s": 36.5
+}

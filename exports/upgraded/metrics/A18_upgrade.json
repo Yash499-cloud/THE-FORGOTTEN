@@ -1,0 +1,80 @@
+{
+ "id": "A18",
+ "name": "Underground Storage",
+ "chapter": 3,
+ "style": "storage",
+ "theme": "Underground Storage - sealed cabinets and forgotten stock",
+ "story": "Deep storage was sealed after the incident. Overturned pallets, archive boxes and a forgotten toy sit in cold emergency light.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "rust_orange",
+  "floor": "wet_floor"
+ },
+ "upgrade_objects": 52,
+ "upgrade_tris": 2640,
+ "base_tris": 6268,
+ "total_tris": 8908,
+ "base_objects": 115,
+ "colliders_added": 10,
+ "collision_tris_added": 120,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_green",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water",
+  "U_wood"
+ ],
+ "material_count": 23,
+ "signs": 4,
+ "placed_count": 23,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 19,
+ "stains": 4,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A18_0",
+  "flicker": false,
+  "mood": "Underground Storage - sealed cabinets and forgotten stock",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -400.3,
+   97.5,
+   -18.6
+  ],
+  "target": [
+   -423.0,
+   120.0,
+   -19.2
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {},
+ "flicker": false,
+ "fbx": "fbx/areas/A18_Storage_upgraded.fbx",
+ "blend": "blend/areas/A18_Storage.blend",
+ "preview": "previews/areas/A18_Storage_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A18_upgrade.fbx",
+ "build_s": 0.2
+}

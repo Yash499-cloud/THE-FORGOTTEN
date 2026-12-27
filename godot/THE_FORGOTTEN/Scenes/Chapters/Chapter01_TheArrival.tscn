@@ -1,0 +1,56 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A01_Forgotten_Forest_Road.tscn" id="1_7mrrm"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A02_Abandoned_Parking_Lot.tscn" id="2_ispxg"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A03_Security_Checkpoint.tscn" id="3_swg5a"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A04_Loading_Dock.tscn" id="4_646nb"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A05_Main_Reception.tscn" id="5_bcvgb"]
+[ext_resource type="PackedScene" path="res://Scenes/Areas/Area_A06_Office_Wing.tscn" id="6_7vhx5"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C01_Forest_Gate_Path.tscn" id="7_3quys"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C02_Lot_Service_Passage.tscn" id="8_asosq"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C03_Checkpoint_Ramp_Hall.tscn" id="9_qt6kj"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C04_Dock_Access_Tunnel.tscn" id="10_6tt3c"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C05_Reception_Back_Hall.tscn" id="11_hs8cc"]
+[ext_resource type="PackedScene" path="res://Scenes/Corridors/Corridor_C06_Office_Link_Bridge.tscn" id="12_0aqgn"]
+[ext_resource type="PackedScene" path="res://Scenes/SecretRooms/Secret_S01_Office_Storage_Room.tscn" id="13_ak06w"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_uxwmb"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 16.0
+dof_blur_far_transition = 8.0
+dof_blur_amount = 0.028
+
+[node name="Chapter01_TheArrival" type="Node3D"]
+
+[node name="Area_A01_Forgotten_Forest_Road" type="Node3D" parent="." instance=ExtResource("1_7mrrm")]
+
+[node name="Area_A02_Abandoned_Parking_Lot" type="Node3D" parent="." instance=ExtResource("2_ispxg")]
+
+[node name="Area_A03_Security_Checkpoint" type="Node3D" parent="." instance=ExtResource("3_swg5a")]
+
+[node name="Area_A04_Loading_Dock" type="Node3D" parent="." instance=ExtResource("4_646nb")]
+
+[node name="Area_A05_Main_Reception" type="Node3D" parent="." instance=ExtResource("5_bcvgb")]
+
+[node name="Area_A06_Office_Wing" type="Node3D" parent="." instance=ExtResource("6_7vhx5")]
+
+[node name="Corridor_C01_Forest_Gate_Path" type="Node3D" parent="." instance=ExtResource("7_3quys")]
+
+[node name="Corridor_C02_Lot_Service_Passage" type="Node3D" parent="." instance=ExtResource("8_asosq")]
+
+[node name="Corridor_C03_Checkpoint_Ramp_Hall" type="Node3D" parent="." instance=ExtResource("9_qt6kj")]
+
+[node name="Corridor_C04_Dock_Access_Tunnel" type="Node3D" parent="." instance=ExtResource("10_6tt3c")]
+
+[node name="Corridor_C05_Reception_Back_Hall" type="Node3D" parent="." instance=ExtResource("11_hs8cc")]
+
+[node name="Corridor_C06_Office_Link_Bridge" type="Node3D" parent="." instance=ExtResource("12_0aqgn")]
+
+[node name="Secret_S01_Office_Storage_Room" type="Node3D" parent="." instance=ExtResource("13_ak06w")]
+
+[node name="ChapterCamera" type="Camera3D" parent="."]
+transform = Transform3D(-1, 3.2119e-09, -8.73638e-08, 0, 0.999325, 0.0367399, 8.74228e-08, 0.0367399, -0.999325, 0, 3.2, 2.8)
+attributes = SubResource("CameraAttributesPractical_uxwmb")
+current = true
+fov = 56.11
+far = 120.0

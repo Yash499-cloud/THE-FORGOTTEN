@@ -1,0 +1,22 @@
+# Godot 4
+.godot/
+
+# Generated builds / packages
+builds/
+dist/
+*.apk
+*.aab
+*.ipa
+
+# Backups and checkpoints
+backups/
+*.tar.gz
+*.zip
+
+# Temporary / cache
+*.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

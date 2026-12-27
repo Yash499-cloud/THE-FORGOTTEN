@@ -1,0 +1,46 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_iv_stand_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_iv_stand_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 10,
+ "vertices": 22,
+ "materials": [
+  "U_steel",
+  "U_glass_dirty",
+  "U_teal",
+  "U_cream"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -0.25,
+  14.775,
+  0.0217
+ ],
+ "bounds_max": [
+  0.31,
+  15.225,
+  1.93
+ ],
+ "nodes": [
+  {
+   "name": "SMU_iv_stand_LOD2",
+   "tris": 10,
+   "materials": [
+    "U_steel",
+    "U_glass_dirty",
+    "U_teal",
+    "U_cream"
+   ]
+  }
+ ],
+ "material_count": 4,
+ "size": [
+  0.56,
+  0.45,
+  1.9083
+ ],
+ "glb_bytes": 4836
+}

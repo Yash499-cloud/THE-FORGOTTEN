@@ -1,0 +1,46 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_keycard_reader_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_keycard_reader_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 9,
+ "vertices": 14,
+ "materials": [
+  "U_plastic_dark",
+  "U_rubber",
+  "U_em_red",
+  "U_em_green"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  7.91,
+  15.0,
+  -0.14
+ ],
+ "bounds_max": [
+  8.09,
+  15.1033,
+  0.14
+ ],
+ "nodes": [
+  {
+   "name": "SMU_keycard_reader_LOD2",
+   "tris": 9,
+   "materials": [
+    "U_plastic_dark",
+    "U_rubber",
+    "U_em_red",
+    "U_em_green"
+   ]
+  }
+ ],
+ "material_count": 4,
+ "size": [
+  0.18,
+  0.1033,
+  0.28
+ ],
+ "glb_bytes": 4952
+}

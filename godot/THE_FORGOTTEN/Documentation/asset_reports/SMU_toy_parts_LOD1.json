@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_toy_parts_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_toy_parts_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 48,
+ "vertices": 44,
+ "materials": [
+  "U_toy_red",
+  "U_toy_blue",
+  "U_toy_yellow",
+  "U_toy_green",
+  "U_cream"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  27.61,
+  24.6917,
+  0.0004
+ ],
+ "bounds_max": [
+  28.48,
+  25.3883,
+  0.17
+ ],
+ "nodes": [
+  {
+   "name": "SMU_toy_parts_LOD1",
+   "tris": 48,
+   "materials": [
+    "U_toy_red",
+    "U_toy_blue",
+    "U_toy_yellow",
+    "U_toy_green",
+    "U_cream"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.87,
+  0.6966,
+  0.1696
+ ],
+ "glb_bytes": 8572
+}

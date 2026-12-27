@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx/SMU_symbol_box_yellow.fbx",
+ "output": "/content/tf_out/glb/SMU_symbol_box_yellow.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 64,
+ "vertices": 44,
+ "materials": [
+  "U_cardboard",
+  "U_toy_yellow",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  11.64,
+  24.6705,
+  0.01
+ ],
+ "bounds_max": [
+  12.36,
+  25.3,
+  0.495
+ ],
+ "nodes": [
+  {
+   "name": "SMU_symbol_box_yellow",
+   "tris": 64,
+   "materials": [
+    "U_cardboard",
+    "U_toy_yellow",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.72,
+  0.6295,
+  0.485
+ ],
+ "glb_bytes": 7756
+}

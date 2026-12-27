@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_ColorTrim_D.png" id="1_nf2l5"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_ColorTrim_R.png" id="2_co3jq"]
+
+[resource]
+resource_name = "U_color_trim"
+cull_mode = 2
+albedo_color = Color(0.72, 0.76, 0.8, 1)
+albedo_texture = ExtResource("1_nf2l5")
+metallic = 0.12
+roughness = 0.72
+roughness_texture = ExtResource("2_co3jq")
+roughness_texture_channel = 4
+texture_filter = 5

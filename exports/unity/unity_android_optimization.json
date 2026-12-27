@@ -1,0 +1,89 @@
+{
+ "project": "THE FORGOTTEN",
+ "target": "Android ARM64 (low/mid-range first, 4 GB RAM class), URP",
+ "note": "All numbers are targets/budgets from geometry counts. No Android device test was run. No FPS is claimed.",
+ "urp_renderer": {
+  "pipeline": "Universal Render Pipeline (URP) asset created by Editor script",
+  "rendering_path": "Forward+ (falls back to Forward if unsupported)",
+  "msaa": 2,
+  "render_scale": 1.0,
+  "hdr": false,
+  "shadow_distance_m": 30,
+  "main_light_shadow_res": 1024,
+  "additional_light_shadow_res": 1024,
+  "additional_lights_per_object": 4,
+  "shadow_cascades": 1,
+  "soft_shadows": "Quality: low/medium soft shadows on 2 key lights per area; most lights shadow off",
+  "post_processing": "Bloom low, Vignette, Film grain; no motion blur, no depth of field, no SSR",
+  "srp_batcher": true
+ },
+ "quality": {
+  "texture_quality": "half res for Android tier",
+  "v_sync": 0,
+  "anti_aliasing": "FXAA (no TAA on low tier)"
+ },
+ "textures": {
+  "format": "ASTC 6x6 (4x4 for trim/UI if sharper needed)",
+  "max_size": 512,
+  "normal_maps": "ASTC 6x6, sRGB off",
+  "mipmaps": true,
+  "streaming": "optional; total is < 12 MB"
+ },
+ "lod": {
+  "transition_heights": {
+   "lod0": 0.6,
+   "lod1": 0.25,
+   "lod2": 0.08,
+   "culled": 0.01
+  },
+  "cull_distance_m": {
+   "large_architecture": "always",
+   "props": "45-70",
+   "small_props": "35"
+  },
+  "lod1_reduction": 50.0,
+  "lod2_reduction": 75.3
+ },
+ "batching": {
+  "gpu_instancing": true,
+  "static_batching": true,
+  "static_flags": "BatchingStatic + OccludeeStatic + ReflectionProbeStatic on architecture and fixed props; ContributeGI for bake",
+  "instanced_props": "repeated kit props (boxes, pallets, papers, puddles, symbol boxes) via GPU instancing or BatchRendererGroup later"
+ },
+ "occlusion": {
+  "occlusion_culling": true,
+  "bake": "Occlusion Culling bake in Unity after scene import",
+  "data_source": "per-area bounds + portal visibility (exports/placement/level_streaming.json)"
+ },
+ "streaming": {
+  "method": "additive SceneManager loading + optional Addressables",
+  "load_distance_m": 25,
+  "unload_distance_m": 45,
+  "loaded_set": "current area + connected corridors/secrets + next area",
+  "memory_budget_mb": {
+   "area_scene_meshes": 24,
+   "textures_shared": 12,
+   "materials": 2,
+   "lightmaps_per_chapter": "128-192 (1024-2048 lightmap atlas)",
+   "total_scene_target": 64
+  }
+ },
+ "lighting": {
+  "mode": "Baked GI (Progressive CPU lightmapper) + Mixed lights; realtime shadows only on 1-2 key lights",
+  "lightmap_resolution": "2-4 texels/unit floors/walls, 1 texel/unit props",
+  "light_probes": "one LightProbeGroup per area (8-16 probes)",
+  "reflection_probes": "one Box/Sphere ReflectionProbe per area (128-256 px, realtime off)",
+  "fog": "Use URP fog (Fog Mode Exponential Squared, density per area fog.density) + additive fog cards/particles; no volumetric fog",
+  "lights": "176 base lights + upgraded lights; cap 8 active per area"
+ },
+ "collision": {
+  "area": "COL_Axx_upgrade.fbx as MeshCollider (static, non-convex)",
+  "corridors": "COL_CHn_upgrade.fbx in chapter scene",
+  "props": "BoxCollider from collider_boxes; thin overlays (floor finish, stains, signs) no collider",
+  "layer_matrix": "Environment=Default; props on layer 8 (Props) for future physics/gameplay"
+ },
+ "draw_calls": {
+  "target": "<= 60 per area after static batching (area FBX is merged per area; <= 33 material batches max)",
+  "materials": "33 upgraded + 13 base + 1 emissive shared URP materials; SRP Batcher on"
+ }
+}

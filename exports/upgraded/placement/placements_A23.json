@@ -1,0 +1,286 @@
+{
+ "id": "A23",
+ "theme": "Security Control Center - damaged monitors and final lockdown",
+ "placed": [
+  {
+   "kind": "machine_console",
+   "x": -596.65,
+   "y": 127.65,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "computer_workstation",
+   "x": -610.7,
+   "y": 119.55,
+   "z": -21,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "computer_workstation",
+   "x": -579.3,
+   "y": 131.04,
+   "z": -21,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "employee_board",
+   "x": -603.5,
+   "y": 138.7,
+   "z": -21,
+   "rot": 0,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -579.3,
+   "y": 119.0,
+   "z": -21,
+   "rot": 270,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "filing_cabinet",
+   "x": -610.7,
+   "y": 131.6,
+   "z": -21,
+   "rot": 90,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -599.55,
+   "y": 124.55,
+   "z": -21.0,
+   "rot": 50,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "broken_chair",
+   "x": -591.0,
+   "y": 129.0,
+   "z": -21.0,
+   "rot": 140,
+   "scale": 1.0,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -593.0,
+   "y": 123.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.4,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "paper_scatter",
+   "x": -598.0,
+   "y": 129.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "junction_box",
+   "x": -593.3,
+   "y": 112.19,
+   "z": -18.8,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -611.81,
+   "y": 126.0,
+   "z": -17.4,
+   "rot": 270,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "emergency_light",
+   "x": -605.2,
+   "y": 139.81,
+   "z": -17.4,
+   "rot": 180,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "security_camera",
+   "x": -578.19,
+   "y": 133.0,
+   "z": -17.4,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "keycard_reader",
+   "x": -578.19,
+   "y": 130.2,
+   "z": -19.0,
+   "rot": 90,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -600.1,
+   "y": 128.0,
+   "z": -15.58,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "hanging_cables",
+   "x": -588.2,
+   "y": 124.0,
+   "z": -15.58,
+   "rot": 0,
+   "scale": 1.2,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "ceiling_fan",
+   "x": -595.0,
+   "y": 126.0,
+   "z": -15.58,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "fire_extinguisher",
+   "x": -608.6,
+   "y": 112.19,
+   "z": -20.0,
+   "rot": 0,
+   "scale": 1.0,
+   "col": false,
+   "tag": "area"
+  },
+  {
+   "kind": "cardboard_box",
+   "x": -586.5,
+   "y": 113.3,
+   "z": -21,
+   "rot": 180,
+   "scale": 0.9,
+   "col": true,
+   "tag": "area"
+  },
+  {
+   "kind": "puddle",
+   "x": -595.0,
+   "y": 122.0,
+   "z": -21.0,
+   "rot": 0,
+   "scale": 1.6,
+   "col": false,
+   "tag": "area"
+  }
+ ],
+ "billboards": [],
+ "signs": [
+  {
+   "cell": 12,
+   "edge": "N",
+   "t": 0.55,
+   "z": -17.4,
+   "size": [
+    1.7,
+    1.7
+   ]
+  },
+  {
+   "cell": 3,
+   "edge": "W",
+   "t": 0.68,
+   "z": -18.0,
+   "size": [
+    1.2,
+    1.2
+   ]
+  },
+  {
+   "cell": 2,
+   "edge": "E",
+   "t": 0.4,
+   "z": -18.0,
+   "size": [
+    1.2,
+    1.2
+   ]
+  },
+  {
+   "cell": 7,
+   "edge": "S",
+   "t": 0.2,
+   "z": -18.0,
+   "size": [
+    1.1,
+    0.9
+   ]
+  }
+ ],
+ "band_names": [
+  "UPG_A23_Upper_N_0",
+  "UPG_A23_Band_N_0",
+  "UPG_A23_Stripe_N_0",
+  "UPG_A23_Upper_N_1",
+  "UPG_A23_Band_N_1",
+  "UPG_A23_Stripe_N_1",
+  "UPG_A23_Upper_E_0",
+  "UPG_A23_Band_E_0",
+  "UPG_A23_Stripe_E_0",
+  "UPG_A23_Upper_E_1",
+  "UPG_A23_Band_E_1",
+  "UPG_A23_Stripe_E_1",
+  "UPG_A23_Upper_S_0",
+  "UPG_A23_Band_S_0",
+  "UPG_A23_Stripe_S_0",
+  "UPG_A23_Upper_W_0",
+  "UPG_A23_Band_W_0",
+  "UPG_A23_Stripe_W_0",
+  "UPG_A23_CeilCoat"
+ ],
+ "stain_names": [
+  "UPG_A23_Stain_0",
+  "UPG_A23_Stain_1",
+  "UPG_A23_Stain_2",
+  "UPG_A23_Stain_3"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_valve_manifold_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_valve_manifold_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 142,
+ "vertices": 143,
+ "materials": [
+  "U_steel_dark",
+  "U_rust_orange",
+  "U_steel",
+  "U_paper",
+  "U_plastic_dark",
+  "U_teal",
+  "U_emergency_red",
+  "U_rust"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  -1.15,
+  29.65,
+  0.03
+ ],
+ "bounds_max": [
+  1.15,
+  30.23,
+  1.8105
+ ],
+ "nodes": [
+  {
+   "name": "SMU_valve_manifold_LOD2",
+   "tris": 142,
+   "materials": [
+    "U_steel_dark",
+    "U_rust_orange",
+    "U_steel",
+    "U_paper",
+    "U_plastic_dark",
+    "U_teal",
+    "U_emergency_red",
+    "U_rust"
+   ]
+  }
+ ],
+ "material_count": 8,
+ "size": [
+  2.3,
+  0.58,
+  1.7805
+ ],
+ "glb_bytes": 19044
+}

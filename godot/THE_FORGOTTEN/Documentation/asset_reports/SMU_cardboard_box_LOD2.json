@@ -1,0 +1,42 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_cardboard_box_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_cardboard_box_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 7,
+ "vertices": 17,
+ "materials": [
+  "U_cardboard",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  11.64,
+  -0.3,
+  0.16
+ ],
+ "bounds_max": [
+  12.36,
+  0.3,
+  0.525
+ ],
+ "nodes": [
+  {
+   "name": "SMU_cardboard_box_LOD2",
+   "tris": 7,
+   "materials": [
+    "U_cardboard",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 2,
+ "size": [
+  0.72,
+  0.6,
+  0.365
+ ],
+ "glb_bytes": 2772
+}

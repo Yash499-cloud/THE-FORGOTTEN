@@ -1,0 +1,140 @@
+{
+ "project": "THE FORGOTTEN",
+ "engine": "Godot 4.8.stable",
+ "slice": "A07 Toy Showroom",
+ "pipeline": "Blender 4.2.3 FBX -> GLB (tools/godot_export_blender.py) -> Godot 4.8",
+ "assets": [
+  {
+   "area": "A07",
+   "source_fbx": "exports/upgraded/fbx/areas/A07_Showroom_upgraded.fbx",
+   "godot_glb": "Assets/Architecture/A07_Showroom.glb",
+   "source_exists": true,
+   "godot_exists": true
+  },
+  {
+   "area": "A07_collision",
+   "source_fbx": "exports/upgraded/fbx/collision/COL_A07_upgrade.fbx",
+   "godot_glb": "Assets/Architecture/COL_A07.glb",
+   "source_exists": true,
+   "godot_exists": true
+  }
+ ],
+ "a07": {
+  "mesh_objects": 124,
+  "triangles": 6804,
+  "material_count": 35,
+  "glb_bytes": 295100,
+  "bounds_min_blender": [
+   -83.125,
+   91.875,
+   -0.3
+  ],
+  "bounds_max_blender": [
+   -46.83,
+   124.17,
+   6.74
+  ]
+ },
+ "collision": {
+  "triangles": 96,
+  "glb_bytes": 6032
+ },
+ "materials_used": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive",
+  "U_cream",
+  "U_toy_blue",
+  "U_cardboard",
+  "U_company_blue",
+  "U_color_trim",
+  "U_stain",
+  "U_atlas_ui",
+  "U_toy_yellow",
+  "U_paper",
+  "U_toy_red",
+  "U_toy_green",
+  "U_dark_grey",
+  "U_steel_dark",
+  "U_plastic_dark",
+  "U_wood",
+  "U_emergency_red",
+  "U_rust_orange",
+  "U_rubber",
+  "U_em_red",
+  "U_steel",
+  "U_steel_white",
+  "U_em_amber"
+ ],
+ "materials_mapped": 35,
+ "missing_materials": [],
+ "textures_referenced_present": [
+  "T_ColorTrim_D.png",
+  "T_ColorTrim_R.png",
+  "T_Stain_Atlas.png",
+  "T_UI_Atlas.png",
+  "T_carpet_D.png",
+  "T_carpet_N.png",
+  "T_carpet_R.png",
+  "T_concrete_D.png",
+  "T_concrete_N.png",
+  "T_concrete_R.png",
+  "T_emissive_D.png",
+  "T_emissive_N.png",
+  "T_emissive_R.png",
+  "T_glass_D.png",
+  "T_glass_N.png",
+  "T_glass_R.png",
+  "T_hazard_D.png",
+  "T_hazard_N.png",
+  "T_hazard_R.png",
+  "T_metal_D.png",
+  "T_metal_N.png",
+  "T_metal_R.png",
+  "T_nature_D.png",
+  "T_nature_N.png",
+  "T_nature_R.png",
+  "T_rubber_D.png",
+  "T_rubber_N.png",
+  "T_rubber_R.png",
+  "T_rust_D.png",
+  "T_rust_N.png",
+  "T_rust_R.png",
+  "T_tile_D.png",
+  "T_tile_N.png",
+  "T_tile_R.png",
+  "T_water_D.png",
+  "T_water_N.png",
+  "T_water_R.png",
+  "T_wet_D.png",
+  "T_wet_N.png",
+  "T_wet_R.png",
+  "T_wood_D.png",
+  "T_wood_N.png",
+  "T_wood_R.png"
+ ],
+ "textures_missing": [],
+ "missing_references": [
+  {
+   "object": "UPG_A07_AccentFixture",
+   "issue": "no UV layer (emissive fixture, untextured material U_em_amber)"
+  }
+ ],
+ "pending": {
+  "areas_not_imported_yet": 23,
+  "connectors_not_imported_yet": 24,
+  "secret_rooms_not_imported_yet": 6,
+  "prop_kit_glb_converted_on_t4": true,
+  "note": "Only A07 + kit FBX were staged on the T4 runtime for the slice. Stage 9 migrates the full world."
+ }
+}

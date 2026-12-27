@@ -1,0 +1,52 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_gauges_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_clue_board_gauges_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 176,
+ "vertices": 136,
+ "materials": [
+  "U_dark_grey",
+  "U_steel_dark",
+  "U_paper",
+  "U_rust_orange",
+  "U_plastic_dark",
+  "U_teal",
+  "U_emergency_red"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  23.15,
+  -0.1043,
+  -0.0
+ ],
+ "bounds_max": [
+  24.85,
+  0.07,
+  1.9
+ ],
+ "nodes": [
+  {
+   "name": "SMU_clue_board_gauges_LOD1",
+   "tris": 176,
+   "materials": [
+    "U_dark_grey",
+    "U_steel_dark",
+    "U_paper",
+    "U_rust_orange",
+    "U_plastic_dark",
+    "U_teal",
+    "U_emergency_red"
+   ]
+  }
+ ],
+ "material_count": 7,
+ "size": [
+  1.7,
+  0.1743,
+  1.9
+ ],
+ "glb_bytes": 18552
+}

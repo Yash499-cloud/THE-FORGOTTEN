@@ -1,0 +1,72 @@
+{
+ "id": "A01",
+ "name": "Forgotten Forest Road",
+ "chapter": 1,
+ "style": "forest",
+ "theme": "Forgotten Forest Road - overgrown NOVA TOYS approach",
+ "story": "The old approach road is swallowed by forest. A faded NOVA TOYS billboard, abandoned staff car and dumped boxes mark the last route in.",
+ "palette": {
+  "band": "company_blue",
+  "stripe": "rust_orange",
+  "floor": "wet_floor"
+ },
+ "upgrade_objects": 15,
+ "upgrade_tris": 1004,
+ "base_tris": 9864,
+ "total_tris": 10868,
+ "base_objects": 91,
+ "colliders_added": 5,
+ "collision_tris_added": 60,
+ "materials": [
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_paper",
+  "U_plastic_dark",
+  "U_stain",
+  "U_steel_blue",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_water"
+ ],
+ "material_count": 16,
+ "signs": 0,
+ "placed_count": 11,
+ "skipped": 2,
+ "billboards": [],
+ "bands": 0,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 5,
+  "accent_light": "UPG_A01_Accent",
+  "flicker": true,
+  "mood": "Forgotten Forest Road - overgrown NOVA TOYS approach",
+  "point_lights_after": 6
+ },
+ "camera": {
+  "loc": [
+   0.0,
+   -2.8,
+   3.2
+  ],
+  "target": [
+   0.0,
+   -30.0,
+   2.2
+  ],
+  "lens": 19.0
+ },
+ "puzzle_focus": {},
+ "flicker": true,
+ "fbx": "fbx/areas/A01_Forest_upgraded.fbx",
+ "blend": "blend/areas/A01_Forest.blend",
+ "preview": "previews/areas/A01_Forest_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A01_upgrade.fbx",
+ "build_s": 0.2
+}

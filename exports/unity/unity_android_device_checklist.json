@@ -1,0 +1,317 @@
+{
+ "project": "THE FORGOTTEN",
+ "generated": "2026-12-23",
+ "unity_version": "6000.3.10f1",
+ "target": "Android ARM64, IL2CPP, ASTC, Vulkan + GLES3 fallback",
+ "note": "Settings are checked against the Editor script source and toolchain record. No APK was built and no device test was run. Do not treat any device item as passed until it is measured.",
+ "settings": [
+  {
+   "id": "unity_editor",
+   "group": "player_or_urp",
+   "setting": "Unity Editor version",
+   "expected": "6000.3.10f1 (revision e35f0c77bd8e)",
+   "actual": "m_EditorVersion: 6000.3.10f1; m_EditorVersionWithRevision: 6000.3.10f1 (e35f0c77bd8e)",
+   "evidence": "ProjectSettings/ProjectVersion.txt",
+   "status": "configured"
+  },
+  {
+   "id": "package_id",
+   "group": "player_or_urp",
+   "setting": "Application id",
+   "expected": "com.novatoy.theforgotten",
+   "actual": "com.novatoy.theforgotten",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "scripting_backend",
+   "group": "player_or_urp",
+   "setting": "Scripting backend",
+   "expected": "IL2CPP",
+   "actual": "IL2CPP",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "il2cpp_config",
+   "group": "player_or_urp",
+   "setting": "IL2CPP compiler configuration",
+   "expected": "Release",
+   "actual": "Release",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "arch",
+   "group": "player_or_urp",
+   "setting": "CPU architecture",
+   "expected": "ARM64 only",
+   "actual": "ARM64",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "min_sdk",
+   "group": "player_or_urp",
+   "setting": "Minimum Android API",
+   "expected": "26 (Android 8.0)",
+   "actual": "26",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "target_sdk",
+   "group": "player_or_urp",
+   "setting": "Target Android API",
+   "expected": "36 (Android 16)",
+   "actual": "36",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "texture_compression",
+   "group": "player_or_urp",
+   "setting": "Texture compression",
+   "expected": "ASTC 6x6 (per-texture override)",
+   "actual": "ASTC",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings + ApplyTextureSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "graphics_api",
+   "group": "player_or_urp",
+   "setting": "Graphics API",
+   "expected": "Vulkan first, OpenGLES3 fallback",
+   "actual": "Vulkan + OpenGLES3",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "color_space",
+   "group": "player_or_urp",
+   "setting": "Colour space",
+   "expected": "Linear",
+   "actual": "Linear",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "strip",
+   "group": "player_or_urp",
+   "setting": "Engine code stripping",
+   "expected": "On; managed stripping Medium",
+   "actual": "On / Medium",
+   "evidence": "TheForgottenSetup.ConfigurePlayerSettings",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "shadow_budget",
+   "group": "player_or_urp",
+   "setting": "Realtime shadow lights",
+   "expected": "<= 2 per area, <= 1 per corridor/secret",
+   "actual": "cap 2 / 1",
+   "evidence": "TheForgottenSetup.AddLights",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "atmosphere",
+   "group": "player_or_urp",
+   "setting": "Per-area ambient + fog",
+   "expected": "From world manifest (ambient_rgb, fog.density)",
+   "actual": "applied",
+   "evidence": "TheForgottenSetup.ApplyAtmosphere",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "urp_msaa",
+   "group": "player_or_urp",
+   "setting": "URP MSAA",
+   "expected": "2x",
+   "actual": "2",
+   "evidence": "TheForgottenSetup.BuildUrpAssets",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "urp_hdr",
+   "group": "player_or_urp",
+   "setting": "URP HDR",
+   "expected": "Off on mobile tier",
+   "actual": "off",
+   "evidence": "TheForgottenSetup.BuildUrpAssets",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "urp_shadows",
+   "group": "player_or_urp",
+   "setting": "URP shadow settings",
+   "expected": "1024 maps, 30 m distance, 1 cascade",
+   "actual": "1024 / 30 m / 1",
+   "evidence": "TheForgottenSetup.BuildUrpAssets",
+   "status": "configured_in_script"
+  },
+  {
+   "id": "android_module",
+   "group": "player_or_urp",
+   "setting": "Android Build Support module",
+   "expected": "Installed and binaries verified",
+   "actual": "installed + verified on Colab T4 (see unity_android_toolchain.json)",
+   "evidence": "exports/unity/unity_android_toolchain.json",
+   "status": "verified_outside_editor"
+  }
+ ],
+ "device_test_checklist": [
+  {
+   "id": "DT01",
+   "step": "Build install",
+   "action": "Build the ARM64 APK from the licensed Editor (TheForgottenSetup.BuildAll, then Android build). Install with `adb install -r <apk>`.",
+   "pass_criteria": "Install completes; package com.novatoy.theforgotten appears in `adb shell pm list packages`.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT02",
+   "step": "API level",
+   "action": "Run `adb shell getprop ro.build.version.sdk` and `adb shell dumpsys package com.novatoy.theforgotten | grep -E 'minSdk|targetSdk'`.",
+   "pass_criteria": "minSdk 26, targetSdk 36, device API >= 26.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT03",
+   "step": "ABI",
+   "action": "Run `adb shell dumpsys package com.novatoy.theforgotten | grep primaryCpuAbi` (or check lib/arm64-v8a in the APK).",
+   "pass_criteria": "arm64-v8a present; no x86 or armeabi-v7a native lib required.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT04",
+   "step": "Graphics API",
+   "action": "Check `adb logcat` at launch for the Unity graphics device line.",
+   "pass_criteria": "Vulkan device reported; if the device lacks Vulkan, OpenGLES3 is used without a crash.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT05",
+   "step": "First launch",
+   "action": "Launch from the home screen; wait for Boot scene.",
+   "pass_criteria": "No crash or black screen; logcat has no FATAL EXCEPTION.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT06",
+   "step": "Scene load",
+   "action": "Use the streaming controller or move through A01 -> A02 -> C01.",
+   "pass_criteria": "Area, corridor and collision geometry appear; no missing pink materials.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT07",
+   "step": "Frame time (baseline)",
+   "action": "Record 60 s in one area with the Unity Profiler attached or `adb shell dumpsys gfxinfo`.",
+   "pass_criteria": "Record measured average FPS and worst frame; compare after optimizations. No FPS is claimed until measured.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT08",
+   "step": "Memory",
+   "action": "Record `adb shell dumpsys meminfo com.novatoy.theforgotten` after one chapter load.",
+   "pass_criteria": "Record total PSS, native heap and graphics memory; watch for growth while changing rooms.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT09",
+   "step": "Textures",
+   "action": "Check a material on device (Frame Debugger or RenderDoc).",
+   "pass_criteria": "ASTC textures show sharp, correct colours; normal maps not washed out.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT10",
+   "step": "Lighting and fog",
+   "action": "Compare 2-3 views with the Blender previews in exports/upgraded/previews/areas.",
+   "pass_criteria": "Dark horror mood kept; depth readable; no area is fully black.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT11",
+   "step": "Urp settings",
+   "action": "Open Settings/THE_FORGOTTEN_URP.asset in the Editor and inspect on device.",
+   "pass_criteria": "MSAA 2, HDR off, shadow distance 30 m, no additional-light shadows beyond the 2 key lights per area.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT12",
+   "step": "Thermals",
+   "action": "Play 10 minutes across one chapter; watch `adb shell dumpsys thermalservice` or device temperature.",
+   "pass_criteria": "No thermal throttling warning; FPS stays within the recorded range.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT13",
+   "step": "Collision",
+   "action": "Walk the area edges, doors and C12 stair rails.",
+   "pass_criteria": "Player does not fall through floors or walls; rail blocks the stair sides.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT14",
+   "step": "Puzzle props",
+   "action": "Visit A03, A05, A07, A08, A09, A12, A13, A19, A22.",
+   "pass_criteria": "Clue boards and puzzle props are visible and readable; no puzzle logic is expected yet.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT15",
+   "step": "Secrets",
+   "action": "Find S01..S06 hidden doors from A06, A10, A16, A19, A22, A24.",
+   "pass_criteria": "Each secret room opens, is lit and contains one hidden_document prop.",
+   "status": "pending_build_and_device"
+  },
+  {
+   "id": "DT16",
+   "step": "Build size",
+   "action": "Record APK/AAB size and `adb shell dumpsys package` code path size.",
+   "pass_criteria": "Record actual size; compare with next build (no size claim before the build).",
+   "status": "pending_build_and_device"
+  }
+ ],
+ "recommended_urp_settings": {
+  "target": "mid-range Android (4 GB RAM class), URP, 60 fps goal, dark realistic horror",
+  "renderer": {
+   "rendering_path": "Forward+ (URP 17); falls back to Forward when unsupported",
+   "msaa": 2,
+   "render_scale": 0.85,
+   "render_scale_note": "0.85 is a safe starting value for mid-range; raise to 1.0 only if the measured frame time allows.",
+   "hdr": false,
+   "srp_batcher": true,
+   "gpu_instancing": true,
+   "shadow_distance_m": 30,
+   "main_light_shadowmap": 1024,
+   "additional_light_shadowmap": 1024,
+   "additional_lights_per_object": 4,
+   "shadow_cascades": 1,
+   "realtime_shadow_lights": "at most 2 per area and 1 per corridor/secret room (Editor script cap)",
+   "post_processing": "Bloom low (threshold ~0.8, intensity ~0.4), Vignette (~0.3), Film Grain (~0.15), Color Adjustments (cool shadows, saturation -10). No motion blur, DoF or SSR on Android.",
+   "lighting_mode": "Mixed lights + baked GI (Progressive CPU); baked reflection probe per area (128 px); 5-8 probe light group per area",
+   "fog": "RenderSettings fog from world manifest: Exponential Squared, colour = area ambient_rgb, density 0.016-0.035",
+   "anti_aliasing": "FXAA (no TAA on low tier)"
+  },
+  "textures": {
+   "format": "ASTC 6x6",
+   "max_size": 512,
+   "ui_atlas": 1024,
+   "normal_maps_srgb": false,
+   "mipmaps": true,
+   "aniso": 2,
+   "note": "ASTC 4x4 only for the UI atlas or if text becomes unreadable."
+  },
+  "quality_tiers": {
+   "low": "render_scale 0.75, no realtime shadows, FXAA only",
+   "mid": "render_scale 0.85, 2 realtime shadow lights per area, FXAA",
+   "high": "render_scale 1.0, 4 realtime shadow lights per area, MSAA 4"
+  }
+ },
+ "toolchain_record": {
+  "status": "modules installed and toolchain binaries verified on Colab runtime; NOT yet validated inside Unity Editor (blocked by Unity license) and NOT yet used to build an APK",
+  "verified_at": "2026-12-22",
+  "target_sdk_note": "Editor script sets targetSdk 36; project docs 12 named 34+ as minimum; 36 meets Google Play requirements."
+ }
+}

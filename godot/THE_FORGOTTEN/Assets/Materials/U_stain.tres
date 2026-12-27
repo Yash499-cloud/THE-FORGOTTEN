@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_Stain_Atlas.png" id="1_re7wk"]
+
+[resource]
+resource_name = "U_stain"
+transparency = 1
+cull_mode = 2
+albedo_color = Color(1, 1, 1, 0.55)
+albedo_texture = ExtResource("1_re7wk")
+roughness = 0.81
+roughness_texture = ExtResource("1_re7wk")
+roughness_texture_channel = 4
+texture_filter = 5

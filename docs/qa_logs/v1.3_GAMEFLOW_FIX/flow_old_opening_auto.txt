@@ -1,0 +1,24 @@
+[05:31:13.298] t=0.30 scene=none state=IDLE | APP_START | version=1.3.0 godot=4.3-stable (official) os=Linux model=GenericDevice renderer=unknown adapter= viewport=(1280, 1280) window=(0, 0) userdir=/root/.local/share/godot/app_userdata/THE FORGOTTEN/ args=["--qa-mode=opening_auto"]
+[05:31:14.427] t=0.43 scene=OpeningCinematic state=IDLE | OPENING_READY ok | duration=21.75 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 protag=true test=-
+[05:31:14.442] t=0.44 scene=OpeningCinematic state=IDLE | OPENING_START ok | t=21.15 cam_current=true viewport_cam=CinematicCamera viewport=(1280, 1280) is_inside_tree=true
+[05:31:14.442] t=0.44 scene=OpeningCinematic state=IDLE | CINE_REVEAL | t=21.17 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=true
+[05:31:14.442] t=0.44 scene=OpeningCinematic state=IDLE | CINE_CHARACTER | t=21.17 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=true
+[05:31:14.442] t=0.44 scene=OpeningCinematic state=IDLE | CINE_FADE_OUT | t=21.17 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=true
+[05:31:14.443] t=0.44 scene=OpeningCinematic state=IDLE | CINE_TITLE | t=21.17 cam_current=true viewport_cam=CinematicCamera fade_a=1.00 title=true
+[05:31:14.458] t=0.46 scene=OpeningCinematic state=IDLE | OPENING_FINISH | count=1 t=21.77 reason=timeline
+[05:31:14.458] t=0.46 scene=OpeningCinematic state=IDLE | OPENING_ENTER_WORLD | t=21.77 test=-
+[05:31:14.460] t=0.46 scene=OpeningCinematic state=STARTING | SCENE_LOAD_START | path=res://Scenes/Game/GameWorld.tscn target_state=LOADING_WORLD fade=0.35s
+[05:31:14.648] t=0.65 scene=OpeningCinematic state=STARTING | SCENE_LOAD_MS | res://Scenes/Game/GameWorld.tscn load=180 ms
+[05:31:14.648] t=0.65 scene=OpeningCinematic state=STARTING | SCENE_RESOURCE_LOADED | res://Scenes/Game/GameWorld.tscn in 187 ms
+[05:31:14.649] t=0.65 scene=none state=LOADING_WORLD | WORLD_READY | test=- chapter=1 room=A01 fresh_spawn=false paused=false
+[05:31:14.705] t=0.70 scene=none state=LOADING_WORLD | A01_INIT_START | chapter=1 spawn=(0, 0.08, 54) test=- fresh_spawn=false save_chapter=0
+[05:31:14.706] t=0.71 scene=none state=LOADING_WORLD | A01_CHAPTER_APPLY | chapter=1 room_hint=A01 restored=false use_save=false intro=false
+[05:31:15.522] t=1.52 scene=none state=LOADING_WORLD | PLAYER_SPAWN | pos=(0, 0.08, 54) yaw=0.00 room_hint=A01 battery=100.0 flashlight=true player_in_tree=true
+[05:31:15.524] t=1.52 scene=none state=LOADING_WORLD | CAMERA_ACTIVATE ok | cam=PlayerCamera current=true viewport_cam=PlayerCamera pos=(0, 1.72, 54) forward=(0, 0, -1) fov=77.0 near=0.045 far=140.0 cull_mask=1048575 viewport=(1280, 1280) in_tree=true other_cameras=["MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "MainCamera(current=false)", "ChapterCamera(current=false)"]
+[05:31:15.536] t=1.54 scene=none state=LOADING_WORLD | A01_INIT_DONE ok | chapter=1 room=A01 rooms=13 meshes=1002 player=true hud=true chapter_root=true took_ms=831
+[05:31:15.536] t=1.54 scene=none state=LOADING_WORLD | WORLD_NODES ok | player=true hud=true touch=true pause=true chapter_root=true rooms=13
+[05:31:15.536] t=1.54 scene=GameWorld state=LOADING_WORLD | SCENE_SWAPPED | old=OpeningCinematic new=GameWorld total=1075 ms
+[05:31:15.552] t=1.55 scene=GameWorld state=LOADING_WORLD | CONTROLS_ENABLED | player_started=true pause_can=true touch_visible=false mouse_mode=0
+[05:31:15.573] t=1.57 scene=GameWorld state=LOADING_WORLD | FIRST_PLAYABLE_FRAME ok | viewport_cam=PlayerCamera player_cam_current=true pos=(0, 1.715833, 54) forward=(0, 0, -1) viewport=(1280, 1280) visible_meshes=1002 room=A01 chapter=1 controls=true paused=false since_world_ready_ms=924
+[05:31:15.573] t=1.57 scene=GameWorld state=GAMEPLAY | GAMEPLAY | previous_state=LOADING_WORLD room=A01 renderer=unknown test=- paused=false
+[05:31:15.576] t=1.58 scene=GameWorld state=GAMEPLAY | SCENE_CHANGE_DONE | scene=GameWorld state=GAMEPLAY loading=187 ms total=1115 ms

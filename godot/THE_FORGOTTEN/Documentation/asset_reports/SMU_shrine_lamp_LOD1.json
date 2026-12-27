@@ -1,0 +1,50 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_shrine_lamp_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_shrine_lamp_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 52,
+ "vertices": 47,
+ "materials": [
+  "U_rust",
+  "U_steel_dark",
+  "U_glass",
+  "U_em_green",
+  "U_rust_orange",
+  "U_steel"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  23.85,
+  19.85,
+  -0.0
+ ],
+ "bounds_max": [
+  24.15,
+  20.15,
+  0.5
+ ],
+ "nodes": [
+  {
+   "name": "SMU_shrine_lamp_LOD1",
+   "tris": 52,
+   "materials": [
+    "U_rust",
+    "U_steel_dark",
+    "U_glass",
+    "U_em_green",
+    "U_rust_orange",
+    "U_steel"
+   ]
+  }
+ ],
+ "material_count": 6,
+ "size": [
+  0.3,
+  0.3,
+  0.5
+ ],
+ "glb_bytes": 9784
+}

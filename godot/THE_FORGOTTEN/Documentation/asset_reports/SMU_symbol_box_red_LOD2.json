@@ -1,0 +1,44 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD2/SMU_symbol_box_red_LOD2.fbx",
+ "output": "/content/tf_out/glb/SMU_symbol_box_red_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 7,
+ "vertices": 17,
+ "materials": [
+  "U_cardboard",
+  "U_toy_red",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  7.64,
+  24.6955,
+  0.05
+ ],
+ "bounds_max": [
+  8.36,
+  25.3,
+  0.485
+ ],
+ "nodes": [
+  {
+   "name": "SMU_symbol_box_red_LOD2",
+   "tris": 7,
+   "materials": [
+    "U_cardboard",
+    "U_toy_red",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 3,
+ "size": [
+  0.72,
+  0.6045,
+  0.435
+ ],
+ "glb_bytes": 3680
+}

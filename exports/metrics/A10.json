@@ -1,0 +1,24 @@
+{
+ "id": "A10",
+ "name": "Main Warehouse",
+ "chapter": 2,
+ "style": "warehouse",
+ "tris": 9028,
+ "collision_tris": 1260,
+ "collision_boxes": 105,
+ "objects": 151,
+ "pillars": 33,
+ "props": 60,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 388140,
+ "collision_fbx_bytes": 20956,
+ "blend_bytes": 1419624,
+ "render_ms": 38410,
+ "render_exists": true,
+ "build_s": 38.6
+}

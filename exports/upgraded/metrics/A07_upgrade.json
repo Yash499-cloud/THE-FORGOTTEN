@@ -1,0 +1,85 @@
+{
+ "id": "A07",
+ "name": "Toy Showroom",
+ "chapter": 2,
+ "style": "showroom",
+ "theme": "Toy Showroom - colourful but disturbing NOVA TOYS display",
+ "story": "The showroom was built to sell wonder. Dolls sit in a neat row facing the wrong way; a four-toy display and sequence board wait for a code.",
+ "palette": {
+  "band": "faded_yellow",
+  "stripe": "toy_red",
+  "floor": "toy_blue"
+ },
+ "upgrade_objects": 49,
+ "upgrade_tris": 3012,
+ "base_tris": 3792,
+ "total_tris": 6804,
+ "base_objects": 75,
+ "colliders_added": 8,
+ "collision_tris_added": 96,
+ "materials": [
+  "U_atlas_ui",
+  "U_cardboard",
+  "U_color_trim",
+  "U_company_blue",
+  "U_cream",
+  "U_dark_grey",
+  "U_em_amber",
+  "U_em_red",
+  "U_emergency_red",
+  "U_paper",
+  "U_plastic_dark",
+  "U_rubber",
+  "U_rust_orange",
+  "U_stain",
+  "U_steel",
+  "U_steel_dark",
+  "U_steel_white",
+  "U_toy_blue",
+  "U_toy_green",
+  "U_toy_red",
+  "U_toy_yellow",
+  "U_wood"
+ ],
+ "material_count": 22,
+ "signs": 5,
+ "placed_count": 20,
+ "skipped": 0,
+ "billboards": [],
+ "bands": 19,
+ "stains": 3,
+ "lights": {
+  "existing_point_lights": 8,
+  "accent_light": "L_A07_0",
+  "flicker": false,
+  "mood": "Toy Showroom - colourful but disturbing NOVA TOYS display",
+  "reused_existing": true,
+  "point_lights_after": 8
+ },
+ "camera": {
+  "loc": [
+   -48.3,
+   93.5,
+   2.25
+  ],
+  "target": [
+   -65.88,
+   108.3,
+   1.27
+  ],
+  "lens": 16.0
+ },
+ "puzzle_focus": {
+  "PZ03": [
+   -67.32,
+   108.8,
+   0.4
+  ]
+ },
+ "flicker": false,
+ "fbx": "fbx/areas/A07_Showroom_upgraded.fbx",
+ "blend": "blend/areas/A07_Showroom.blend",
+ "preview": "previews/areas/A07_Showroom_upgraded.png",
+ "collision_fbx": "fbx/collision/COL_A07_upgrade.fbx",
+ "build_s": 0.2
+}

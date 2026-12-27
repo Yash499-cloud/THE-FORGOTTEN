@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_hazard_D.png" id="1_6ky82"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_hazard_N.png" id="2_ikry0"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/T_hazard_R.png" id="3_n852r"]
+
+[resource]
+resource_name = "M_hazard"
+albedo_texture = ExtResource("1_6ky82")
+roughness = 0.75
+roughness_texture = ExtResource("3_n852r")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_scale = 1.15
+normal_texture = ExtResource("2_ikry0")
+texture_filter = 5

@@ -1,0 +1,64 @@
+{
+ "source": "/content/tf_src/exports/assets_fbx_lod/LOD2/SM_pipe_run_LOD2.fbx",
+ "output": "/content/tf_out/glb/SM_pipe_run_LOD2.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 22,
+ "vertices": 32,
+ "materials": [
+  "M_concrete",
+  "M_metal",
+  "M_rust",
+  "M_tile",
+  "M_carpet",
+  "M_rubber",
+  "M_wet",
+  "M_nature",
+  "M_hazard",
+  "M_wood",
+  "M_water",
+  "M_glass",
+  "M_emissive"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  13.0,
+  14.8154,
+  0.452
+ ],
+ "bounds_max": [
+  17.0,
+  15.55,
+  1.19
+ ],
+ "nodes": [
+  {
+   "name": "SM_pipe_run",
+   "tris": 22,
+   "materials": [
+    "M_concrete",
+    "M_metal",
+    "M_rust",
+    "M_tile",
+    "M_carpet",
+    "M_rubber",
+    "M_wet",
+    "M_nature",
+    "M_hazard",
+    "M_wood",
+    "M_water",
+    "M_glass",
+    "M_emissive"
+   ]
+  }
+ ],
+ "material_count": 13,
+ "size": [
+  4.0,
+  0.7346,
+  0.738
+ ],
+ "glb_bytes": 2804
+}

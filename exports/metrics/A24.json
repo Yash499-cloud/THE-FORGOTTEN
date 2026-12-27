@@ -1,0 +1,24 @@
+{
+ "id": "A24",
+ "name": "The Core",
+ "chapter": 4,
+ "style": "core",
+ "tris": 5524,
+ "collision_tris": 624,
+ "collision_boxes": 52,
+ "objects": 95,
+ "pillars": 6,
+ "props": 36,
+ "lights": 8,
+ "materials": [
+  "concrete",
+  "metal"
+ ],
+ "material_count": 2,
+ "fbx_bytes": 316988,
+ "collision_fbx_bytes": 16380,
+ "blend_bytes": 1322908,
+ "render_ms": 34785,
+ "render_exists": true,
+ "build_s": 34.9
+}

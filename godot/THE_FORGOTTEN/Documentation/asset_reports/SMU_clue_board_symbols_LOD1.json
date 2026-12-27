@@ -1,0 +1,52 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_clue_board_symbols_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_clue_board_symbols_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 134,
+ "vertices": 142,
+ "materials": [
+  "U_dark_grey",
+  "U_steel_dark",
+  "U_paper",
+  "U_toy_red",
+  "U_toy_blue",
+  "U_toy_yellow",
+  "U_toy_green"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  3.15,
+  4.9155,
+  -0.0
+ ],
+ "bounds_max": [
+  4.85,
+  5.07,
+  1.9
+ ],
+ "nodes": [
+  {
+   "name": "SMU_clue_board_symbols_LOD1",
+   "tris": 134,
+   "materials": [
+    "U_dark_grey",
+    "U_steel_dark",
+    "U_paper",
+    "U_toy_red",
+    "U_toy_blue",
+    "U_toy_yellow",
+    "U_toy_green"
+   ]
+  }
+ ],
+ "material_count": 7,
+ "size": [
+  1.7,
+  0.1545,
+  1.9
+ ],
+ "glb_bytes": 16488
+}

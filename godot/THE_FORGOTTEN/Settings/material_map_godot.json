@@ -1,0 +1,1225 @@
+{
+ "source": "exports/unity/urp_material_map.json",
+ "note": "Godot 4.8 StandardMaterial3D table. roughness = clamp((1 - smoothness) * bias). roughness_map = derived '<name>_R.png' (see tools/make_godot_roughness.py).",
+ "materials": {
+  "M_concrete": {
+   "albedo": "T_concrete_D.png",
+   "normal": "T_concrete_N.png",
+   "roughness_map": "T_concrete_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.81,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_metal": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.7,
+   "roughness": 0.69,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_rust": {
+   "albedo": "T_rust_D.png",
+   "normal": "T_rust_N.png",
+   "roughness_map": "T_rust_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.7,
+   "roughness": 0.862,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_tile": {
+   "albedo": "T_tile_D.png",
+   "normal": "T_tile_N.png",
+   "roughness_map": "T_tile_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "roughness": 0.75,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_carpet": {
+   "albedo": "T_carpet_D.png",
+   "normal": "T_carpet_N.png",
+   "roughness_map": "T_carpet_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.75,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_rubber": {
+   "albedo": "T_rubber_D.png",
+   "normal": "T_rubber_N.png",
+   "roughness_map": "T_rubber_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.75,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_wet": {
+   "albedo": "T_wet_D.png",
+   "normal": "T_wet_N.png",
+   "roughness_map": "T_wet_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "roughness": 0.525,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_nature": {
+   "albedo": "T_nature_D.png",
+   "normal": "T_nature_N.png",
+   "roughness_map": "T_nature_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.75,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": true,
+   "family": "base"
+  },
+  "M_hazard": {
+   "albedo": "T_hazard_D.png",
+   "normal": "T_hazard_N.png",
+   "roughness_map": "T_hazard_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.75,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_wood": {
+   "albedo": "T_wood_D.png",
+   "normal": "T_wood_N.png",
+   "roughness_map": "T_wood_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.75,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_water": {
+   "albedo": "T_water_D.png",
+   "normal": "T_water_N.png",
+   "roughness_map": "T_water_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "roughness": 0.135,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": true,
+   "alpha": 0.85,
+   "double_sided": false,
+   "family": "base"
+  },
+  "M_glass": {
+   "albedo": "T_glass_D.png",
+   "normal": "T_glass_N.png",
+   "roughness_map": "T_glass_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.15,
+   "roughness": 0.135,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": true,
+   "alpha": 1.0,
+   "double_sided": true,
+   "family": "base"
+  },
+  "M_emissive": {
+   "albedo": "T_emissive_D.png",
+   "normal": "T_emissive_N.png",
+   "roughness_map": "T_emissive_R.png",
+   "base_color": [
+    1.0,
+    0.72,
+    0.35,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.75,
+   "emission": [
+    1.0,
+    0.72,
+    0.35
+   ],
+   "emission_energy": 2.2,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "base"
+  },
+  "U_steel": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.8,
+    0.84,
+    0.88,
+    1.0
+   ],
+   "metallic": 0.65,
+   "roughness": 0.405,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_steel_dark": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.36,
+    0.4,
+    0.44,
+    1.0
+   ],
+   "metallic": 0.6,
+   "roughness": 0.5,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_steel_blue": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.36,
+    0.54,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.45,
+   "roughness": 0.52,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_steel_white": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.9,
+    0.92,
+    0.88,
+    1.0
+   ],
+   "metallic": 0.35,
+   "roughness": 0.52,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_rust": {
+   "albedo": "T_rust_D.png",
+   "normal": "T_rust_N.png",
+   "roughness_map": "T_rust_R.png",
+   "base_color": [
+    1.0,
+    0.92,
+    0.85,
+    1.0
+   ],
+   "metallic": 0.25,
+   "roughness": 0.82,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_rust_orange": {
+   "albedo": "T_rust_D.png",
+   "normal": "T_rust_N.png",
+   "roughness_map": "T_rust_R.png",
+   "base_color": [
+    1.0,
+    0.72,
+    0.48,
+    1.0
+   ],
+   "metallic": 0.2,
+   "roughness": 0.78,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_company_blue": {
+   "albedo": "T_concrete_D.png",
+   "normal": "T_concrete_N.png",
+   "roughness_map": "T_concrete_R.png",
+   "base_color": [
+    0.34,
+    0.53,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_teal": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.26,
+    0.64,
+    0.66,
+    1.0
+   ],
+   "metallic": 0.35,
+   "roughness": 0.58,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_toy_red": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.8,
+    0.26,
+    0.22,
+    1.0
+   ],
+   "metallic": 0.08,
+   "roughness": 0.5,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_toy_blue": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.28,
+    0.48,
+    0.74,
+    1.0
+   ],
+   "metallic": 0.08,
+   "roughness": 0.5,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_toy_yellow": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.88,
+    0.72,
+    0.28,
+    1.0
+   ],
+   "metallic": 0.05,
+   "roughness": 0.52,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_toy_green": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.32,
+    0.6,
+    0.38,
+    1.0
+   ],
+   "metallic": 0.05,
+   "roughness": 0.52,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_emergency_red": {
+   "albedo": "T_metal_D.png",
+   "normal": "T_metal_N.png",
+   "roughness_map": "T_metal_R.png",
+   "base_color": [
+    0.64,
+    0.12,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "roughness": 0.55,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_cold_white": {
+   "albedo": "T_concrete_D.png",
+   "normal": "T_concrete_N.png",
+   "roughness_map": "T_concrete_R.png",
+   "base_color": [
+    0.84,
+    0.88,
+    0.86,
+    1.0
+   ],
+   "metallic": 0.02,
+   "roughness": 0.72,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_hosp_green": {
+   "albedo": "T_concrete_D.png",
+   "normal": "T_concrete_N.png",
+   "roughness_map": "T_concrete_R.png",
+   "base_color": [
+    0.5,
+    0.68,
+    0.56,
+    1.0
+   ],
+   "metallic": 0.02,
+   "roughness": 0.74,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_dark_grey": {
+   "albedo": "T_concrete_D.png",
+   "normal": "T_concrete_N.png",
+   "roughness_map": "T_concrete_R.png",
+   "base_color": [
+    0.34,
+    0.36,
+    0.39,
+    1.0
+   ],
+   "metallic": 0.04,
+   "roughness": 0.76,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_cream": {
+   "albedo": "T_concrete_D.png",
+   "normal": "T_concrete_N.png",
+   "roughness_map": "T_concrete_R.png",
+   "base_color": [
+    0.74,
+    0.7,
+    0.6,
+    1.0
+   ],
+   "metallic": 0.02,
+   "roughness": 0.74,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_cardboard": {
+   "albedo": "T_wood_D.png",
+   "normal": "T_wood_N.png",
+   "roughness_map": "T_wood_R.png",
+   "base_color": [
+    1.0,
+    0.84,
+    0.62,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_paper": {
+   "albedo": "T_tile_D.png",
+   "normal": "T_tile_N.png",
+   "roughness_map": "T_tile_R.png",
+   "base_color": [
+    0.95,
+    0.93,
+    0.86,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.92,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_plastic_dark": {
+   "albedo": "T_rubber_D.png",
+   "normal": "T_rubber_N.png",
+   "roughness_map": "T_rubber_R.png",
+   "base_color": [
+    0.34,
+    0.36,
+    0.39,
+    1.0
+   ],
+   "metallic": 0.05,
+   "roughness": 0.46,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_rubber": {
+   "albedo": "T_rubber_D.png",
+   "normal": "T_rubber_N.png",
+   "roughness_map": "T_rubber_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.7,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_wood": {
+   "albedo": "T_wood_D.png",
+   "normal": "T_wood_N.png",
+   "roughness_map": "T_wood_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_glass": {
+   "albedo": "T_glass_D.png",
+   "normal": "T_glass_N.png",
+   "roughness_map": "T_glass_R.png",
+   "base_color": [
+    0.72,
+    0.88,
+    0.94,
+    1.0
+   ],
+   "metallic": 0.05,
+   "roughness": 0.072,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": true,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_glass_dirty": {
+   "albedo": "T_wet_D.png",
+   "normal": "T_wet_N.png",
+   "roughness_map": "T_wet_R.png",
+   "base_color": [
+    0.62,
+    0.78,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.05,
+   "roughness": 0.24,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_water": {
+   "albedo": "T_water_D.png",
+   "normal": "T_water_N.png",
+   "roughness_map": "T_water_R.png",
+   "base_color": [
+    0.65,
+    0.92,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.06,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": true,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_nature": {
+   "albedo": "T_nature_D.png",
+   "normal": "T_nature_N.png",
+   "roughness_map": "T_nature_R.png",
+   "base_color": [
+    0.55,
+    0.8,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_concrete": {
+   "albedo": "T_concrete_D.png",
+   "normal": "T_concrete_N.png",
+   "roughness_map": "T_concrete_R.png",
+   "base_color": [
+    0.58,
+    0.58,
+    0.56,
+    1.0
+   ],
+   "metallic": 0.02,
+   "roughness": 0.82,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_carpet": {
+   "albedo": "T_carpet_D.png",
+   "normal": "T_carpet_N.png",
+   "roughness_map": "T_carpet_R.png",
+   "base_color": [
+    0.55,
+    0.48,
+    0.58,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_hazard": {
+   "albedo": "T_hazard_D.png",
+   "normal": "T_hazard_N.png",
+   "roughness_map": "T_hazard_R.png",
+   "base_color": [
+    0.9,
+    0.8,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.25,
+   "roughness": 0.62,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_screen_blue": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.088,
+    0.248,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25,
+   "emission": [
+    0.22,
+    0.62,
+    1.0
+   ],
+   "emission_energy": 2.2,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_screen_green": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.088,
+    0.4,
+    0.208,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25,
+   "emission": [
+    0.22,
+    1.0,
+    0.52
+   ],
+   "emission_energy": 2.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_screen_red": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.4,
+    0.08,
+    0.056,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25,
+   "emission": [
+    1.0,
+    0.2,
+    0.14
+   ],
+   "emission_energy": 2.4,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_em_red": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.4,
+    0.036,
+    0.02,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.3,
+   "emission": [
+    1.0,
+    0.09,
+    0.05
+   ],
+   "emission_energy": 6.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_em_blue": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.056,
+    0.184,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.3,
+   "emission": [
+    0.14,
+    0.46,
+    1.0
+   ],
+   "emission_energy": 4.5,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_em_cold": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.344,
+    0.372,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.3,
+   "emission": [
+    0.86,
+    0.93,
+    1.0
+   ],
+   "emission_energy": 4.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_em_green": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.096,
+    0.4,
+    0.184,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.3,
+   "emission": [
+    0.24,
+    1.0,
+    0.46
+   ],
+   "emission_energy": 4.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_em_amber": {
+   "albedo": null,
+   "normal": null,
+   "roughness_map": null,
+   "base_color": [
+    0.4,
+    0.22,
+    0.072,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.3,
+   "emission": [
+    1.0,
+    0.55,
+    0.18
+   ],
+   "emission_energy": 4.5,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_atlas_ui": {
+   "albedo": "T_UI_Atlas.png",
+   "normal": null,
+   "roughness_map": "T_UI_Atlas.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": false,
+   "family": "upgraded"
+  },
+  "U_stain": {
+   "albedo": "T_Stain_Atlas.png",
+   "normal": null,
+   "roughness_map": "T_Stain_Atlas.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.81,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": true,
+   "alpha": 0.85,
+   "double_sided": true,
+   "family": "upgraded"
+  },
+  "U_color_trim": {
+   "albedo": "T_ColorTrim_D.png",
+   "normal": null,
+   "roughness_map": "T_ColorTrim_R.png",
+   "base_color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.12,
+   "roughness": 0.72,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 0.0,
+   "transparent": false,
+   "alpha": 1.0,
+   "double_sided": true,
+   "family": "upgraded"
+  }
+ }
+}

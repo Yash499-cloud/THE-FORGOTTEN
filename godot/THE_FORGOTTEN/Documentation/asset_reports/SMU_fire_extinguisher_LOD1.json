@@ -1,0 +1,48 @@
+{
+ "source": "/content/tf_src/exports/upgraded/assets_fbx_lod/LOD1/SMU_fire_extinguisher_LOD1.fbx",
+ "output": "/content/tf_out/glb/SMU_fire_extinguisher_LOD1.glb",
+ "objects": 1,
+ "mesh_objects": 1,
+ "triangles": 52,
+ "vertices": 37,
+ "materials": [
+  "U_emergency_red",
+  "U_steel_dark",
+  "U_steel",
+  "U_rubber",
+  "U_paper"
+ ],
+ "objects_without_uv": [],
+ "objects_without_material": [],
+ "empty_transforms": false,
+ "bounds_min": [
+  7.8553,
+  9.8508,
+  0.02
+ ],
+ "bounds_max": [
+  8.2413,
+  10.1404,
+  0.82
+ ],
+ "nodes": [
+  {
+   "name": "SMU_fire_extinguisher_LOD1",
+   "tris": 52,
+   "materials": [
+    "U_emergency_red",
+    "U_steel_dark",
+    "U_steel",
+    "U_rubber",
+    "U_paper"
+   ]
+  }
+ ],
+ "material_count": 5,
+ "size": [
+  0.386,
+  0.2896,
+  0.8
+ ],
+ "glb_bytes": 8964
+}
